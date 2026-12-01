@@ -1,0 +1,71 @@
+# Hedge / uncertainty / caution terms for management speech (frozen before any return is computed).
+# One term per line. "x(s)" expands to "x" and "xs". Phrases are matched as a unit (counted once).
+# "may" is matched lowercase only, so the month "May" is not counted.
+# Written in one pass from general finance knowledge on 2026-12-01, without looking at any data.
+
+# uncertainty
+uncertain
+uncertainty
+uncertainties
+unclear
+unknown(s)
+unpredictable
+hard to predict
+difficult to predict
+hard to say
+difficult to say
+remains to be seen
+too early to
+not sure
+limited visibility
+less visibility
+lower visibility
+
+# modal / epistemic hedges
+may
+might
+could
+possibly
+possible
+perhaps
+maybe
+potentially
+probably
+hopefully
+somewhat
+approximately
+we believe
+we think
+we hope
+depending on
+depends on
+
+# caution
+cautious
+cautiously
+caution
+conservative
+prudent
+
+# negative pressure / headwinds
+headwind(s)
+softness
+soft
+softer
+weak
+weaker
+weakness
+weakening
+slowdown
+slower
+slowing
+challenging
+challenge(s)
+difficult
+pressure(s)
+pressured
+volatile
+volatility
+disruption(s)
+decline(d)
+risk(s)
