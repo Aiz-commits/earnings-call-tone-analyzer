@@ -6,6 +6,8 @@ from typing import Iterator
 
 import pyarrow.parquet as pq
 
+from tone.turns import normalise_turns
+
 COLUMNS = ["symbol", "company_name", "date", "content", "structured_content"]
 
 
@@ -23,7 +25,7 @@ def iter_calls(path: Path, batch_size: int = 500) -> Iterator[dict]:
                 "company_name": rec["company_name"] or "",
                 "date": rec["date"] or "",
                 "content": rec["content"] or "",
-                "turns": [{"speaker": t["speaker"] or "", "text": t["text"] or ""}
-                          for t in (rec["structured_content"] or [])],
+                "turns": normalise_turns([{"speaker": t["speaker"] or "", "text": t["text"] or ""}
+                                          for t in (rec["structured_content"] or [])]),
             }
             row_index += 1

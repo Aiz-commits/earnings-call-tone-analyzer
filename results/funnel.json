@@ -1,0 +1,12 @@
+{
+  "total": 33362,
+  "dropped": {
+    "out_of_window": 5066,
+    "few_prepared_words": 1589,
+    "few_qa_words": 541,
+    "too_short": 209,
+    "no_qa": 108
+  },
+  "duplicates": 2,
+  "kept": 25847
+}
