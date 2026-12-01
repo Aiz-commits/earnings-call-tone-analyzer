@@ -1,0 +1,8 @@
+.venv/
+data/raw/
+data/cache/
+data/ai_inputs/
+__pycache__/
+.pytest_cache/
+.env
+.superpowers/
