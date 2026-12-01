@@ -1,0 +1,201 @@
+call_id,row_index,symbol,company_name,call_dt,leak_check,consistency_check
+AAL_2023-01-26,24977,AAL,American Airlines Group Inc.,2023-01-26 08:30:00,False,False
+AAL_2023-04-27,24984,AAL,American Airlines Group Inc.,2023-04-27 13:05:00,False,False
+ACN_2018-03-22,10623,ACN,Accenture plc,2018-03-22 08:00:00,False,False
+ADP_2017-07-27,10816,ADP,"Automatic Data Processing, Inc.",2017-07-27 08:30:00,False,False
+ADP_2020-07-29,209,ADP,"Automatic Data Processing, Inc.",2020-07-29 08:30:00,False,False
+ADSK_2022-02-24,240,ADSK,"Autodesk, Inc.",2022-02-24 17:00:00,False,False
+ADSK_2023-02-23,244,ADSK,"Autodesk, Inc.",2023-02-23 17:00:00,False,False
+AIG_2018-11-01,11013,AIG,"American International Group, Inc.",2018-11-01 08:00:00,False,False
+AIV_2015-05-01,27471,AIV,Apartment Investment and Management Company,2015-05-01 13:00:00,False,False
+AIV_2015-11-04,27469,AIV,Apartment Investment and Management Company,2015-11-04 17:00:00,False,False
+AJG_2015-04-24,11094,AJG,Arthur J. Gallagher & Co.,2015-04-24 08:00:00,False,False
+AKAM_2017-10-24,11149,AKAM,"Akamai Technologies, Inc.",2017-10-24 16:30:00,False,False
+ALK_2020-10-22,25618,ALK,"Alaska Air Group, Inc.",2020-10-22 11:30:00,False,False
+AMCR_2015-02-17,11419,AMCR,Amcor plc,2015-02-17 19:30:00,False,False
+AMCR_2022-05-03,537,AMCR,Amcor plc,2022-05-03 17:30:00,False,False
+AME_2024-10-31,588,AME,"AMETEK, Inc.",2024-10-31 08:30:00,True,False
+AMT_2017-02-09,11664,AMT,American Tower Corporation,2017-02-09 12:00:00,False,False
+AMT_2020-04-29,637,AMT,American Tower Corporation,2020-04-29 08:30:00,False,False
+AMZN_2021-02-02,655,AMZN,"Amazon.com, Inc.",2021-02-02 17:30:00,False,False
+ANET_2021-02-18,676,ANET,Arista Networks Inc,2021-02-18 16:30:00,False,True
+AON_2015-05-01,11796,AON,Aon plc,2015-05-01 08:30:00,True,False
+AON_2016-02-05,11793,AON,Aon plc,2016-02-05 08:30:00,False,False
+AON_2020-07-31,714,AON,Aon plc,2020-07-31 08:30:00,False,False
+APH_2019-04-24,12004,APH,Amphenol Corporation,2019-04-24 13:00:00,False,False
+APH_2023-10-25,810,APH,Amphenol Corporation,2023-10-25 13:00:00,False,False
+APO_2017-11-01,12031,APO,"Apollo Global Management, Inc.",2017-11-01 10:00:00,False,False
+APO_2023-02-09,826,APO,"Apollo Global Management, Inc.",2023-02-09 09:42:00,False,True
+ATO_2017-02-08,12133,ATO,Atmos Energy Corporation,2017-02-08 08:00:00,False,False
+AVGO_2018-09-06,12234,AVGO,Broadcom Inc.,2018-09-06 17:00:00,False,False
+A_2021-02-16,7,A,"Agilent Technologies, Inc.",2021-02-16 16:30:00,False,False
+BAX_2024-02-08,1125,BAX,Baxter International Inc.,2024-02-08 09:28:00,False,False
+BBWI_2024-06-04,24801,BBWI,"Bath & Body Works, Inc.",2024-06-04 09:00:00,False,False
+BF.B_2019-06-05,12781,BF.B,Brown-Forman Corporation,2019-06-05 11:00:00,False,False
+BIO_2017-08-03,24888,BIO,"Bio-Rad Laboratories, Inc.",2017-08-03 17:00:00,False,False
+BKNG_2021-02-24,1288,BKNG,Booking Holdings Inc.,2021-02-24 16:30:00,False,True
+BLDR_2021-05-09,1337,BLDR,"Builders FirstSource, Inc.",2021-05-09 09:00:00,False,True
+BSX_2023-10-26,1450,BSX,Boston Scientific Corporation,2023-10-26 08:00:00,False,False
+BXP_2018-10-31,13287,BXP,"BXP, Inc.",2018-10-31 10:00:00,False,False
+CAH_2017-05-01,13435,CAH,"Cardinal Health, Inc.",2017-05-01 08:30:00,False,True
+CARR_2023-10-26,1580,CARR,Carrier Global Corporation,2023-10-26 07:30:00,False,False
+CAT_2018-07-30,13492,CAT,Caterpillar Inc.,2018-07-30 11:00:00,True,False
+CBOE_2022-11-04,1639,CBOE,"Cboe Global Markets, Inc.",2022-11-04 08:30:00,False,True
+CBRE_2021-10-28,1656,CBRE,"CBRE Group, Inc.",2021-10-28 08:30:00,False,False
+CCL_2017-12-19,24256,CCL,Carnival Corporation & plc,2017-12-19 10:00:00,False,False
+CHD_2015-05-07,13799,CHD,"Church & Dwight Co., Inc.",2015-05-07 10:00:00,False,False
+CI_2020-11-05,1872,CI,The Cigna Group,2020-11-05 08:30:00,False,False
+CL_2021-10-29,1917,CL,Colgate-Palmolive Company,2021-10-29 08:30:00,False,False
+CMCSA_2020-04-30,1959,CMCSA,Comcast Corporation,2020-04-30 08:30:00,False,False
+CME_2017-08-01,14092,CME,CME Group Inc.,2017-08-01 08:30:00,False,False
+CMI_2018-11-14,14166,CMI,Cummins Inc.,2018-11-14 09:00:00,False,False
+CNC_2024-08-27,2079,CNC,Centene Corporation,2024-08-27 08:30:00,True,False
+COP_2019-04-30,14365,COP,ConocoPhillips,2019-04-30 13:00:00,False,False
+CSGP_2024-10-22,2404,CSGP,"CoStar Group, Inc.",2024-10-22 17:00:00,False,False
+CTAS_2023-09-26,2448,CTAS,Cintas Corporation,2023-09-26 10:00:00,True,False
+CZR_2022-05-03,2568,CZR,"Caesars Entertainment, Inc.",2022-05-03 17:00:00,False,False
+DAL_2024-07-11,2617,DAL,"Delta Air Lines, Inc.",2024-07-11 10:00:00,False,False
+DELL_2020-05-28,2732,DELL,Dell Technologies Inc.,2020-05-28 17:30:00,False,False
+DHR_2020-01-30,14998,DHR,Danaher Corporation,2020-01-30 07:30:00,False,False
+DIS_2024-02-07,2871,DIS,The Walt Disney Company,2024-02-07 16:30:00,False,False
+DOW_2024-04-25,2975,DOW,Dow Inc.,2024-04-25 08:00:00,False,False
+DTE_2017-02-09,15212,DTE,DTE Energy Company,2017-02-09 09:00:00,True,False
+DUK_2016-11-04,15245,DUK,Duke Energy Corporation,2016-11-04 10:00:00,False,False
+DVA_2016-11-02,15292,DVA,DaVita Inc.,2016-11-02 17:00:00,False,False
+DXC_2018-08-07,25759,DXC,DXC Technology Company,2018-08-07 17:00:00,False,False
+ECL_2018-07-31,15460,ECL,Ecolab Inc.,2018-07-31 13:00:00,False,False
+EOG_2018-08-03,15719,EOG,"EOG Resources, Inc.",2018-08-03 10:00:00,False,False
+ETR_2023-02-16,3546,ETR,Entergy Corporation,2023-02-16 11:00:00,False,False
+EVRG_2021-08-05,3565,EVRG,"Evergy, Inc.",2021-08-05 08:00:00,False,False
+EXPE_2020-02-13,16025,EXPE,"Expedia Group, Inc.",2020-02-13 16:30:00,False,False
+EXR_2018-02-21,16030,EXR,Extra Space Storage Inc.,2018-02-21 13:00:00,True,False
+FANG_2019-05-08,16096,FANG,"Diamondback Energy, Inc.",2019-05-08 09:00:00,False,False
+FAST_2020-04-14,3714,FAST,Fastenal Company,2020-04-14 10:00:00,False,True
+FITB_2022-07-21,3915,FITB,Fifth Third Bancorp,2022-07-21 09:00:00,False,False
+FLS_2018-02-16,27267,FLS,Flowserve Corporation,2018-02-16 11:00:00,False,True
+FOXA_2020-08-04,3926,FOXA,Fox Corporation,2020-08-04 17:30:00,False,False
+GDDY_2023-08-03,4066,GDDY,GoDaddy Inc.,2023-08-03 17:00:00,False,False
+GILD_2016-02-02,16483,GILD,"Gilead Sciences, Inc.",2016-02-02 16:30:00,False,False
+GL_2019-07-26,16541,GL,Globe Life Inc.,2019-07-26 11:00:00,False,False
+GOOGL_2016-07-29,16624,GOOGL,Alphabet Inc.,2016-07-29 16:30:00,False,False
+GPC_2020-02-19,16678,GPC,Genuine Parts Company,2020-02-19 11:00:00,False,False
+GS_2019-07-16,16735,GS,"The Goldman Sachs Group, Inc.",2019-07-16 09:30:00,True,False
+GWW_2019-01-24,16764,GWW,"W.W. Grainger, Inc.",2019-01-24 11:00:00,False,False
+HAS_2020-10-26,4407,HAS,"Hasbro, Inc.",2020-10-26 08:30:00,False,False
+HBAN_2020-07-23,4429,HBAN,Huntington Bancshares Incorporated,2020-07-23 09:00:00,False,False
+HCA_2018-05-01,16918,HCA,"HCA Healthcare, Inc.",2018-05-01 11:00:00,False,False
+HD_2017-02-21,16951,HD,"The Home Depot, Inc.",2017-02-21 09:00:00,False,True
+HII_2023-05-04,4539,HII,"Huntington Ingalls Industries, Inc.",2023-05-04 11:25:00,False,False
+HOG_2021-02-02,27889,HOG,"Harley-Davidson, Inc.",2021-02-02 09:00:00,False,False
+HP_2015-04-23,27919,HP,"Helmerich & Payne, Inc.",2015-04-23 11:00:00,False,False
+HP_2018-11-16,27929,HP,"Helmerich & Payne, Inc.",2018-11-16 11:00:00,False,False
+HP_2020-07-29,27938,HP,"Helmerich & Payne, Inc.",2020-07-29 12:00:00,False,False
+HRB_2017-12-06,27637,HRB,"H&R Block, Inc.",2017-12-06 08:30:00,False,False
+HUBB_2024-01-30,4747,HUBB,Hubbell Incorporated,2024-01-30 10:00:00,True,False
+IFF_2022-11-08,4891,IFF,International Flavors & Fragrances Inc.,2022-11-08 09:00:00,False,False
+ILMN_2022-08-11,25223,ILMN,"Illumina, Inc.",2022-08-11 17:00:00,False,False
+INCY_2017-05-04,17493,INCY,Incyte Corporation,2017-05-04 10:00:00,False,False
+INCY_2019-07-30,17500,INCY,Incyte Corporation,2019-07-30 08:00:00,False,False
+INCY_2024-02-13,4915,INCY,Incyte Corporation,2024-02-13 08:00:00,False,False
+INTC_2020-07-23,4926,INTC,Intel Corporation,2020-07-23 17:00:00,False,False
+INTU_2024-11-21,4966,INTU,Intuit Inc.,2024-11-21 16:30:00,False,False
+IQV_2018-10-22,17681,IQV,IQVIA Holdings Inc.,2018-10-22 09:00:00,False,False
+JPM_2022-01-14,5327,JPM,JPMorgan Chase & Co.,2022-01-14 08:30:00,False,False
+KIM_2018-07-26,18116,KIM,Kimco Realty Corporation,2018-07-26 10:00:00,False,False
+LEN_2016-12-19,18431,LEN,Lennar Corporation,2016-12-19 11:00:00,True,False
+LEN_2017-03-21,18438,LEN,Lennar Corporation,2017-03-21 11:00:00,False,False
+LEN_2017-10-03,18436,LEN,Lennar Corporation,2017-10-03 11:00:00,False,False
+LH_2022-10-27,5692,LH,Labcorp Holdings Inc.,2022-10-27 09:00:00,False,False
+LKQ_2019-02-28,18454,LKQ,LKQ Corporation,2019-02-28 08:00:00,False,False
+LLY_2024-10-30,5805,LLY,Eli Lilly and Company,2024-10-30 10:00:00,True,False
+LRCX_2016-04-21,30431,LRCX,Lam Research Corporation,2016-04-21 17:00:00,False,False
+LRCX_2017-10-17,30441,LRCX,Lam Research Corporation,2017-10-17 17:00:00,True,False
+LRCX_2024-10-23,5891,LRCX,Lam Research Corporation,2024-10-23 17:00:00,False,True
+LUMN_2024-02-06,26083,LUMN,"Lumen Technologies, Inc.",2024-02-06 17:00:00,False,False
+LYB_2016-04-22,18685,LYB,LyondellBasell Industries N.V.,2016-04-22 11:00:00,False,False
+MAA_2022-10-27,6048,MAA,"Mid-America Apartment Communities, Inc.",2022-10-27 10:00:00,False,False
+MAC_2017-02-07,28123,MAC,The Macerich Company,2017-02-07 14:00:00,False,False
+MAT_2019-10-30,28423,MAT,"Mattel, Inc.",2019-10-30 17:00:00,False,False
+MCD_2024-04-30,6121,MCD,McDonald's Corporation,2024-04-30 08:30:00,False,False
+MCHP_2022-05-09,6131,MCHP,Microchip Technology Incorporated,2022-05-09 17:00:00,False,False
+MDT_2019-11-19,6215,MDT,Medtronic plc,2019-11-19 08:00:00,False,False
+MGM_2018-04-26,19110,MGM,MGM Resorts International,2018-04-26 11:00:00,False,False
+MKC_2017-01-25,19170,MKC,"McCormick & Company, Incorporated",2017-01-25 08:00:00,False,True
+MNST_2016-08-05,19308,MNST,Monster Beverage Corporation,2016-08-05 17:00:00,False,False
+MRK_2022-07-28,6561,MRK,"Merck & Co., Inc.",2022-07-28 08:00:00,False,False
+MSCI_2024-01-30,6626,MSCI,MSCI Inc.,2024-01-30 11:00:00,False,False
+MSFT_2015-10-23,19560,MSFT,Microsoft Corporation,2015-10-23 17:30:00,False,False
+MS_2015-04-20,19504,MS,Morgan Stanley,2015-04-20 12:00:00,False,False
+M_2020-07-01,28029,M,"Macy's, Inc.",2020-07-01 08:00:00,False,False
+NDAQ_2017-07-26,19749,NDAQ,"Nasdaq, Inc.",2017-07-26 08:00:00,False,True
+NEM_2018-04-26,19836,NEM,Newmont Corporation,2018-04-26 10:00:00,False,True
+NI_2020-11-02,6891,NI,NiSource Inc.,2020-11-02 11:00:00,False,False
+NKE_2015-03-19,19947,NKE,"NIKE, Inc.",2015-03-19 17:00:00,False,False
+NSC_2022-01-26,7000,NSC,Norfolk Southern Corporation,2022-01-26 08:45:00,False,False
+NUE_2023-01-26,7069,NUE,Nucor Corporation,2023-01-26 14:00:00,False,False
+NVDA_2017-02-09,20257,NVDA,NVIDIA Corporation,2017-02-09 17:00:00,False,False
+NVDA_2023-05-24,7101,NVDA,NVIDIA Corporation,2023-05-24 17:00:00,False,False
+ODFL_2019-04-25,20319,ODFL,"Old Dominion Freight Line, Inc.",2019-04-25 10:00:00,False,False
+ODFL_2022-02-02,7175,ODFL,"Old Dominion Freight Line, Inc.",2022-02-02 10:00:00,False,False
+OMC_2021-07-20,7219,OMC,Omnicom Group Inc.,2021-07-20 08:30:00,False,False
+O_2022-08-04,7160,O,Realty Income Corporation,2022-08-04 14:30:00,False,False
+O_2024-02-21,7162,O,Realty Income Corporation,2024-02-21 14:00:00,True,False
+PANW_2020-05-21,7342,PANW,"Palo Alto Networks, Inc.",2020-05-21 16:30:00,False,False
+PANW_2021-08-23,7345,PANW,"Palo Alto Networks, Inc.",2021-08-23 16:30:00,False,False
+PG_2022-04-20,7562,PG,The Procter & Gamble Company,2022-04-20 08:30:00,False,False
+PKG_2018-10-25,20952,PKG,Packaging Corporation of America,2018-10-25 09:00:00,False,False
+PKG_2021-01-28,7641,PKG,Packaging Corporation of America,2021-01-28 09:30:00,False,False
+PM_2019-10-17,21034,PM,Philip Morris International Inc.,2019-10-17 09:00:00,False,False
+PNC_2022-10-14,7732,PNC,"The PNC Financial Services Group, Inc.",2022-10-14 11:00:00,False,False
+PNR_2021-01-28,7744,PNR,Pentair plc,2021-01-28 09:00:00,False,False
+PNW_2018-05-02,21142,PNW,Pinnacle West Capital Corporation,2018-05-02 12:00:00,False,False
+PODD_2022-08-07,7796,PODD,Insulet Corporation,2022-08-07 16:30:00,False,False
+PPG_2018-04-19,21184,PPG,"PPG Industries, Inc.",2018-04-19 14:00:00,True,False
+PPL_2022-08-03,7859,PPL,PPL Corporation,2022-08-03 11:00:00,True,False
+PPL_2023-02-17,7857,PPL,PPL Corporation,2023-02-17 11:00:00,False,True
+PPL_2024-11-01,7866,PPL,PPL Corporation,2024-11-01 11:00:00,False,False
+PRGO_2015-08-05,26888,PRGO,Perrigo Company plc,2015-08-05 10:00:00,False,False
+PRGO_2018-11-08,26899,PRGO,Perrigo Company plc,2018-11-08 08:30:00,True,False
+PWR_2019-10-31,21379,PWR,"Quanta Services, Inc.",2019-10-31 09:00:00,False,False
+PYPL_2019-04-24,21401,PYPL,"PayPal Holdings, Inc.",2019-04-24 17:00:00,False,False
+RCL_2023-10-26,8032,RCL,Royal Caribbean Cruises Ltd.,2023-10-26 11:00:00,False,False
+REG_2021-05-07,8047,REG,Regency Centers Corporation,2021-05-07 11:00:00,False,False
+RJF_2022-07-28,8112,RJF,"Raymond James Financial, Inc.",2022-07-28 08:15:00,False,False
+RL_2022-05-24,8132,RL,Ralph Lauren Corporation,2022-05-24 09:00:00,False,False
+RL_2023-11-08,8142,RL,Ralph Lauren Corporation,2023-11-08 09:00:00,False,False
+ROL_2021-10-27,8197,ROL,"Rollins, Inc.",2021-10-27 10:00:00,True,False
+ROST_2024-08-22,8251,ROST,"Ross Stores, Inc.",2024-08-22 04:15:00,False,False
+SCHW_2023-07-21,8366,SCHW,The Charles Schwab Corporation,2023-07-21 12:27:06,False,False
+SIG_2016-11-22,28756,SIG,Signet Jewelers Limited,2016-11-22 08:30:00,False,False
+SLB_2017-01-20,21963,SLB,Schlumberger Limited,2017-01-20 08:30:00,False,False
+SLG_2017-07-20,27303,SLG,SL Green Realty Corp.,2017-07-20 14:00:00,False,False
+SNA_2017-07-20,22009,SNA,Snap-on Incorporated,2017-07-20 10:00:00,False,True
+SNA_2021-04-22,8468,SNA,Snap-on Incorporated,2021-04-22 10:00:00,False,False
+SNPS_2024-02-21,8501,SNPS,"Synopsys, Inc.",2024-02-21 17:00:00,False,False
+SO_2016-07-27,22065,SO,The Southern Company,2016-07-27 13:00:00,False,False
+STZ_2017-04-06,22258,STZ,"Constellation Brands, Inc.",2017-04-06 10:30:00,False,False
+SWKS_2023-08-07,8745,SWKS,"Skyworks Solutions, Inc.",2023-08-07 16:30:00,False,False
+SYF_2021-10-19,8759,SYF,Synchrony Financial,2021-10-19 09:00:00,True,False
+SYY_2023-08-01,8808,SYY,Sysco Corporation,2023-08-01 10:00:00,False,True
+TAP_2023-02-21,8848,TAP,Molson Coors Beverage Company,2023-02-21 11:00:00,False,False
+TFC_2020-07-16,8971,TFC,Truist Financial Corporation,2020-07-16 08:00:00,False,False
+TJX_2020-05-21,9016,TJX,"The TJX Companies, Inc.",2020-05-21 11:00:00,True,False
+TSCO_2016-07-21,22737,TSCO,Tractor Supply Company,2016-07-21 17:00:00,False,True
+TSN_2015-11-24,22776,TSN,"Tyson Foods, Inc.",2015-11-24 09:00:00,False,False
+TSN_2023-08-07,9249,TSN,"Tyson Foods, Inc.",2023-08-07 09:00:00,False,False
+TTWO_2018-02-07,22797,TTWO,"Take-Two Interactive Software, Inc.",2018-02-07 16:30:00,False,False
+UNP_2023-01-24,9499,UNP,Union Pacific Corporation,2023-01-24 08:45:00,False,False
+VLO_2024-07-25,9636,VLO,Valero Energy Corporation,2024-07-25 10:00:00,False,True
+VNO_2021-08-03,26152,VNO,Vornado Realty Trust,2021-08-03 10:00:00,False,True
+VRTX_2017-10-25,23362,VRTX,Vertex Pharmaceuticals Incorporated,2017-10-25 16:30:00,False,False
+VST_2023-05-09,9744,VST,Vistra Corp.,2023-05-09 09:00:00,False,False
+VTRS_2017-05-10,31408,VTRS,Viatris Inc.,2017-05-10 10:00:00,False,True
+WDC_2016-04-29,23559,WDC,Western Digital Corporation,2016-04-29 17:00:00,True,False
+WHR_2017-10-24,25537,WHR,Whirlpool Corporation,2017-10-24 08:00:00,False,False
+WHR_2023-04-25,25563,WHR,Whirlpool Corporation,2023-04-25 11:55:00,False,False
+WM_2017-10-26,23674,WM,"Waste Management, Inc.",2017-10-26 10:00:00,False,False
+XRAY_2021-11-04,25414,XRAY,DENTSPLY SIRONA Inc.,2021-11-04 08:30:00,False,False
+YUM_2023-11-01,10267,YUM,"Yum! Brands, Inc.",2023-11-01 08:15:00,False,False
+ZION_2018-04-23,25473,ZION,"Zions Bancorporation, National Association",2018-04-23 17:30:00,False,False
+ZTS_2016-05-04,24064,ZTS,Zoetis Inc.,2016-05-04 08:30:00,False,False
+ZTS_2021-11-04,10322,ZTS,Zoetis Inc.,2021-11-04 08:30:00,False,False
