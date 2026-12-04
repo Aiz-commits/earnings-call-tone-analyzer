@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 5,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We are pleased to reaffirm our full year guidance, and we remain focused on execution and hitting the milestones and commitments that we've laid out.",
+      "what_it_shows": "Outlook is held steady despite a margin miss."
+    },
+    {
+      "quote": "We're obviously not happy with where we are right now.",
+      "what_it_shows": "Candid admission of underperformance."
+    },
+    {
+      "quote": "So I don't want to predict when we'll recover to 9%.",
+      "what_it_shows": "Declines to commit on the longer-term margin recovery."
+    }
+  ],
+  "summary": "Management sound measured and steady rather than bullish. They reaffirm the year but admit disappointment on margins and labor and supply risks, and avoid committing on future margins. Most answers are detailed and responsive, though several are long and lean on conservatism and timing.",
+  "dropped": []
+}

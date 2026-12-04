@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We also increased our full year guidance for [DATE] by $0.02.",
+      "what_it_shows": "Management raised the current-year outlook."
+    },
+    {
+      "quote": "With our FFO momentum this quarter and strong outlook for [DATE] that inflection point is now evident.",
+      "what_it_shows": "Strong conviction that growth is accelerating."
+    },
+    {
+      "quote": "So I don't feel comfortable talking about what a particular tenant's going to pay, Analyst 1.",
+      "what_it_shows": "A rare, mild refusal to give a specific detail."
+    }
+  ],
+  "summary": "Management sound very confident and upbeat, citing a beat, a raised outlook, a large dividend increase and strong preleased development. They acknowledge market volatility and a lost lease but downplay it. Q&A answers are mostly open and detailed, with only occasional declines on specifics.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we are guardedly optimistic for our gradual economic recovery.",
+      "what_it_shows": "Optimism is explicitly tempered."
+    },
+    {
+      "quote": "Our sentiment has improved from 90-days ago due to the recent trends we're seeing and the actions we've taken to better position the bank for success going forward.",
+      "what_it_shows": "Management sounds modestly more positive than before."
+    },
+    {
+      "quote": "So it's very, very difficult to project where this is not felt yet.",
+      "what_it_shows": "Heavy uncertainty is stressed when asked about future credit costs."
+    }
+  ],
+  "summary": "Management sound steady and modestly upbeat but cautious, repeatedly stressing uncertainty and limiting outlook to one quarter. They answer most questions directly with detail, though they decline to forecast reserve builds and some modelling specifics.",
+  "dropped": []
+}

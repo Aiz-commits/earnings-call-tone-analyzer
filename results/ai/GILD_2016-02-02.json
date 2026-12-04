@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "we feel very confident that our label is very strong and that we're very much supported by the real-world data",
+      "what_it_shows": "Management express strong conviction about their competitive position."
+    },
+    {
+      "quote": "We're not going to say what our assumption is around the tax outcome.",
+      "what_it_shows": "Management decline to give specifics on a pricing risk when pressed."
+    },
+    {
+      "quote": "we can't tell you about revenue growth beyond",
+      "what_it_shows": "Management refuse to speak to growth beyond the guided year."
+    }
+  ],
+  "summary": "Management sound confident and measured, stressing pipeline strength, market position and shareholder returns. They also acknowledge pricing pressure, lower revenue per patient and a sales outlook below the prior year. They answer many questions with detail but decline specifics on pricing assumptions and longer-term growth.",
+  "dropped": []
+}

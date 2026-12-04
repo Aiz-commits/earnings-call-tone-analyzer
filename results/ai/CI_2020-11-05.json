@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we are confident that we will achieve our updated [DATE] revenue and EPS outlook",
+      "what_it_shows": "Management express conviction in the revised near-term outlook."
+    },
+    {
+      "quote": "yes, we are reaffirming the $20 to $21 target and I don’t think there’s any ambiguity on that.",
+      "what_it_shows": "Firm, direct commitment to the longer-term target."
+    },
+    {
+      "quote": "So I would not call out any particular initiative or program.",
+      "what_it_shows": "Declines to give specifics on cost savings when asked."
+    }
+  ],
+  "summary": "Management sound steady and confident, calling results strong and in line with expectations while acknowledging pandemic-related cost pressure and an adverse reserve item. Q&A answers are long and mostly responsive, with occasional broad or non-specific replies on savings and next-year detail.",
+  "dropped": []
+}

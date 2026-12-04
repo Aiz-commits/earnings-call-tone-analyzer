@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "I'm especially encouraged that our orders in the third quarter did exceed prior year levels, and that's an encouraging sign going forward.",
+      "what_it_shows": "Management points to a concrete positive signal while sales are falling."
+    },
+    {
+      "quote": "So, I view this as a bit of a pause. I don't take an overly macro view of what's happening right now.",
+      "what_it_shows": "Downplays industrial weakness as temporary and confident in the longer term."
+    },
+    {
+      "quote": "I have a hard time guiding this market 90 days out. I'm generally wrong when I do that",
+      "what_it_shows": "Candid admission of low visibility rather than evasion."
+    }
+  ],
+  "summary": "Management sound confident and proud despite declining sales, leaning on strong margins, cash flow, AI demand and acquisitions. They frame weak areas as pauses. Answers are long and open, with candid admissions about limited visibility and little dodging.",
+  "dropped": []
+}

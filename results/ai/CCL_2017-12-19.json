@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We are very comfortable with our capacity growth in the coming years.",
+      "what_it_shows": "Management firmly reassures on a topic investors worry about."
+    },
+    {
+      "quote": "we remain on track to deliver double-digit return on invested capital to shareholders in [DATE]",
+      "what_it_shows": "Clear commitment to a stated target."
+    },
+    {
+      "quote": "Conceptually, we can answer we won’t dimensionalize it with percentages anything",
+      "what_it_shows": "Declines to quantify a benefit when pressed."
+    }
+  ],
+  "summary": "Management sound upbeat and proud of record results, stressing strong bookings and higher prices. Q&A is mostly direct and reassuring, with repeated 'best guidance' and 'conservative' framing on the outlook, and some reluctance to quantify details or break guidance down.",
+  "dropped": []
+}

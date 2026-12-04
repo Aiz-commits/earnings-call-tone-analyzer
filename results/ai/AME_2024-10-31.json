@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Given our third quarter results, we are raising our earnings guidance for the full year.",
+      "what_it_shows": "Clear, committed step up in the outlook."
+    },
+    {
+      "quote": "But whether the destock occurs or not, we're going to make money.",
+      "what_it_shows": "Strong conviction about profitability despite weak demand pockets."
+    },
+    {
+      "quote": "we don't give guidance at this time of the year. So, we're going to stay away from that and talking about next year",
+      "what_it_shows": "Polite, routine refusal to discuss next-year guidance."
+    }
+  ],
+  "summary": "Management sound confident and pleased, stressing record cash flow, strong margins and a raised outlook while acknowledging destocking and project delays as temporary. Q&A answers are generally open and detailed, with a few polite refusals on next-year guidance and order forecasting, and some optimistic hedging on China and semiconductors.",
+  "dropped": []
+}

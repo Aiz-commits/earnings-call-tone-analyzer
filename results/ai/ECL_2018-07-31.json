@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "we feel confident we will deliver within our $5.30 to $5.50 range",
+      "what_it_shows": "Management firmly reaffirms its earnings outlook despite cost headwinds."
+    },
+    {
+      "quote": "So I don't believe we're anywhere near running out of margin room.",
+      "what_it_shows": "Strong long-term conviction about margin expansion."
+    },
+    {
+      "quote": "the business is not performing to our expectation.",
+      "what_it_shows": "Management openly admits weakness in a segment rather than deflecting."
+    }
+  ],
+  "summary": "Management sound confident and steady, reaffirming the outlook while acknowledging cost pressure. In Q&A they give long, detailed, direct answers and openly concede weak areas such as Europe and Healthcare, with little evasion.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Even with these new costs, we are raising our [DATE] outlook.",
+      "what_it_shows": "Management commits to a higher outlook despite acknowledged tariff costs."
+    },
+    {
+      "quote": "We feel good about the state of our business.",
+      "what_it_shows": "Repeated, plain statement of confidence in current conditions."
+    },
+    {
+      "quote": "So, I would be hesitant to frame it that way.",
+      "what_it_shows": "A mild, polite refusal to confirm an analyst's framing of the business mix."
+    }
+  ],
+  "summary": "Management sound very confident and proud of record results, and they raise the full-year outlook while naming tariff and freight costs. In Q&A they mostly answer directly and clarify points, with a few polite sidesteps on mix numbers and cash flow.",
+  "dropped": []
+}

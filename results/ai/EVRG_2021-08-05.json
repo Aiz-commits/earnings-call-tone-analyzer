@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "we are reaffirming our [DATE] adjusted EPS guidance of $3.20 to $3.40 per share",
+      "what_it_shows": "Management explicitly holds its earnings outlook."
+    },
+    {
+      "quote": "we would be disappointed if our results in [DATE] don't end up in the top half for the full year",
+      "what_it_shows": "Signals confidence the year will land in the upper part of the range."
+    },
+    {
+      "quote": "the mix, I can't quote that off the top of the head",
+      "what_it_shows": "A minor detail is not available, but the answer is otherwise open."
+    }
+  ],
+  "summary": "Management sound calm, steady and mildly upbeat, reaffirming guidance and long-term targets while noting some softer demand and timing items. In Q&A, with few questions, they answer directly and openly, only promising more detail at an upcoming investor event.",
+  "dropped": []
+}

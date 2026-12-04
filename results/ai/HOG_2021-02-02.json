@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "In the past years, we’ve over-committed and under-delivered. We are now committed to setting realistic expectations and we know that execution is everything.",
+      "what_it_shows": "Openly admits past misses and frames targets as deliberately conservative."
+    },
+    {
+      "quote": "We feel confident that no matter what, we will achieve, and that’s great progress, and from there on it’s unlocking further potential.",
+      "what_it_shows": "Firm conviction in meeting the multi-year targets."
+    },
+    {
+      "quote": "No, we’re not providing direct guidance on that.",
+      "what_it_shows": "Some details are plainly declined."
+    }
+  ],
+  "summary": "Management sound confident and energetic about a new multi-year plan, while deliberately setting modest targets after a history of missing. Analyst questions get mostly direct, detailed replies, with a few polite refusals to give specifics on retail, market share and electric timing.",
+  "dropped": []
+}

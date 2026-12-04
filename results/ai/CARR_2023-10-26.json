@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "I am very proud of our team for delivering another strong quarter, enabling us to again increase our full year guidance.",
+      "what_it_shows": "Management opens with a clear, upbeat message and raised guidance."
+    },
+    {
+      "quote": "We are 100% confident in that.",
+      "what_it_shows": "Strong conviction about the long-term demand trend in a key market."
+    },
+    {
+      "quote": "So we're taking a sober look at what ACT is saying for next year",
+      "what_it_shows": "Some measured realism about industry data despite the overall optimism."
+    }
+  ],
+  "summary": "Management sound very confident, citing strong quarter results and a raised outlook. In Q&A they answer in detail and directly, openly discussing weak areas like residential volumes and Europe heat pump subsidies, while staying firmly optimistic.",
+  "dropped": []
+}

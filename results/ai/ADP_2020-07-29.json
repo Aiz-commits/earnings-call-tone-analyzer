@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Accordingly, as we set our expectations for the coming year, we believe that the worst is behind us.",
+      "what_it_shows": "Cautious optimism about the outlook."
+    },
+    {
+      "quote": "But the global economic recovery over the coming quarters will be gradual.",
+      "what_it_shows": "Tempers optimism with a realistic caveat."
+    },
+    {
+      "quote": "Listen there is a lot of smart analysts out there and industry analysts out there that would probably be better answering that question.",
+      "what_it_shows": "A mild deflection on one long-term question."
+    }
+  ],
+  "summary": "Management sound measured and resilient in a severe downturn. They give a guarded outlook with falling revenue and margins, stress that the worst is likely past, and keep investing for the long term. In Q&A they are open and thorough, with only occasional deflection on uncertain items.",
+  "dropped": []
+}

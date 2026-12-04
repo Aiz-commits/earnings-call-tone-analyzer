@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "which gives us cautious optimism heading into what is typically a seasonally strong quarter.",
+      "what_it_shows": "Optimism is explicitly tempered with caution in the prepared remarks."
+    },
+    {
+      "quote": "we're right on track.",
+      "what_it_shows": "Reaffirms the full-year earnings target without raising it."
+    },
+    {
+      "quote": "we are very optimistic about where we're going to be with that project",
+      "what_it_shows": "Clear conviction when discussing a growth investment."
+    }
+  ],
+  "summary": "Management sound measured but constructive: prepared remarks stress cautious optimism and watching macro risks, while Q&A answers are direct, detailed and increasingly upbeat about recovery. No dodging; the earlier outlook is reaffirmed rather than changed.",
+  "dropped": []
+}

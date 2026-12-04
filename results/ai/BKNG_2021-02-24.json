@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 6,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "there is considerable uncertainty regarding the exact shape and timing of the recovery for travel.",
+      "what_it_shows": "Management hedges on the outlook and avoids firm commitments."
+    },
+    {
+      "quote": "However, I am more confident than ever in our long-term future and we will at some point see a strong recovery in travel demand.",
+      "what_it_shows": "Long-term conviction is expressed despite near-term caution."
+    },
+    {
+      "quote": "I am not going to give away the playbook here.",
+      "what_it_shows": "A mild, polite refusal to detail strategy in response to an analyst question."
+    }
+  ],
+  "summary": "Management are cautious about near-term conditions and explicitly decline detailed guidance because of uncertainty, yet voice strong long-term confidence and pride in cost actions. In Q&A they answer mostly directly, with occasional rambling or polite declines on strategy and M&A.",
+  "dropped": []
+}

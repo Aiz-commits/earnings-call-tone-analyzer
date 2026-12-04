@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "we are raising our [DATE] guidance for organic sales growth from 2% to 3% to 3%.",
+      "what_it_shows": "Management raised parts of its outlook after a strong quarter."
+    },
+    {
+      "quote": "It's just too early in the year to get even more bullish, given the ongoing uncertainty about the worldwide economy, currency rates and competitive activity.",
+      "what_it_shows": "A measured caution tempers an otherwise confident message."
+    },
+    {
+      "quote": "I'm still probably in a yellow light but I feel there's more green creeping in, every month go by.",
+      "what_it_shows": "Optimistic but careful about the consumer backdrop."
+    }
+  ],
+  "summary": "Management sound proud and upbeat, citing share gains, record results and a raised outlook, with only mild caution about the economy and currency. In Q&A they answer openly and at length, declining only to discuss unannounced products and competitors' moves.",
+  "dropped": []
+}

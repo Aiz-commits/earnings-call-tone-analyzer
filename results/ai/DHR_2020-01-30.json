@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "Our fourth quarter results wrapped up a tremendous [DATE] for the Company.",
+      "what_it_shows": "Strongly upbeat framing of results."
+    },
+    {
+      "quote": "We're really, really very pleased with how Pall performed in the quarter double-digit core growth in the quarter",
+      "what_it_shows": "Clear conviction about a key business."
+    },
+    {
+      "quote": "we haven't incorporated any of that into any guidance. But it's just too early to tell. We're hoping for the best.",
+      "what_it_shows": "Honest uncertainty about an external health risk."
+    }
+  ],
+  "summary": "Management sound very confident and enthusiastic, citing broad share gains, margin expansion and a favorable financing outcome. Answers to analysts are open, detailed and direct. The only visible caution is a deliberately prudent growth plan and admitted uncertainty about the outside health situation in China.",
+  "dropped": []
+}

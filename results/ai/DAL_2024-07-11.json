@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "we remain confident in our full year guidance for earnings of $6 to $7 per share, free cash flow of $3 billion to $4 billion, and leverage of 2.5 times",
+      "what_it_shows": "Management reaffirms its full-year outlook with confidence."
+    },
+    {
+      "quote": "But I don't really want to get into trying to figure out what Q4 is here.",
+      "what_it_shows": "Declines to give detail on the fourth quarter."
+    },
+    {
+      "quote": "I think you're going to have to come to Investor Day to hear more about that.",
+      "what_it_shows": "Defers a product question to a later event."
+    }
+  ],
+  "summary": "Management sound confident and proud, reaffirming the full-year outlook while openly admitting a revenue disappointment and blaming industry oversupply for it. Q&A is mostly direct, but several questions on 2025 plans, debt targets and Q4 are deferred to a later investor event.",
+  "dropped": []
+}

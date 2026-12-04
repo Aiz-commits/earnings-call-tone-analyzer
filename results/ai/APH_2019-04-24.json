@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We now expect a more significant full year sales decline than previously thought, with sales down in the 30% range for the full year.",
+      "what_it_shows": "Management openly cut the outlook for the weakest market."
+    },
+    {
+      "quote": "first and foremost, this is not a share loss.",
+      "what_it_shows": "Management pushes back firmly and explains the cause when pressed on the weakness."
+    },
+    {
+      "quote": "We were not undercut by anybody.",
+      "what_it_shows": "Direct, assertive answer to repeated questions on the shortfall."
+    }
+  ],
+  "summary": "Management sound proud and upbeat, stressing diversification and strong execution, while openly cutting the full-year outlook because of one weak market. Answers are mostly direct and patient, with some repetition and cheerful deflection on how much further that market could move.",
+  "dropped": []
+}

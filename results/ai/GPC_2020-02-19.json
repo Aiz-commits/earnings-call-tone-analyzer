@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We fully expect these steps to best position the company for improved profitability",
+      "what_it_shows": "Confident framing of the restructuring despite heavy one-time charges."
+    },
+    {
+      "quote": "We have not felt any downward pressure on our numbers from our customers at this point",
+      "what_it_shows": "Reassuring but appropriately cautious on an uncertain external risk."
+    },
+    {
+      "quote": "I tend not to dwell on it that much anymore since there's not a heck of a lot we can do about it.",
+      "what_it_shows": "Plain, slightly casual dismissal of weather as a concern."
+    }
+  ],
+  "summary": "Management sound steady and moderately confident, leaning on cost savings and cautious full-year targets rather than strong growth. They acknowledge weakness in industrial, business products and Europe, and answer analyst questions directly with specifics and little evasion.",
+  "dropped": []
+}

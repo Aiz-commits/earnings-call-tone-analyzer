@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We are very happy with our performance in the U.S. in [DATE].",
+      "what_it_shows": "Upbeat, clear pride in the main business's results."
+    },
+    {
+      "quote": "it is a bit of a soft landing",
+      "what_it_shows": "Candid, measured framing of the outlook assumptions."
+    },
+    {
+      "quote": "this was a very hard reset and that's why we're backing off of the margin targets for [DATE]",
+      "what_it_shows": "Openly admits a weaker outlook for one troubled unit."
+    }
+  ],
+  "summary": "Management sound confident and proud of the year, backing strong share gains and cost discipline, while openly admitting Canada is weaker and the new-year range is wide. Answers to analysts are direct and detailed, with only small refusals to quantify rebates or specifics.",
+  "dropped": []
+}

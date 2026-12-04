@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 4,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 6,
+  "evidence": [
+    {
+      "quote": "Despite these headwinds, the odds are that we'll be roughly flat year-over-year, but there are reasonable probabilities on either side of that.",
+      "what_it_shows": "Next-year outlook is hedged and uncertain."
+    },
+    {
+      "quote": "we've decided that disclosing that is not in your best interests",
+      "what_it_shows": "Declines to give a figure an analyst asked for."
+    },
+    {
+      "quote": "Unfortunately, I don't think we're good enough yet to give you an empirical answer for that.",
+      "what_it_shows": "Cannot or will not commit on timing of benefits."
+    }
+  ],
+  "summary": "Management sound defensive and cautious, spending much of the call explaining a regulatory controversy and blaming outside factors. Guidance is mixed, with ranges updated or narrowed and next year hedged. Several analyst questions get partial answers, deferrals or refusals to disclose figures.",
+  "dropped": []
+}

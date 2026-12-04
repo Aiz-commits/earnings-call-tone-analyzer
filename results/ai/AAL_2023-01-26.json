@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Demand remains strong and our revenue performance is in line with our expectations following our strong holiday performance.",
+      "what_it_shows": "Management sounds upbeat and assured about demand."
+    },
+    {
+      "quote": "We're tremendously proud of what the team has accomplished over the past year.",
+      "what_it_shows": "Strong pride and conviction in results."
+    },
+    {
+      "quote": "I don't have a number that I'm ready to give right here today, but it's something we're going to stay tight with.",
+      "what_it_shows": "Occasional polite deferral on a detail, but otherwise direct."
+    }
+  ],
+  "summary": "Management sound confident and proud, stressing strong demand, reliable operations and debt reduction. Outlook is given clearly with few caveats. In Q&A they answer most questions directly and at length, with only a couple of mild deferrals.",
+  "dropped": []
+}

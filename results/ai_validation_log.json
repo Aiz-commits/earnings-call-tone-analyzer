@@ -1,0 +1,24 @@
+{
+  "main": {
+    "validated": 93,
+    "failed": {},
+    "messages": {
+      "BBWI_2024-06-04": [
+        "dropped quote (empty or over 30 words): 'Through strong execution, we continued our progress against our strategic priorities, managing our profitability and at the same time, building toward our anticipated return to sales growth in the second half.'"
+      ],
+      "BF.B_2019-06-05": [
+        "dropped quote (empty or over 30 words): \"So, generally call it a good year in maintaining consumer momentum, not a great year given all the headwinds that we're facing to the bottom-line, but still a good year for us.\""
+      ],
+      "BSX_2023-10-26": [
+        "dropped quote not found in text: \"we're raising our full-year adjusted EPS range to $1.99 to $2.02.\""
+      ],
+      "CTAS_2023-09-26": [
+        "dropped quote (empty or over 30 words): 'We are increasing our financial guidance. We are raising our annual revenue expectations from a range of $9.35 billion to $9.5 billion to a range of $9.4 billion to $9.52 billion'",
+        "dropped quote (empty or over 30 words): \"So we like where we're positioned. We like the momentum in our business, and we like how we're growing it as well, and we think it's -- it bodes well for the future.\""
+      ],
+      "DELL_2020-05-28": [
+        "dropped quote not found in text: \"So look, again, I'm not going to parse the guidance.\""
+      ]
+    }
+  }
+}

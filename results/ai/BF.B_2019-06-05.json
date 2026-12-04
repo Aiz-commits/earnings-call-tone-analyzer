@@ -1,0 +1,20 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We've a lot of reasons to be optimistic, I think about fiscal '20 and beyond.",
+      "what_it_shows": "Management projects long-term optimism despite near-term pressure."
+    },
+    {
+      "quote": "So, we are certainly facing a few short-term challenges.",
+      "what_it_shows": "Acknowledges pressure while framing it as temporary."
+    }
+  ],
+  "summary": "Management sound upbeat on the long-term story and brand strength but openly admit tariff, currency and input-cost pressure on margins and a disappointing US finish. They frame problems as temporary. Questions are answered at length and mostly directly, with only a few vague or deflected points.",
+  "dropped": [
+    "So, generally call it a good year in …"
+  ]
+}

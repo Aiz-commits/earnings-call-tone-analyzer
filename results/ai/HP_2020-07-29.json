@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 4,
+  "confidence_qa": 4,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "While the near-term outlook is uncertain, we believe there is an improved future state for our industry.",
+      "what_it_shows": "Cautious optimism built on a long-term view rather than near-term visibility."
+    },
+    {
+      "quote": "I just don't see a lot of opportunity for a material improvement in rig count in ‘20.",
+      "what_it_shows": "Candid, subdued view of near-term activity."
+    },
+    {
+      "quote": "So I know it's not a direct answer to your question.",
+      "what_it_shows": "Acknowledges sidestepping a question on durable technology advantage."
+    }
+  ],
+  "summary": "Management sound sober and defensive of the franchise amid a severe downturn. They stress cost cuts, liquidity and new technology, but offer little near-term visibility and repeatedly call the outlook a clouded crystal ball. Answers are polite, with moderate vagueness on margins and pricing.",
+  "dropped": []
+}

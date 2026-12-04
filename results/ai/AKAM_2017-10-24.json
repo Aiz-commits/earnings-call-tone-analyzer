@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "In summary, I remain very confident about the Company's prospects for future growth.",
+      "what_it_shows": "The CEO closes the prepared remarks with a strong, unhedged statement of conviction."
+    },
+    {
+      "quote": "if the holiday season and the e-commerce season is strong, we would expect to be kind of towards the higher end of our guidance.",
+      "what_it_shows": "Next-quarter outlook is framed conditionally and tied to factors management says it does not control."
+    },
+    {
+      "quote": "I don't think it would be appropriate to talk about the price for Nominum.",
+      "what_it_shows": "The CFO declines a direct analyst question, one of a few polite refusals."
+    }
+  ],
+  "summary": "Management sound upbeat and assured in the prepared remarks, stressing strong results and momentum. In Q&A they stay mostly confident and answer directly, though some answers are long, repeat talking points, or politely decline details. The next-quarter outlook is given with caveats about seasonality.",
+  "dropped": []
+}

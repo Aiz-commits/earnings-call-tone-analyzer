@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we don’t know when we will be through the worst nor do we know the shape of the global economic recovery",
+      "what_it_shows": "Management openly admit deep uncertainty about the outlook."
+    },
+    {
+      "quote": "circumstances are changing rapidly in this environment, making it impossible to offer anything but highly caveated commentary.",
+      "what_it_shows": "Heavy hedging on forward statements."
+    },
+    {
+      "quote": "I don’t think we would trade positions with anybody.",
+      "what_it_shows": "Still expresses strong underlying confidence in the franchise."
+    }
+  ],
+  "summary": "Management balance candour about severe near-term damage in several businesses with firm belief in the core broadband franchise and an eventual rebound. Outlook is heavily caveated and several targets are cut, but Q&A answers are generally open, detailed and shared across the team.",
+  "dropped": []
+}

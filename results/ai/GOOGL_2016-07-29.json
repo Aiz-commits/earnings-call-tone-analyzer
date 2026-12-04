@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 7,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We are extraordinarily well positioned to take advantage of the mobile shift",
+      "what_it_shows": "Strong, unhedged conviction about the growth position."
+    },
+    {
+      "quote": "I'll let you do your own forecasting",
+      "what_it_shows": "Declines to give any forward growth view when asked about sustainability."
+    },
+    {
+      "quote": "I'm not going to speculate about a potential for a future board decision, so really nothing more to add at this point.",
+      "what_it_shows": "Politely declines to answer on capital returns."
+    }
+  ],
+  "summary": "Management sound very upbeat and proud of results, with strong conviction about mobile, video and cloud momentum. In Q&A they stay positive and mostly answer, but decline to forecast, comment on mix, or discuss future capital returns, so some answers are vague.",
+  "dropped": []
+}

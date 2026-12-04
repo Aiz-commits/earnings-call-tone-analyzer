@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We would say that we do not need changes in the macro environment to achieve our $2.4 billion in free cash flow in [DATE].",
+      "what_it_shows": "Firm commitment to a cash target without relying on better conditions."
+    },
+    {
+      "quote": "we're not happy with the level of growth and reinsurance of negative 1% for the year.",
+      "what_it_shows": "Willing to admit a weak spot while promising a rebound."
+    },
+    {
+      "quote": "We feel good about the pipeline and our ability to drive greater scale in growth in [DATE].",
+      "what_it_shows": "Upbeat forward view on a key business line."
+    }
+  ],
+  "summary": "Management sound confident and positive, stressing record results, steady outlook and strong cash generation. They answer analyst questions at length and directly, including a candid admission about reinsurance growth, though some replies are long and promotional. Explanations of the cash-flow target change are clear and repeated.",
+  "dropped": []
+}

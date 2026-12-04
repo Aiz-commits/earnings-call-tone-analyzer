@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 5,
+  "guidance_direction": "withdrawn",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "our visibility to our [DATE] goals for both signing onsites and signing vending are murky at best.",
+      "what_it_shows": "Openly admits poor visibility into key targets."
+    },
+    {
+      "quote": "And therefore, we've removed our signing ranges for the year.",
+      "what_it_shows": "Pulls a prior outlook range because of uncertainty."
+    },
+    {
+      "quote": "We currently have every intention of maintaining our dividend.",
+      "what_it_shows": "Offers a clear commitment on shareholder returns despite the downturn."
+    }
+  ],
+  "summary": "Management sound candid and measured. They stress financial strength and the dividend, but openly admit very low visibility, pull signing ranges and decline to predict margins. Answers are direct and detailed, with frequent honest statements that they do not know.",
+  "dropped": []
+}

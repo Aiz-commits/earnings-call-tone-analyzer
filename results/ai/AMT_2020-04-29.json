@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we are confident that the Company will again stand and deliver through the current turmoil.",
+      "what_it_shows": "Firm confidence despite the pandemic backdrop."
+    },
+    {
+      "quote": "our business model globally has demonstrated its resiliency and stability.",
+      "what_it_shows": "Reassuring framing of crisis impact as modest."
+    },
+    {
+      "quote": "I don't actually know how this is all ultimately going to pan out.",
+      "what_it_shows": "Candid admission of uncertainty on the edge computing opportunity."
+    }
+  ],
+  "summary": "Management sound steady and reassuring, stressing resilience, strong liquidity and unchanged underlying outlook while acknowledging pandemic uncertainty and expected growth slowing. Q&A answers are long and mostly direct, with open admissions of uncertainty on edge computing, India payments and timing, and little evasion.",
+  "dropped": []
+}

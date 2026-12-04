@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we are trending to the upper end of that EPS range",
+      "what_it_shows": "Management keeps the outlook but signals upside within it."
+    },
+    {
+      "quote": "we’re cautiously optimistic as we look out the balance of this year",
+      "what_it_shows": "Optimism is tempered by explicit caution about the remaining work."
+    },
+    {
+      "quote": "Well, first of all, it does cannibalize the ITO business.",
+      "what_it_shows": "Management answers a pointed question directly and candidly."
+    }
+  ],
+  "summary": "Management sound upbeat and assured in prepared remarks, stressing strong margin gains and a firm outlook. In Q&A they answer openly, admit weak spots and uncertainty on timing, and defer some detail to a later event, but rarely dodge.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "the Company delivered a strong finish to an exceptional year.",
+      "what_it_shows": "Strongly upbeat opening framing of results."
+    },
+    {
+      "quote": "I feel really good about the year and our ability to deliver on our commitments to you, to drive profitable growth after a few years of really outperformance.",
+      "what_it_shows": "Clear conviction and commitment about the coming year."
+    },
+    {
+      "quote": "we are taking a cautious initial view on [DATE] until we have more visibility on timing of investments.",
+      "what_it_shows": "Measured, honest caution about the weak telecom market."
+    }
+  ],
+  "summary": "Management sound confident and direct, pointing to strong results, steady pricing and a constructive outlook. They flag specific weak spots such as telecom and early-year seasonality without defensiveness. Answers to analysts are open and detailed, with only a polite pass on quarterly earnings guidance.",
+  "dropped": []
+}

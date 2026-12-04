@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "While we are disappointed with this year's overall bookings performance, it's important to look at the underlying dynamics.",
+      "what_it_shows": "Admits weakness and reframes it with explanations."
+    },
+    {
+      "quote": "We remain confident in the strength of our distribution capabilities and the competitiveness of our products.",
+      "what_it_shows": "Expresses steady conviction despite headwinds."
+    },
+    {
+      "quote": "I think it's really too early to read anything into the fourth quarter sales results.",
+      "what_it_shows": "Cautious, declines to claim a turnaround."
+    }
+  ],
+  "summary": "Management are candid about a difficult year and weaker near-term growth and margins, but keep a confident, steady tone and lean on one-off explanations such as the prior-year health-law sales. Q&A answers are long, detailed and mostly direct, with some cautious hedging on visibility.",
+  "dropped": []
+}

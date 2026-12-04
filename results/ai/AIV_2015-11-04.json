@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 6,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "For the third consecutive quarter after midpoint, we are raising pro forma FFO, AFFO and conventional same-store sale NOI growth guidance.",
+      "what_it_shows": "Management states a clear, repeated upward revision to its outlook."
+    },
+    {
+      "quote": "We’re confident that shareholders will prefer our acquisition property to our disposition properties",
+      "what_it_shows": "Strong conviction defending a large, questioned acquisition."
+    },
+    {
+      "quote": "Unfortunately unit count and some of the other specific identifying factors, the seller has asked us very specifically not to disclose those.",
+      "what_it_shows": "Declines to give details on the deal, citing seller confidentiality."
+    }
+  ],
+  "summary": "Management sounds upbeat and assured in prepared remarks, citing accelerating results and raised guidance. In Q&A they stay mostly direct and detailed, though they decline some acquisition specifics, lack a few numbers on hand, and defend the large deal firmly against skeptical analysts.",
+  "dropped": []
+}

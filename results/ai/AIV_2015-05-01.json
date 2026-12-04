@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We now anticipate same-store revenue growth between 4% and 4.5%.",
+      "what_it_shows": "Management raised its outlook with specific numbers."
+    },
+    {
+      "quote": "We are not in the development business, we will not get into the development business, we do not have and will not build an internal development team.",
+      "what_it_shows": "Firm, unhedged commitments about strategy."
+    },
+    {
+      "quote": "Some of these information is proprietary.",
+      "what_it_shows": "A brief deflection of a sensitive question, the main dodge in the session."
+    }
+  ],
+  "summary": "Management sound upbeat and assured in prepared remarks, citing record service, rising dividends and raised guidance, with only mild weather excuses on costs. In Q&A they answer most questions directly and with detail, though a few get vague or brushed aside, such as sale or succession and specific yields.",
+  "dropped": []
+}

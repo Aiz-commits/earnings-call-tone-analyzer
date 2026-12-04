@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "there is no question in my mind that the economic outlook is blurrier today than it was at the start of the year.",
+      "what_it_shows": "Frank acknowledgement of a more uncertain environment."
+    },
+    {
+      "quote": "So we think accreting capital for the remainder of the year would be appropriate.",
+      "what_it_shows": "Takes a deliberately cautious stance on capital and buybacks."
+    },
+    {
+      "quote": "we are highly confident in that.",
+      "what_it_shows": "Firm conviction in the stated income growth outlook."
+    }
+  ],
+  "summary": "Management sound steady and fairly confident about their results and positioning, while openly cautious about the economy. They mix upbeat points on profit and expense control with trimmed fee expectations. Answers to analysts are detailed, direct and open, with little dodging.",
+  "dropped": []
+}

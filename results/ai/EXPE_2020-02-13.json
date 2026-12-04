@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "I believe in the future of the Company as do my colleagues emphatically.",
+      "what_it_shows": "Strong stated conviction from the chairman about the long-term outlook."
+    },
+    {
+      "quote": "notwithstanding all those uncertainties, we believe and are confident we will get into the double digits.",
+      "what_it_shows": "Commits to a double-digit profit target despite acknowledged virus uncertainty."
+    },
+    {
+      "quote": "I'm afraid we're not going to give you much satisfaction here.",
+      "what_it_shows": "Declines to give detail on the timing of cost savings."
+    }
+  ],
+  "summary": "Management sound energetic and committed to a turnaround, with candid admission of past mistakes and firm profit targets. Near-term caveats are heavy (outside shocks, weak first half), and several questions on cost-saving detail and divisions were openly declined or answered loosely.",
+  "dropped": []
+}

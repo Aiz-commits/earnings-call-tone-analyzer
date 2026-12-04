@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "And this strong execution gives us the confidence to raise our guidance for the [DATE] fiscal year.",
+      "what_it_shows": "Explicit confidence tied to a raised earnings outlook."
+    },
+    {
+      "quote": "this too shall pass",
+      "what_it_shows": "Relaxed view that supply shortages are temporary."
+    },
+    {
+      "quote": "ask you to wait and see and view our actions more so than anything that we might say in advance",
+      "what_it_shows": "Mild deflection on the Russia strategy question."
+    }
+  ],
+  "summary": "Management sound confident and steady, raising the earnings outlook and stressing mix gains, strong demand and rising investment. Q&A answers are mostly detailed and direct, with candid acknowledgment of supply shortages and working capital drag. Only the Russia options question draws a wait-and-see, non-committal reply.",
+  "dropped": []
+}

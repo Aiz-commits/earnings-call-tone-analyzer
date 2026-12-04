@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "So we think the future for industrious is quite bright.",
+      "what_it_shows": "Management voices clear conviction about a major strategic investment."
+    },
+    {
+      "quote": "But we feel really good about the leasing trajectory so far during October for the U.S.",
+      "what_it_shows": "Upbeat tone, but it replaces the specific figure the analyst asked for."
+    },
+    {
+      "quote": "I will tell you that October has been very encouraging.",
+      "what_it_shows": "Confident near-term read without committing to numbers."
+    }
+  ],
+  "summary": "Management sound optimistic and proud of record results, and they raise most parts of the outlook, with a small trim to one segment's growth. In Q&A they explain reasons openly but politely decline to give specific numbers on office leasing and buybacks.",
+  "dropped": []
+}

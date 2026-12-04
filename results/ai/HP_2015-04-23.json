@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "While we don’t believe we have reached the absolute bottom yet, we do believe there are indications that the trough is nearing.",
+      "what_it_shows": "Cautious optimism: admits further decline but sees a turn approaching."
+    },
+    {
+      "quote": "Looking ahead to the third quarter of fiscal [DATE], we expect revenue days to decrease by about 32% quarter-to-quarter.",
+      "what_it_shows": "Outlook is clearly weaker than the prior quarter."
+    },
+    {
+      "quote": "I don't think we can call a bottom on spot market pricing at this stage of the game",
+      "what_it_shows": "Declines to commit to a market call, hedging in Q&A."
+    }
+  ],
+  "summary": "Management sound steady and candid in a severe downturn. They stress balance sheet strength, backlog and fleet advantage, while admitting further declines and refusing to call a bottom. Answers are mostly direct, with one clear refusal to speculate on margins.",
+  "dropped": []
+}

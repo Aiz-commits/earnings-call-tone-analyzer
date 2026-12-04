@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "we are increasing our expectations with respect to our overall life for the second half of the year.",
+      "what_it_shows": "Management lift expectations for a key business line."
+    },
+    {
+      "quote": "While we would like to see higher interest rates going forward, we can thrive at a lower-for-longer interest rate environment.",
+      "what_it_shows": "Management are calm and assured about a potential headwind."
+    },
+    {
+      "quote": "the Supreme Court decision has had no effect on our sales, our recruiting or our persistency.",
+      "what_it_shows": "A direct, unhedged answer to a concern raised by an analyst."
+    }
+  ],
+  "summary": "Management sound steady, businesslike and moderately confident. They nudge full-year earnings guidance up, give detailed targets, and answer questions directly. They are open about rising expenses and a lower-rate backdrop but present them as manageable. Only a few follow-up details are deferred to the next call.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "As we look ahead, we remain cautious on the geopolitical front, but optimistic given the resiliency of global markets.",
+      "what_it_shows": "Balanced, mildly optimistic outlook with a clear caveat."
+    },
+    {
+      "quote": "there's no running from the observation you make which is we have yet to sort of perform at the potential we're confident this business can show.",
+      "what_it_shows": "Openly admits underperformance in one business while staying confident."
+    },
+    {
+      "quote": "It would be Betsy for me premature to sort of speculate what the pace of growth looks like on this.",
+      "what_it_shows": "Declines to give numbers on the new consumer business."
+    }
+  ],
+  "summary": "Management sound measured and fairly confident, stressing solid franchise results, record capital return and long-term strategy, while acknowledging a mixed environment. In Q&A they answer at length but often defer specifics, calling things premature or promising targets later, giving moderate vagueness.",
+  "dropped": []
+}

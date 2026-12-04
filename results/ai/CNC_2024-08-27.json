@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "I've never been more confident in our ability to deliver reliable, affordable and lower carbon energy to a world that needs it today and into the future.",
+      "what_it_shows": "Very strong stated conviction in the opening remarks."
+    },
+    {
+      "quote": "it really is too early to draw any conclusions around the long-term reservoir performance",
+      "what_it_shows": "Measured caution on a new asset instead of overpromising."
+    },
+    {
+      "quote": "we don't normally provide that level of detail, asset by operational level.",
+      "what_it_shows": "Politely declines to give requested detail."
+    }
+  ],
+  "summary": "Management sound confident and proud, stressing strong results, cost discipline and shareholder returns, while openly noting safety shortfalls and higher borrowing ahead. Q&A answers are mostly open and detailed, with a few polite refusals to speculate on early-stage or sensitive points. Outlook is reaffirmed rather than changed.",
+  "dropped": []
+}

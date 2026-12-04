@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "this will allow us to deliver a net minimum cash distribution of $1.30 per share on an annualized basis, a 30% increase",
+      "what_it_shows": "Management commits to a higher minimum payout, a clear confident step up."
+    },
+    {
+      "quote": "And we tend to thrive in volatility.",
+      "what_it_shows": "Shows conviction when asked about possible tax changes."
+    },
+    {
+      "quote": "So, we will probably not speculate on it",
+      "what_it_shows": "Declines to comment on tax reform, a mild avoidance."
+    }
+  ],
+  "summary": "Management sound very upbeat, citing strong fund performance, large inflows and a raised minimum distribution. In questions they are mostly open and detailed, with a few polite refusals to speculate on taxes, exit multiples and unannounced investments, and some long answers that drift.",
+  "dropped": []
+}

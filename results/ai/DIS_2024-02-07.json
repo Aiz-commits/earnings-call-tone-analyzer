@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "And looking at our results this quarter, we can say with confidence our strategy is working.",
+      "what_it_shows": "Strong, unhedged conviction in the turnaround."
+    },
+    {
+      "quote": "have never been more confident about our path to creating a strong and sustainable streaming business with growing subscribers over the long term",
+      "what_it_shows": "Firm commitment on the streaming outlook."
+    },
+    {
+      "quote": "Not going to put a specific time frame on that right now.",
+      "what_it_shows": "Mild reluctance to commit to a timetable on one question."
+    }
+  ],
+  "summary": "Management sound highly upbeat and assertive, announcing new initiatives, higher shareholder returns and a firm earnings target. Answers to analysts are mostly direct and detailed, with only occasional refusals to give specific timing or numbers.",
+  "dropped": []
+}

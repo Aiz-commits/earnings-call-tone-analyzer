@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "has been very challenging year for us, and many of these challenges will continue in [DATE]",
+      "what_it_shows": "Management openly admit a hard year and ongoing headwinds."
+    },
+    {
+      "quote": "I do think this is a low for us, but I say that in the context of an environment that's quite unpredictable.",
+      "what_it_shows": "Hopeful about margin recovery but hedged by uncertainty."
+    },
+    {
+      "quote": "nothing that's terribly concerning to us",
+      "what_it_shows": "Plays down a market-share slip in one country."
+    }
+  ],
+  "summary": "Management sound steady but cautious: proud of sales growth and strategy, yet openly stressed by raw material, logistics and supply chain pressure, with margins and earnings guided to the weaker end. Answers are mostly direct and long, with some reassurance and downplaying of weak spots.",
+  "dropped": []
+}

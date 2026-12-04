@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "So we feel pretty confident about what we've laid out and how we could hit it even if there were changes in the economic environment.",
+      "what_it_shows": "Management projects confidence in hitting targets despite macro uncertainty."
+    },
+    {
+      "quote": "We have a strong balance sheet. We have conviction in our strategy.",
+      "what_it_shows": "Assertive framing of strategy and financial strength while explaining a cautious outlook."
+    },
+    {
+      "quote": "We're not going to get into that level of specificity, I would say.",
+      "what_it_shows": "Declines to quantify the price contribution to growth when asked directly."
+    }
+  ],
+  "summary": "Management sound steady and assured, stressing resilience and strong results while openly flagging currency, tax and billing-change headwinds. Prepared remarks are upbeat but carefully caveated. Answers are mostly direct and detailed, with a few vague replies and one clear refusal to give specifics.",
+  "dropped": []
+}

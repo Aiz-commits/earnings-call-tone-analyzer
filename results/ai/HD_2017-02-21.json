@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "So no matter how we look at it, we're very confident with the sales forecast that we've given.",
+      "what_it_shows": "Strong conviction when an analyst challenges the forecast model."
+    },
+    {
+      "quote": "we planned for a positive comp in February. We are beating our plan. It's early in the quarter, of course, but we're feeling very good about our business.",
+      "what_it_shows": "Upbeat on current trading with only a light caveat."
+    },
+    {
+      "quote": "It's $11 million in the quarter, $37 million for the year, $298 million life to date, and I think we're done.",
+      "what_it_shows": "Gives a direct, specific answer on an awkward cost item."
+    }
+  ],
+  "summary": "Management sound very confident and upbeat, citing record results, broad strength and a fresh outlook with higher shareholder returns. Answers to analysts are direct, detailed and open, with numbers offered readily and only mild hedging around housing and rates.",
+  "dropped": []
+}

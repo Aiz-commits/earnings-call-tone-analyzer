@@ -1,0 +1,17 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we think we're really well positioned for whenever the next recession is.",
+      "what_it_shows": "Strong conviction about resilience even in a downturn."
+    }
+  ],
+  "summary": "Management sound highly confident and pleased, announcing raised guidance and record margins. Answers in Q&A are open and generally direct, with a few vague replies on specifics they lacked at hand, and only mild caveats about labor and non-linear progress.",
+  "dropped": [
+    "We are increasing our financial guidance. We are …",
+    "So we like where we're positioned. We like …"
+  ]
+}

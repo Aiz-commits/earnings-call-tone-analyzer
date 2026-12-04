@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 10,
+  "confidence_qa": 9,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 1,
+  "evidence": [
+    {
+      "quote": "we are increasing our full year [DATE] outlook.",
+      "what_it_shows": "Management explicitly raised the full-year outlook."
+    },
+    {
+      "quote": "We have the right strategy, we have the best team on the field and we're executing at a very high level.",
+      "what_it_shows": "Strong, unhedged conviction in execution."
+    },
+    {
+      "quote": "If prices come down, I’d spin off cash and if prices stay up I make more EBITDA. So that's a good number for us.",
+      "what_it_shows": "Confident answer that frames both scenarios as favourable."
+    }
+  ],
+  "summary": "Management sound highly confident and enthusiastic, citing record results, raised outlook, ahead-of-plan integration and strong demand. Few caveats appear. Analysts are friendly and management answers openly and directly, often with detail and added color.",
+  "dropped": []
+}

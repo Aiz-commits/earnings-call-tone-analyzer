@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "Our fourth quarter results further reinforce our building momentum.",
+      "what_it_shows": "Management frames results as improving and positive."
+    },
+    {
+      "quote": "I feel cautiously optimistic because there is nothing else for us to do.",
+      "what_it_shows": "Hedged optimism on a regulatory approval outside management's control."
+    },
+    {
+      "quote": "We’re not going to tell exactly the status of – where we are signing them for competitive reasons, neither the volume of dollars.",
+      "what_it_shows": "Declines to give specifics on contract pricing."
+    }
+  ],
+  "summary": "Management sound moderately confident and positive about momentum and margin expansion, with frequent phrases like cautiously optimistic and acknowledged pockets of softness. Answers are mostly responsive, though they decline details on regulatory status, contract pricing and segment margins.",
+  "dropped": []
+}

@@ -1,0 +1,20 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Keeping in mind that it's still early in the year and we remain in a dynamic consumer spending environment, we are taking a prudent approach to our guidance.",
+      "what_it_shows": "Optimism is paired with deliberate caution on the outlook."
+    },
+    {
+      "quote": "So, it's still early in the journey, but we like what we see and we've got more excitement in store for our customers as we enter the fall.",
+      "what_it_shows": "Positive but measured view of marketing initiatives."
+    }
+  ],
+  "summary": "Management sound upbeat and pleased with better-than-expected results, and nudged guidance up at the midpoint. They stay careful, citing a dynamic consumer, weak international and price-per-item pressure. Q&A answers are mostly direct but brisk, with repeated moves to the next question.",
+  "dropped": [
+    "Through strong execution, we continued our progress against …"
+  ]
+}

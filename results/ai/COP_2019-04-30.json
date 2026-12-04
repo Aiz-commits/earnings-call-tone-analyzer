@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We are successfully executing our plan.",
+      "what_it_shows": "Plain, assured statement of delivery."
+    },
+    {
+      "quote": "No one needs to be worried about capital sticker shock in November.",
+      "what_it_shows": "Direct reassurance about future spending plans."
+    },
+    {
+      "quote": "The best defense is a good offense. We're executing our plan and we think it's the right plan to go forward.",
+      "what_it_shows": "Brief deflection when asked about takeover risk."
+    }
+  ],
+  "summary": "Management sound very confident and assertive, stressing discipline, resilience at low prices and strong cash returns, and saying guidance is unchanged. Q&A answers are generally clear and thorough. They deflect only a few speculative questions, such as takeover risk, and hold a high bar for big deals.",
+  "dropped": []
+}

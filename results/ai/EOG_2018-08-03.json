@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We still expect to generate over $1.5 billion of free cash flow in [DATE], assuming $60 oil prices.",
+      "what_it_shows": "Management reiterates its cash flow outlook with a clear commitment."
+    },
+    {
+      "quote": "So generating more and better inventory is not a problem.",
+      "what_it_shows": "Strong conviction when an analyst questions the size of the inventory."
+    },
+    {
+      "quote": "We don't have any specific guidance for [DATE] or forward.",
+      "what_it_shows": "Management declines to give forward detail on spending."
+    }
+  ],
+  "summary": "Management are highly upbeat and promotional, stressing record returns, large resource additions and discipline. In Q&A they answer most technical questions in detail, but politely defer on next-year spending, buybacks and some specifics.",
+  "dropped": []
+}

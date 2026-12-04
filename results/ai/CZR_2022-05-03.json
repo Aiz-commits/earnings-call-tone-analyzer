@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "I can't stress enough that this business, particularly in Vegas right now is operating and generating as much cash as it ever has.",
+      "what_it_shows": "Strong, unhedged conviction about current cash generation."
+    },
+    {
+      "quote": "Our capital program remains unchanged from our Q4 call.",
+      "what_it_shows": "Outlook items are held steady rather than changed."
+    },
+    {
+      "quote": "But that's the level of granularity I'd rather not get into on our database [ph].",
+      "what_it_shows": "Occasional polite refusal to give detail."
+    }
+  ],
+  "summary": "Management sound upbeat and assured about strong demand and a coming turn to digital profit, while acknowledging heavy digital losses and tight labor. Q&A answers are mostly open and detailed, with only a couple of declined or hedged replies.",
+  "dropped": []
+}

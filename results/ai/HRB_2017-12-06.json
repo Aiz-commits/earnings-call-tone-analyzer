@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We’re excited and we’re ready for the season to begin.",
+      "what_it_shows": "Upbeat, committed tone about the coming season."
+    },
+    {
+      "quote": "though we’re trusted, we aren’t as relevant as we need to be to today’s consumer.",
+      "what_it_shows": "Candid acknowledgment of weaknesses alongside optimism."
+    },
+    {
+      "quote": "I’m not going to comment specifically on some of the various productivity initiatives.",
+      "what_it_shows": "Declines to give detail on how margins will hold."
+    }
+  ],
+  "summary": "Management sound enthusiastic and measured. A new leader stresses readiness, new products and a fresh strategy while admitting gaps in relevance. Financial outlook is modest and steady. In Q&A, answers are friendly but often decline specifics on margins, marketing spend and strategy, saying it is early.",
+  "dropped": []
+}

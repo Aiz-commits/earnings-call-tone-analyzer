@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We have robust momentum as we enter fiscal '23 and over the long term.",
+      "what_it_shows": "Management states strong conviction about near-term and long-term momentum."
+    },
+    {
+      "quote": "We're assuming things stay exactly as they are and as the conditions that we see right now are.",
+      "what_it_shows": "Guidance is built on cautious, unchanged-conditions assumptions with no assumed upside."
+    },
+    {
+      "quote": "So I'm not going to give you any kind of specific numbers on how we're doing around their willingness to buy more.",
+      "what_it_shows": "Management declines to give specifics on one question, a mild instance of withholding."
+    }
+  ],
+  "summary": "Management sound upbeat and assured in prepared remarks, stressing momentum and record results while openly flagging currency and geopolitical risks. In Q&A they answer most questions directly and stay measured, with guidance framed as cautious, though they decline specifics on a few topics and lean on repeated assumptions.",
+  "dropped": []
+}

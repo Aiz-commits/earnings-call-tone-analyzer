@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "we are trending towards the high-end of our original [DATE] adjusted diluted EPS guidance range of $4.50 to $4.70 per share",
+      "what_it_shows": "Positive but within-range comment, not a formal change to the outlook."
+    },
+    {
+      "quote": "We are not expecting that will deliver a 140 million for ’16.",
+      "what_it_shows": "Candidly admits one business will miss its original expectation."
+    },
+    {
+      "quote": "I am very pleased with our progress on the transition of the portfolio and in delivering strong financial results in the quarter",
+      "what_it_shows": "Upbeat tone on execution."
+    }
+  ],
+  "summary": "Management sound steady and pleased, with solid results and a clear portfolio transition story. They openly admit a weaker renewables segment and explain the reasons. Q&A answers are direct and cooperative, with only a little vagueness on tax credit detail.",
+  "dropped": []
+}

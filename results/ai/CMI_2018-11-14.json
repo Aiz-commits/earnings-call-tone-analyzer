@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We believe we are now in an excellent position to accelerate aggressive capital return to our shareholders, particularly in the form of increased share buybacks.",
+      "what_it_shows": "Strong conviction and an assertive capital return stance."
+    },
+    {
+      "quote": "I'd say quite the opposite.",
+      "what_it_shows": "Firmly rejects the suggestion that cost pressures were a surprise."
+    },
+    {
+      "quote": "I think we are a little more conservative in our outlook in our fiscal Q4 just given how long this upturn has lasted so far.",
+      "what_it_shows": "A small, openly stated note of caution about the cycle."
+    }
+  ],
+  "summary": "Management sound very confident and proud, calling the year extraordinary and stressing strong cash generation, share gains and aggressive buybacks. Q&A answers are direct and detailed, with candid explanations of cost headwinds. The only caution is a modestly conservative view of late-year demand.",
+  "dropped": []
+}

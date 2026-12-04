@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We continue to expect to achieve 6% to 8% annual adjusted EPS growth.",
+      "what_it_shows": "Management reaffirms its long-term growth outlook."
+    },
+    {
+      "quote": "we remain confident in our longer-term 6% industrial sales growth expectations",
+      "what_it_shows": "Expresses steady conviction in a key growth driver."
+    },
+    {
+      "quote": "I may need to get back with you on the specific numbers",
+      "what_it_shows": "Some detail questions are deferred rather than answered."
+    }
+  ],
+  "summary": "Management sound steady and measured, stressing predictable results and a firm long-term plan while acknowledging regulatory friction. In Q&A they are mostly direct but lean on procedural language, defer some numbers, and give no timeline on the regulatory disputes.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 5,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "the near-term disturbance in market conditions will not deter us from our obligation to be accountable for performance and our commitment to our customers.",
+      "what_it_shows": "Management projects resolve while acknowledging near-term market trouble."
+    },
+    {
+      "quote": "As you know, this is a hard one to answer.",
+      "what_it_shows": "The CEO hedges on the forward outlook for generic pricing."
+    },
+    {
+      "quote": "Not quite as good as we modeled, but definitely getting better.",
+      "what_it_shows": "Management repeats a soft reassurance without giving specifics."
+    }
+  ],
+  "summary": "Management stay upbeat about the portfolio and a pending acquisition, but trim revenue and Pharma profit expectations and blame generic pricing. In Q&A they repeat 'getting better' without numbers and decline several specifics, though they answer most questions politely.",
+  "dropped": []
+}

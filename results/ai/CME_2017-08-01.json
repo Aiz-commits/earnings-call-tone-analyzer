@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We are very pleased to report another strong quarter.",
+      "what_it_shows": "Upbeat opening tone with record results highlighted."
+    },
+    {
+      "quote": "We are maintaining our 1% full-year expense growth guidance, which excludes license fees, based on expected back-half spending.",
+      "what_it_shows": "Outlook held steady, not changed."
+    },
+    {
+      "quote": "It's a little too early for guidance for [DATE].",
+      "what_it_shows": "Mild reluctance to commit on next-year expenses."
+    }
+  ],
+  "summary": "Management sound confident and pleased, stressing record results and a strong competitive position. Prepared remarks are upbeat and detailed. In Q&A they answer most questions directly, declining only to predict timing, pricing or next-year guidance, and they keep full-year expense guidance unchanged.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 5,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "we do not expect to hit our target by December for three primary reasons.",
+      "what_it_shows": "Management openly admits a previously stated cash goal will be missed, then explains why."
+    },
+    {
+      "quote": "we believe we're better positioned than any other airline to survive this storm and to capitalize on the good weather when it comes.",
+      "what_it_shows": "Strong long-term conviction despite a very weak current environment."
+    },
+    {
+      "quote": "We're not in a position to give you a strong forecast today and it's just because it's still in flux.",
+      "what_it_shows": "Declines to commit to forward capital figures, a mild deflection."
+    }
+  ],
+  "summary": "Management sound proud of cost and liquidity actions and optimistic about the long term, but cautious on near-term demand. They concede a missed cash target, lean on caveats about uncertainty, and politely decline to give several forward numbers, though most answers are direct.",
+  "dropped": []
+}

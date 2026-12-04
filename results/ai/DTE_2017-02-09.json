@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "I feel very confident that we'll be able to achieve our earnings targets we have set for this year.",
+      "what_it_shows": "Clear commitment to the stated earnings outlook."
+    },
+    {
+      "quote": "We were disappointed that we didn't receive the final approval for the project last Friday.",
+      "what_it_shows": "Openly acknowledges a regulatory setback rather than hiding it."
+    },
+    {
+      "quote": "I feel really, really good about our ability to add to that record in [DATE].",
+      "what_it_shows": "Strong conviction about continued performance."
+    }
+  ],
+  "summary": "Management sound confident and proud, reaffirming an unchanged earnings outlook and growth target. They address a regulatory delay openly and answer most analyst questions directly and at length, with reassurance that the delay is manageable. Little evasion.",
+  "dropped": []
+}

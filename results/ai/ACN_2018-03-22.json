@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We are raising our business outlook for revenues, earning per share and free cash flow, and I am confident in our ability to deliver another strong year.",
+      "what_it_shows": "Clear commitment and conviction, with outlook raised."
+    },
+    {
+      "quote": "It in no way signals anything about what our ability is on an ongoing basis to deliver modest margin expansion.",
+      "what_it_shows": "Reassures firmly on the margin question without hedging."
+    },
+    {
+      "quote": "So, do not read anything into the implied tax rate for the second half of the year or quarter three or quarter four.",
+      "what_it_shows": "Directly pushes back on an analyst inference but explains why."
+    }
+  ],
+  "summary": "Management sound very confident and upbeat, stressing record bookings, market share gains and a raised outlook. The only soft spot is margin, which they explain calmly. In Q&A they give mostly direct, detailed answers, with a few mild refusals to give specifics.",
+  "dropped": []
+}

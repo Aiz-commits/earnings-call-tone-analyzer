@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we are incredibly heartened by the strength of scatter in the market.",
+      "what_it_shows": "Management sound upbeat about advertising demand recovering."
+    },
+    {
+      "quote": "we fully expect both college football and the NFL to come back in the fall.",
+      "what_it_shows": "A firm, unhedged expectation about key programming returning."
+    },
+    {
+      "quote": "While the continued uncertainties make it challenging for us to estimate the future performance of our business",
+      "what_it_shows": "The CFO openly declines to give a firm outlook due to uncertainty."
+    }
+  ],
+  "summary": "Management sound confident and promotional, stressing strong ratings, demand and strategic positioning despite the pandemic. They avoid a formal outlook, citing uncertainty, and decline to discuss one negotiation. Q&A answers are mostly direct and positive, with limited pressure from analysts.",
+  "dropped": []
+}

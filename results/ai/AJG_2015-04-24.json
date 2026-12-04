@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "I am very pleased with our quarter. Brokerage and Risk Management are both off to an excellent start to the year",
+      "what_it_shows": "The opening is upbeat and unhedged about results."
+    },
+    {
+      "quote": "And we haven’t lost $1 of revenue, not $1.",
+      "what_it_shows": "Firm, emphatic reassurance when pressed on executive departures."
+    },
+    {
+      "quote": "I’ve never said that it’s going to be up materially this year.",
+      "what_it_shows": "Management pushes back on an optimistic expectation and tempers the clean energy outlook."
+    }
+  ],
+  "summary": "Management sound upbeat and confident in prepared remarks, repeatedly calling the quarter terrific and the pricing market rational. In Q&A they answer most questions directly with detail, becoming emphatic on departures, and only gently tempering expectations on clean energy and currency effects.",
+  "dropped": []
+}

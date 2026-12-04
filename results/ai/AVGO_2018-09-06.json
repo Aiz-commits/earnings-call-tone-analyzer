@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "So, the important message is that we do not see any fundamental changes in our long-term growth rate.",
+      "what_it_shows": "Management reassures firmly about long-term growth after investor concern."
+    },
+    {
+      "quote": "That's a question that's wrong on so many fronts, I don't know where to begin.",
+      "what_it_shows": "Sharp, combative reaction to a skeptical acquisition question."
+    },
+    {
+      "quote": "We expect strong growth in our networking business to continue, driven by new product ramps of our Tomahawk 3 switch and our Jericho2 router platforms.",
+      "what_it_shows": "Clear conviction about future growth drivers."
+    }
+  ],
+  "summary": "Management sound assured and upbeat about the long-term story, acknowledging some soft areas as cyclical and temporary. Answers are long and often broad rather than specific, and one skeptical question drew an irritated reply, but most questions get engaged responses.",
+  "dropped": []
+}

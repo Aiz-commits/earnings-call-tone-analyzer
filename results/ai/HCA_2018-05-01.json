@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Yes, we are reaffirming our broad-brush guidance with our earnings kind of slightly above what our expectations were and others.",
+      "what_it_shows": "Outlook is reaffirmed with a hint of upside."
+    },
+    {
+      "quote": "We believe this consistent pattern of growth is a result of positive macro factors in our markets and a comprehensive growth agenda that is both well-resourced and well executed.",
+      "what_it_shows": "Strong conviction about the growth drivers."
+    },
+    {
+      "quote": "We have confidence that we continue to hit kind of our overall expectations.",
+      "what_it_shows": "Assured tone even on the acquisition drag."
+    }
+  ],
+  "summary": "Management sound confident and pleased, backing their outlook and crediting strategy for steady volume growth. In Q&A they are generally forthcoming, admitting when they lack data, though a few answers are a little loose on uninsured volume and acquisition drag timing.",
+  "dropped": []
+}

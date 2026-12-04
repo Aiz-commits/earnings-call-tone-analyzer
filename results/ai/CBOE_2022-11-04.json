@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "I am pleased to report on an outstanding third quarter at the Company.",
+      "what_it_shows": "The CEO opens with strong, unhedged enthusiasm about record results."
+    },
+    {
+      "quote": "So the short answer is, I do think it's sustainable.",
+      "what_it_shows": "Gives a direct, committed answer on whether record volumes can continue."
+    },
+    {
+      "quote": "Again, it's business as usual.",
+      "what_it_shows": "Calm reassurance that rising expenses and slower hiring are not a problem."
+    }
+  ],
+  "summary": "Management sound highly confident and pleased, pointing to record results and a clearly raised revenue growth target. Answers in Q&A are direct, detailed and reassuring, with only a polite decline to give next-year expense guidance and a fourth-quarter revenue forecast.",
+  "dropped": []
+}

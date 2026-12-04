@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "As a result, we are raising our core growth guidance range to 6.5% to 8% for the year.",
+      "what_it_shows": "Management explicitly raised its outlook."
+    },
+    {
+      "quote": "We are clearly keeping our foot on the gas.",
+      "what_it_shows": "Strong, assertive conviction about momentum and share gains."
+    },
+    {
+      "quote": "I'm always reluctant to call a turn until we actually see a couple of quarters.",
+      "what_it_shows": "Some prudent caution on one end market despite overall optimism."
+    }
+  ],
+  "summary": "Management sound highly confident and enthusiastic, citing broad-based growth, share gains and a raised outlook. They add measured caution on a few recovering markets. Questions are answered openly and directly, with team members sharing detail and no evasion.",
+  "dropped": []
+}

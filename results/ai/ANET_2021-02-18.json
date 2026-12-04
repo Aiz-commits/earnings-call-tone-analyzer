@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We've registered a record number of new customer logos and million dollar customers, a direct result of our momentum in the enterprise vertical and campus this quarter.",
+      "what_it_shows": "Management points to broad, record-setting customer wins."
+    },
+    {
+      "quote": "Well, as you know, cloud has been tough for us and pretty volatile.",
+      "what_it_shows": "Openly admits weakness and unpredictability in the largest customer group."
+    },
+    {
+      "quote": "we're not counting at all for this year.",
+      "what_it_shows": "Takes a deliberately cautious stance on a large customer's spending boost."
+    }
+  ],
+  "summary": "Management sound upbeat on enterprise momentum and long-term strategy, while openly admitting supply constraints and volatile cloud customers. Questions are mostly answered directly, with a few vague or deferred replies. Outlook is steady and framed with measured caution rather than bold new promises.",
+  "dropped": []
+}

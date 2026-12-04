@@ -1,0 +1,20 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We're pleased with another quarter of excellent results, with momentum continuing fueled by new product innovation, clinical evidence, and our talented teams across the globe.",
+      "what_it_shows": "Upbeat, confident framing of the quarter."
+    },
+    {
+      "quote": "we do expect to have a softer fourth quarter, and then we expect acceleration improvement",
+      "what_it_shows": "Management openly admits weakness in one business while staying optimistic."
+    }
+  ],
+  "summary": "Management sound very confident, citing results above guidance, a raised full-year outlook, strong launches and long-range goals. They admit softness in one unit but explain it plainly. Answers to analysts are generally direct and detailed, with only polite refusals to give next-year specifics before planning is done.",
+  "dropped": [
+    "we're raising our full-year adjusted EPS range to …"
+  ]
+}

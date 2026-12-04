@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 4,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "I will close with a few comments on our guidance and why I'm uncomfortable with it.",
+      "what_it_shows": "The CEO openly signals discomfort with the outlook he is giving."
+    },
+    {
+      "quote": "And I keep getting surprised by things even this quarter. That shouldn't happen.",
+      "what_it_shows": "Management admits repeated execution surprises."
+    },
+    {
+      "quote": "we believe this guidance range is realistic, considering we still have significant issues to overcome an incremental annual headwind.",
+      "what_it_shows": "Guidance is framed cautiously with acknowledged obstacles."
+    }
+  ],
+  "summary": "Management sound mixed: upbeat about end markets and a turnaround plan, but repeatedly admit execution problems, past-due backlog and surprises. Guidance is described as realistic rather than ambitious. In Q&A they are fairly candid, though they decline to give some numbers and timelines.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "This program is a direct reflection of the confidence we have in our business plan and free cash flow outlook",
+      "what_it_shows": "Ties a large shareholder return program directly to stated confidence."
+    },
+    {
+      "quote": "Capital discipline is important to the Company, and we have no intention to exceed this budget or well count in [DATE] regardless of commodity price.",
+      "what_it_shows": "Firm, unhedged commitment on spending."
+    },
+    {
+      "quote": "it's just not my role to speculate on basin-wide M&A activities.",
+      "what_it_shows": "Repeatedly steps away from industry deal questions."
+    }
+  ],
+  "summary": "Management sound confident and in control, stressing low costs, disciplined spending and a big buyback. Operating questions get detailed, direct answers from the team, while the CEO repeatedly sidesteps industry deal and multi-year growth questions and declines to give quarterly guidance.",
+  "dropped": []
+}

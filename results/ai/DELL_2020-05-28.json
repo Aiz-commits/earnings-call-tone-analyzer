@@ -1,0 +1,20 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 5,
+  "guidance_direction": "withdrawn",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "As you know, we withdrew previously issued fiscal [DATE] financial guidance during the first quarter.",
+      "what_it_shows": "Management has pulled its formal outlook amid uncertainty."
+    },
+    {
+      "quote": "So I don't really want to comment on the demand trends in May at this point just given where we are in the quarter.",
+      "what_it_shows": "Declines to share current-quarter trends when pressed."
+    }
+  ],
+  "summary": "Management sound steady but cautious, stressing strengths and share gains while openly describing a challenging, uncertain environment, withdrawn guidance and cost-cutting. In Q&A they often decline to quantify trends, margins or savings, giving broad, careful answers rather than specifics.",
+  "dropped": [
+    "So look, again, I'm not going to parse …"
+  ]
+}

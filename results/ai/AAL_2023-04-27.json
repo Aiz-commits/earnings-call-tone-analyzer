@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "And I'd like to underscore, we see a strong demand environment this summer, and we're highly confident that that will continue going forward.",
+      "what_it_shows": "Explicit high conviction about demand."
+    },
+    {
+      "quote": "We're well on our way to a fully recovered business but we aren't there yet.",
+      "what_it_shows": "A measured caveat inside an otherwise upbeat message."
+    },
+    {
+      "quote": "Yeah, I'd just say we're pretty early in the year for an update on either revenue or fuel. So we're leaving those out.",
+      "what_it_shows": "Openly declines to update some guidance items."
+    }
+  ],
+  "summary": "Management sound upbeat and assured, citing strong bookings, record revenue and free cash flow, and reiterating the full-year outlook. They add a few measured caveats about the recovery. Q&A answers are long and mostly direct, with a slightly defensive tone on corporate-travel criticism.",
+  "dropped": []
+}

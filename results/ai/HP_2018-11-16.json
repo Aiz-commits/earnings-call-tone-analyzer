@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "First, we believe the super-spec rig market in U.S. Land is fully utilized, and we still see indications that additional demand will continue even as oil prices have move lower.",
+      "what_it_shows": "Strong conviction in demand despite softer oil prices."
+    },
+    {
+      "quote": "But we sure don't see any customers that are readjusting budgets or readjusting rig count. We haven't seen any of that.",
+      "what_it_shows": "Firm reassurance on customer activity when pressed on a weaker oil price."
+    },
+    {
+      "quote": "So I know that's not a direct answer to your question.",
+      "what_it_shows": "Mild admission of sidestepping on the new pricing-model question."
+    }
+  ],
+  "summary": "Management sound confident and upbeat, stressing full utilization, rising pricing, strong contract backlog and new technology. Answers are mostly open and detailed. Minor vagueness appears only on how new pricing models and software revenue will work.",
+  "dropped": []
+}

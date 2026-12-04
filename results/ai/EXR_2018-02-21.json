@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "And I’m as confident as ever about the strategy of this company and our team’s ability to execute.",
+      "what_it_shows": "Clear statement of conviction in strategy and team."
+    },
+    {
+      "quote": "Specifically what we do, I’m not really willing to tell you what our plan is.",
+      "what_it_shows": "A rare, openly stated refusal to share competitive detail."
+    },
+    {
+      "quote": "we have no indication that demand is waning.",
+      "what_it_shows": "Reassuring view of demand despite a guided slowdown in growth."
+    }
+  ],
+  "summary": "Management sound steady and fairly confident, pointing to past beats and a planned soft landing. They acknowledge supply pressure and expect slower growth, but answers are mostly open, detailed and direct, with only a few admitted gaps in knowledge or declined details.",
+  "dropped": []
+}

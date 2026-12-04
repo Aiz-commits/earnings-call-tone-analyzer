@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "I feel really great about where we are -- what we're accomplishing already, and I'm highly confident that we can win major share revenue and EBITDA in this segment.",
+      "what_it_shows": "Strong stated conviction in the new product despite early results."
+    },
+    {
+      "quote": "It's always painful when you're doing this, but it's worth it.",
+      "what_it_shows": "Admits near-term pain while insisting the strategy is right."
+    },
+    {
+      "quote": "The modest adjustment to our revenue guidance range, reflects our adjusted residential guidance and less favorable property market conditions in the third quarter.",
+      "what_it_shows": "Revenue outlook trimmed, framed as modest."
+    }
+  ],
+  "summary": "Management sound upbeat and promotional, stressing long-term potential, but spend much time explaining weak bookings and a trimmed residential outlook. They blame sales distraction and rookie salespeople rather than demand, and ask for patience. Answers are long and reframing, with some mixed guidance changes.",
+  "dropped": []
+}

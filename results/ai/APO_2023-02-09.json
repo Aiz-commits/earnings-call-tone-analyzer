@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "Fundamentally, we do better when markets are uncertain and when there is uncertainty in the economy.",
+      "what_it_shows": "Management frames a difficult market as an advantage, showing strong conviction."
+    },
+    {
+      "quote": "Given the line of sight we have into a strong earnings growth year, we intend to raise the annual dividend by 7.5% to $1.72 per share",
+      "what_it_shows": "A concrete payout increase backed by visibility into earnings."
+    },
+    {
+      "quote": "Absolute normalcy in terms of credit",
+      "what_it_shows": "Flatly dismisses credit worries when asked about the portfolio."
+    }
+  ],
+  "summary": "Management sound highly confident and energetic, stressing record results, strong momentum, a higher dividend and growth above 20%. Answers to analysts are detailed and direct, with a few promises to follow up and some self-assured, promotional framing, but little dodging.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Our industry is fortunate to be exposed to very strong underlying demand trends which we believe should sustain double-digit growth for a number of years.",
+      "what_it_shows": "Strong long-term conviction about demand."
+    },
+    {
+      "quote": "Historically we follow the discipline of not announcing anything until we actually have a specific contract or similar development to announce.",
+      "what_it_shows": "Polite refusal to preview expansion plans."
+    },
+    {
+      "quote": "the hybrid part of our business where we take on larger deployments is lumpy and also less predictable.",
+      "what_it_shows": "Candid caution about unpredictable large deals."
+    }
+  ],
+  "summary": "Management sound confident and upbeat, citing record results, healthy demand and solid expected growth. Q&A answers are detailed and mostly direct, with numbers readily offered. Mild reticence appears only on unannounced expansion plans and unpredictable large leases, and management used some answers to rebut an analyst's published concerns.",
+  "dropped": []
+}

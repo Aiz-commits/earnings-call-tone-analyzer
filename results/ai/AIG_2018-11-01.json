@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 5,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We continue to expect to deliver an underwriting profit including AAL for General Insurance as we exit [DATE].",
+      "what_it_shows": "Management restates its existing underwriting profit target without changing it."
+    },
+    {
+      "quote": "we’re going to take a more cautious approach to adjusting loss ratios down as we see the actual results start to show themselves.",
+      "what_it_shows": "Management avoids promising near-term loss ratio improvement and stays cautious."
+    },
+    {
+      "quote": "I think this is a bit of an anomaly, and I think it’s just a unique situation with regard to this particular loss and the insureds.",
+      "what_it_shows": "Management explains away a loss development question as a one-off rather than digging into it."
+    }
+  ],
+  "summary": "Management sound measured and somewhat defensive about bad news. They lean on outside events for the quarter's losses and stress progress on fixes, while repeating their profit target. They avoid promising quick improvement. Answers are mostly direct but short on detail in places.",
+  "dropped": []
+}

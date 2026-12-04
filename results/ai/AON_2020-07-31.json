@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "withdrawn",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "given continued macroeconomic uncertainty, we are not providing specific financial guidance at this time.",
+      "what_it_shows": "Outlook remains suspended because of uncertainty."
+    },
+    {
+      "quote": "we remain confident in the underlying resilience of our business.",
+      "what_it_shows": "Management projects steadiness despite revenue pressure."
+    },
+    {
+      "quote": "it was really describe it as kind of a perfect storm.",
+      "what_it_shows": "Attributes a sharp segment decline to outside factors."
+    }
+  ],
+  "summary": "Management balance reassurance with caution: they stress resilience, strong cash flow and excitement about a pending merger, yet admit revenue pressure, an uncertain outlook and no guidance. Q&A answers are long and promotional, often steering back to the merger and clients, with some questions answered only indirectly.",
+  "dropped": []
+}

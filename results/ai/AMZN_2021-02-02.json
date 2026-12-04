@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Revenue for the quarter was $125.6 billion versus our guidance range of $112 billion to $121 billion.",
+      "what_it_shows": "Management reports results well above their own prior outlook."
+    },
+    {
+      "quote": "So, we are going to have to build probably for multiple scenarios",
+      "what_it_shows": "Cautious about next year's demand uncertainty, planning for a range of outcomes."
+    },
+    {
+      "quote": "AWS added more revenue quarter-over-quarter and year-over-year in any quarter in its history and is now a $51 billion annualized run-rate business supporting millions of active AWS customers.",
+      "what_it_shows": "Strong pride in a key segment's record performance."
+    }
+  ],
+  "summary": "Management sound upbeat and proud of record results and strong demand in prepared remarks. In Q&A they answer most questions openly with detail, though they decline to quantify next year's investment plans and stress uncertainty about how long pandemic demand trends will last.",
+  "dropped": []
+}

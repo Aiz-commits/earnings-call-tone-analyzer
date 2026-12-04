@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 4,
+  "confidence_qa": 5,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "As you can see, the second quarter operating results are below expectations and certainly disappointing in the short term.",
+      "what_it_shows": "Management openly admits a weak quarter and sounds subdued."
+    },
+    {
+      "quote": "it will be difficult for us to achieve our original goal of 7% operating margin on a reported basis for the full year",
+      "what_it_shows": "Profit outlook was cut even as sales guidance was held."
+    },
+    {
+      "quote": "I do feel the team has done a remarkable job, and I'm confident that we will work through the challenges of this transition over the next few quarters.",
+      "what_it_shows": "Leadership tries to project calm confidence about recovery."
+    }
+  ],
+  "summary": "Management sound disappointed and somewhat apologetic about a weak quarter, blaming a system transition and lumpy orders. They hold the sales outlook but cut the profit outlook, and stress a back-loaded recovery. Answers to analysts are fairly direct and open, with mild reassurance.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We are well on track for continued improvement in [DATE] and for further progress against our long-term goals.",
+      "what_it_shows": "Management projects steady confidence despite a currency headwind."
+    },
+    {
+      "quote": "I wouldn't over-rotate (47:48) on one quarter.",
+      "what_it_shows": "Pushes back on an analyst's concern about weaker underlying earnings growth."
+    },
+    {
+      "quote": "We haven't given specific guidance.",
+      "what_it_shows": "Declines to quantify working-capital expectations when pressed."
+    }
+  ],
+  "summary": "Management sound confident and steady, repeating that they are on track for long-term goals despite currency pressure and a weak reinsurance market. Answers are generally full but often long and upbeat, with some repetition of talking points, and they decline to give specifics on buybacks and working capital.",
+  "dropped": []
+}

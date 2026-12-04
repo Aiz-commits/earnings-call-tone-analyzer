@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We believe that we could grow revenues and adjusted EPS from our pro forma Q4 results",
+      "what_it_shows": "Offers a positive but qualitative and softly worded near-term outlook."
+    },
+    {
+      "quote": "In entertainment, the last few quarters have been difficult given the inability to get on set and produce much of the live-action content we planned for the year.",
+      "what_it_shows": "Candidly admits a weak segment while framing it as temporary."
+    },
+    {
+      "quote": "the big picture answer is that we see the opportunity to not only go back to where eOne was in the recent history, but to grow beyond that over time",
+      "what_it_shows": "Strong long-term conviction despite current disruption."
+    }
+  ],
+  "summary": "Management sound upbeat and proud, stressing strong demand, share gains and a good holiday outlook, while naming real problems such as supply gaps, Latin America, and delayed entertainment revenue. Q&A answers are open, detailed and direct, with little dodging.",
+  "dropped": []
+}
