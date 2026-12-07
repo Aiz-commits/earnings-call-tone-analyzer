@@ -2,7 +2,7 @@
 import plotly.graph_objects as go
 import streamlit as st
 
-from data import load_funnel, load_tests
+from data import load_ai_checks, load_funnel, load_tests
 
 BLUE, INK, MUTED, GRID, BG = "#2a78d6", "#1f2937", "#6b7280", "#e5e7eb", "#fcfcfb"
 
@@ -63,6 +63,12 @@ for k, question in [("H3", "AI-judged confidence ↔ reaction day?"), ("H4", "AI
 st.table({"#": [r[0] for r in rows], "Question": [r[1] for r in rows], "Result": [r[2] for r in rows],
           "p-value": [r[3] for r in rows],
           "Passes (p < 0.0167)": ["yes" if r[4] else ("–" if r[4] is None else "no") for r in rows]})
+leak = load_ai_checks().get("leak", {})
+if leak.get("n") and leak["company_named_correctly"] / leak["n"] > 0.5:
+    st.warning(f"**Read H3 with care.** Even with names, people and dates hidden, an AI named the right company in "
+               f"{leak['company_named_correctly']} of {leak['n']} test calls (and the year in "
+               f"{leak['year_named_correctly']}). So the AI may partly *remember* how these stocks reacted. "
+               "H1 and H2 use only Python word counts and are not affected.")
 st.caption(f"Rules were written and committed before any return was computed. Bonferroni threshold p < 0.0167. "
            f"Calls: {funnel.get('total', 0):,} in the dataset → {funnel.get('kept', 0):,} usable → {h1['n']:,} with prices. "
            "See the Method page.")
