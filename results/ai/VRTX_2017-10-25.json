@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "And tonight, we are increasing our full-year guidance for total CF product revenues.",
+      "what_it_shows": "Management explicitly raise their outlook."
+    },
+    {
+      "quote": "we are well on track to deliver a financial profile that includes high operating margins and sustainable earnings growth.",
+      "what_it_shows": "Clear, unhedged conviction about the financial trajectory."
+    },
+    {
+      "quote": "It's just too early for me to give you any specific answers because we just don't have agreement yet from the regulators on each of those questions.",
+      "what_it_shows": "Occasional, well-explained limits on what they can say."
+    }
+  ],
+  "summary": "Management sound very confident and upbeat, raising guidance and describing strong momentum and growing margins. They address a failed trial openly and give detailed, direct explanations. Questions are answered thoroughly, with only reasonable limits where regulators have not yet agreed on plans.",
+  "dropped": []
+}

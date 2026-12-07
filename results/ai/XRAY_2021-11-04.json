@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We are confident that we will deliver the 22% margin goal by the end of [DATE].",
+      "what_it_shows": "Firm commitment to a margin target."
+    },
+    {
+      "quote": "Based on this, as Executive 3 said, we are raising our '21 earnings outlook.",
+      "what_it_shows": "Management raised its outlook with stated momentum."
+    },
+    {
+      "quote": "we're not going to give you the exact numbers on Byte, but it's a little bit soft. I mean, we're not talking a major issue.",
+      "what_it_shows": "Admits softness in one unit but plays it down and withholds numbers."
+    }
+  ],
+  "summary": "Management sound upbeat and assured, stressing strong growth, momentum and a raised outlook. Q&A answers are mostly direct and calm. They play down softness in the direct-to-consumer aligner business, attribute it to seasonality, and decline to give exact figures, but do not dodge much.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "we are raising our full year free cash flow guidance. Our new guidance range is $1.7 billion to $1.75 billion, up from $1.5 billion to $1.6 billion.",
+      "what_it_shows": "Management raises its outlook with clear numbers."
+    },
+    {
+      "quote": "we do not expect the low pricing in October to become a new normal",
+      "what_it_shows": "Management stays optimistic about the one soft spot, recycling."
+    },
+    {
+      "quote": "we knew we were having a good year when we were on our second quarter earnings call, but in the interest of being reasonably conservative",
+      "what_it_shows": "Management answers a pointed question openly and frames its caution as deliberate."
+    }
+  ],
+  "summary": "Management sound highly confident and upbeat, calling it arguably the best quarter in the company's history and raising guidance. They openly flag recycling weakness but present it as manageable. Analysts' detailed questions get direct, specific answers with little evasion, though they decline to give next-year cash flow guidance.",
+  "dropped": []
+}

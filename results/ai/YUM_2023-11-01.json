@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Our digital sales growth remains on fire, with sales up more than 20% year-over-year",
+      "what_it_shows": "Very upbeat, enthusiastic language about performance."
+    },
+    {
+      "quote": "We tend to run more of a decentralized model globally and even in the US because our franchisees have a lot more capability.",
+      "what_it_shows": "Calmly downplays a regulatory risk."
+    },
+    {
+      "quote": "We don't provide brand-by-brand development targets, and so we're not going to waver from that.",
+      "what_it_shows": "Politely declines to give a specific figure but gives context."
+    }
+  ],
+  "summary": "Management sound highly confident and enthusiastic, citing record results, strong momentum into the next quarter and well-above-algorithm full-year expectations. Q&A answers are open and detailed, with only mild declining of forecasts. They acknowledge consumer pressure but frame it as manageable, with little sign of defensiveness.",
+  "dropped": []
+}

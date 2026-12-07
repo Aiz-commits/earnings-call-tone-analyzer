@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we remain on track to produce between $200 million to $300 million of free cash flow again this year",
+      "what_it_shows": "Management reiterates its cash flow outlook with a clear commitment."
+    },
+    {
+      "quote": "we do expect some benefit in H2 and from the drop in raw material prices",
+      "what_it_shows": "Optimism about raw material tailwinds, though management declines to size it."
+    },
+    {
+      "quote": "cautiously optimistic about the economic conditions in the U.S.",
+      "what_it_shows": "Measured, qualified optimism about the next half."
+    }
+  ],
+  "summary": "Management sound upbeat and assured in prepared remarks, stressing strong results, cash flow, and a buyback, with outlooks unchanged. In Q&A they answer directly and in detail, with mild caution on China destocking and an unquantified raw material benefit, and they steer analysts away from reading the sales line.",
+  "dropped": []
+}

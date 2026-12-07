@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "This is the driver for lowering the top end of the range.",
+      "what_it_shows": "Management plainly admits trimming the revenue outlook while explaining why."
+    },
+    {
+      "quote": "So business is super-healthy. We feel good about where we are.",
+      "what_it_shows": "Strong reassurance that demand is intact despite a choppy quarter."
+    },
+    {
+      "quote": "I can't really speculate too much what's going through the FDA's mind",
+      "what_it_shows": "Declines to speculate on a regulator while still offering a view."
+    }
+  ],
+  "summary": "Management sound confident and upbeat, stressing strong demand, pipeline wins and heavy investment, while openly acknowledging a channel inventory drawdown and a trimmed revenue range. Answers are mostly direct and detailed, with occasional refusals to speculate or answer multi-part questions.",
+  "dropped": []
+}

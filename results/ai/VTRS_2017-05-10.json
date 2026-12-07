@@ -1,0 +1,20 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 6,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 6,
+  "evidence": [
+    {
+      "quote": "we remain confident in our ability to meet our full-year adjusted EPS guidance range of $5.15 to $5.55, which is not dependent on any one product.",
+      "what_it_shows": "Management firmly reaffirms the outlook with strong conviction."
+    },
+    {
+      "quote": "As far as projecting out the year, we don't give any quarterly kind of run rate on EpiPen.",
+      "what_it_shows": "Management declines to give specifics on a weak product line."
+    }
+  ],
+  "summary": "Prepared remarks are upbeat and confident, stressing strong results and a reaffirmed outlook. In Q&A management stay positive but repeatedly decline to give detail on the regulatory setback and weak product sales, deflecting to broader platform strengths and pointing to earlier investor-day statements.",
+  "dropped": [
+    "It's too early for us. We have sought …"
+  ]
+}

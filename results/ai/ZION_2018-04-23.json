@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we do feel confident that we’re in a position to continue to deliver solid core earnings per share growth in the foreseeable future.",
+      "what_it_shows": "Measured confidence about continued earnings growth."
+    },
+    {
+      "quote": "We are reiterating our goal to achieve an efficiency ratio below 60% for the full year of [DATE], excluding the possible benefits of rate increases.",
+      "what_it_shows": "Management restates an existing target rather than changing it."
+    },
+    {
+      "quote": "that kind of precision is beyond what we are in the business of trying to provide",
+      "what_it_shows": "Declines to pin down timing on one metric, but otherwise answers plainly."
+    }
+  ],
+  "summary": "Management sound steady and reasonably confident, pointing to strong credit quality and earnings growth while reiterating existing targets. They flag slowing efficiency gains, competitive commercial real estate pricing and deposit pressure candidly. Q&A answers are open and detailed, with only minor reluctance to give precise figures.",
+  "dropped": []
+}

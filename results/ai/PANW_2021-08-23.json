@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Our just-released FY ‘22 guidance materially exceeds the FY ‘22 targets we set back in [DATE], as you can see.",
+      "what_it_shows": "Management stresses that its outlook is stronger than earlier targets."
+    },
+    {
+      "quote": "We delivered results ahead of our guidance across all metrics as we continue to grow and transform our business.",
+      "what_it_shows": "A clear, unhedged claim of outperformance."
+    },
+    {
+      "quote": "I think we're well placed in that space.",
+      "what_it_shows": "Confident answer on a competitive area, with only a mild admission of competition."
+    }
+  ],
+  "summary": "Management sound very upbeat and sure of themselves, pointing to beats, bigger deals and an outlook above earlier targets. Answers to analysts are mostly direct, though a few are long and the sustainability question was deferred to a later investor event.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we are confident in our ability to meet or exceed the midpoint of our $3.4 billion to $4.0 billion adjusted EBITDA from ongoing operations guidance range",
+      "what_it_shows": "Firm confidence in hitting the existing outlook."
+    },
+    {
+      "quote": "we believe it would be premature to narrow or otherwise adjust our guidance range for [DATE].",
+      "what_it_shows": "Keeps the range unchanged and declines to adjust it yet."
+    },
+    {
+      "quote": "I think we're building an enduring business and I think that's attractive for investors, and we're prepared to execute on that.",
+      "what_it_shows": "Long-term conviction even when pushed on shorter-term investor concerns."
+    }
+  ],
+  "summary": "Management sound assured and constructive. They reaffirm guidance with confidence of meeting or beating the midpoint, point to improving out-year prospects, and explain weak quarter results as weather driven and expected. Answers are detailed and direct, with only mild deflection on M&A and future disclosure.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "The entire the Company team recognizes that [DATE] did not beat expectations.",
+      "what_it_shows": "Management openly admits poor performance rather than deflecting."
+    },
+    {
+      "quote": "we expect to improve our full year [DATE] operating ratio on a year-over-year basis. That said, there will be a lag to fully offset the impact of inflation",
+      "what_it_shows": "Qualified but committed outlook for improvement."
+    },
+    {
+      "quote": "I am going to refrain from giving the order of magnitude on the OR guide or giving you a range. It really is just too soon in the year.",
+      "what_it_shows": "Declines to quantify guidance when pressed."
+    }
+  ],
+  "summary": "Management sound candid and measured. They acknowledge a difficult year and service problems, stress recovery steps and hiring, and commit to modest improvement while hedging on timing, macro uncertainty and inflation lag. Answers are mostly direct, with a few refusals to give specifics.",
+  "dropped": []
+}

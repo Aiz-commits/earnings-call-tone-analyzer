@@ -1,0 +1,20 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "I believe that the numbers that we have in our supplement in terms of rents and yields are the lowest that they could possibly be extremely conservative.",
+      "what_it_shows": "Management present their own targets as conservative with upside."
+    },
+    {
+      "quote": "I have no idea. There is no magic date.",
+      "what_it_shows": "Candidly declines to predict the timing of the return to office."
+    }
+  ],
+  "summary": "Management sound highly enthusiastic and bullish, with sweeping claims about demand, rents and the recovery of the city. Executive 2 dominates and answers openly and at length, with only a few declines on timing, specific numbers or policy. Little hedging beyond refusing to predict exact dates.",
+  "dropped": [
+    "I would bet that we have already put …"
+  ]
+}

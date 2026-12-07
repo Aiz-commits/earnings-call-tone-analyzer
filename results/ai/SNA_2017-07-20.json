@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "It was another encouraging quarter.",
+      "what_it_shows": "Upbeat framing of a quarter with a weak segment."
+    },
+    {
+      "quote": "Well, storage is down double digits.",
+      "what_it_shows": "Admits a clear weakness when pressed."
+    },
+    {
+      "quote": "I don’t think we want to get pinning down that variable",
+      "what_it_shows": "Declines to give a requested detail."
+    }
+  ],
+  "summary": "Management stress record margins and strong segments while openly admitting weak tool storage and a lost product edge. They restate a long-held growth range, avoid predictions, and sidestep a couple of specifics, but mostly answer directly with a confident, somewhat rambling tone.",
+  "dropped": []
+}

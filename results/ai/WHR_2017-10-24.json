@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 4,
+  "confidence_qa": 5,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "I'm not satisfied of our performance or predictability this year.",
+      "what_it_shows": "The new chief openly admits disappointment with results."
+    },
+    {
+      "quote": "we are not pleased with the pace of our progress and we would have expected more.",
+      "what_it_shows": "Management concedes a key region is recovering more slowly than planned."
+    },
+    {
+      "quote": "we are not going to back off.",
+      "what_it_shows": "Management insists on keeping long-term targets despite repeated misses."
+    }
+  ],
+  "summary": "Management sound sober and somewhat defensive after missing expectations and cutting the outlook. They blame raw material inflation, currency and integration problems, but announce price increases and cost cuts and stay committed to long-term goals. Q&A answers are mostly direct, though they decline to speculate on competitors and next-year guidance.",
+  "dropped": []
+}

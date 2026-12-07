@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We stuck to our strategy and our plans and we delivered despite the fact that many people didn’t think we could.",
+      "what_it_shows": "Proud, assertive framing of past results."
+    },
+    {
+      "quote": "we see reasons for caution about the consumer landscape in the immediate term, not just for beer, but for consumer goods more broadly.",
+      "what_it_shows": "Openly cautious about the near term, tied to outside conditions."
+    },
+    {
+      "quote": "We don’t give cost per hectoliter guidance.",
+      "what_it_shows": "Declines to give a requested detail."
+    }
+  ],
+  "summary": "Management sound proud and confident about past delivery and the medium term, but cautious and modest on the near-term outlook, pointing to consumer and cost pressures. Q&A is mostly open and detailed, with a few polite refusals to give specifics and some upbeat deflection.",
+  "dropped": []
+}

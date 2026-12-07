@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 7,
+  "guidance_direction": "withdrawn",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we are not providing a financial outlook for the second quarter for the remainder of the year.",
+      "what_it_shows": "Management declined to give any outlook amid high uncertainty."
+    },
+    {
+      "quote": "we are pleased with the very strong sales we have seen in stores where we have reopened so far.",
+      "what_it_shows": "Upbeat about early reopening results despite crisis."
+    },
+    {
+      "quote": "[TICKER] has always been and remains a fundamentally very strong company.",
+      "what_it_shows": "Projects conviction in the underlying business."
+    }
+  ],
+  "summary": "Management sound resilient and reassuring about a crisis, stressing liquidity actions and strong early reopening trends while openly saying outlook is too uncertain to give. In Q&A they answer fairly directly and at length, with caveats mainly about markdowns and store closures outside their control.",
+  "dropped": []
+}

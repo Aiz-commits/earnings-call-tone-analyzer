@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we do feel that the bottom is here but most of the markets here that we address, and we should be seeing improving financials as we go forward.",
+      "what_it_shows": "Management call a cyclical bottom and expect improvement."
+    },
+    {
+      "quote": "We are going to continue to invest and play to win.",
+      "what_it_shows": "Firm commitment to spending despite a weak environment."
+    },
+    {
+      "quote": "there's really no risk for us right now. We understand those materials.",
+      "what_it_shows": "Flat, unhedged reassurance on a supply risk."
+    }
+  ],
+  "summary": "Management sound steadily upbeat. They admit weak demand, inventory overhang and lower margins, but frame these as temporary, point to a turn upward and promise growth. Answers are mostly direct, with some general, promotional replies to share and customer questions.",
+  "dropped": []
+}

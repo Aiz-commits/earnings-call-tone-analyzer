@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we are increasing our guidance for the two-year, [DATE] and [DATE].",
+      "what_it_shows": "Management lifted its outlook citing momentum and currency."
+    },
+    {
+      "quote": "So we are very confident that the macro trends remain positive for the animal health industry.",
+      "what_it_shows": "Strong conviction about the market backdrop."
+    },
+    {
+      "quote": "we have not provided any concrete amount of this existing opportunity",
+      "what_it_shows": "Declines to quantify upside on cost savings, a mild non-answer."
+    }
+  ],
+  "summary": "Management sound upbeat and in control, raising guidance and calling the quarter solid, while openly walking through noise from extra days, currency and product rationalization. Q&A answers are generally direct and detailed, with a few brief non-answers on quantification, and weakness in livestock is explained rather than dodged.",
+  "dropped": []
+}

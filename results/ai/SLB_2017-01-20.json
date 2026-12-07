@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "First we are very excited about our global opportunity set.",
+      "what_it_shows": "Strong optimism about the coming recovery."
+    },
+    {
+      "quote": "our international business is currently like a highly compressed coil spring.",
+      "what_it_shows": "Vivid conviction that international activity will rebound."
+    },
+    {
+      "quote": "As I said I’m not going to give you a specific number.",
+      "what_it_shows": "Declines to quantify near-term expectations when pressed."
+    }
+  ],
+  "summary": "Management sound upbeat and assertive about a coming upcycle, backed by strong cash generation and cost actions. They are more guarded on near-term visibility, repeatedly declining to give specific first-quarter or timing numbers, but answers are otherwise reasonably open.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We are happy to report strong financial results for the second quarter.",
+      "what_it_shows": "Upbeat opening framing despite lower year-over-year earnings."
+    },
+    {
+      "quote": "we do believe going forward, you're going to have a higher margin environment.",
+      "what_it_shows": "Firm long-term conviction on industry margins."
+    },
+    {
+      "quote": "We still expect capital investments attributable to the Company for [DATE] to be approximately $2 billion",
+      "what_it_shows": "Spending outlook is reiterated unchanged."
+    }
+  ],
+  "summary": "Management sound steady and confident. They stress operational excellence, strong shareholder returns and a bullish long-term margin view, while openly noting softer current margins. Answers are mostly detailed and direct, with only a few polite refusals to give specifics on margins and project uplift.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we feel confident in raising our same-site NOI guidance for the year to 2% to 2.5%.",
+      "what_it_shows": "Management lifts its outlook and expresses confidence despite a known tenant headwind."
+    },
+    {
+      "quote": "we remain confident and energized that we will meet our objectives for [DATE] and position our company for growth in [DATE]",
+      "what_it_shows": "Strong, upbeat commitment to delivering plan and future growth."
+    },
+    {
+      "quote": "When and if Albertsons happens it'll be a positive for us, but there's nothing baked into our numbers for it.",
+      "what_it_shows": "Deflects reliance on an uncertain event while staying calm about capital plans."
+    }
+  ],
+  "summary": "Management sound confident and constructive, raising guidance and stressing leasing demand, dispositions and balance sheet strength. In Q&A they answer most questions directly with detail, though they decline to give next-year guidance and lean on reassurance about the tenant bankruptcy and the uncertain grocery deal.",
+  "dropped": []
+}

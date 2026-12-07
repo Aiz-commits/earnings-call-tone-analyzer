@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 6,
+  "evidence": [
+    {
+      "quote": "I don't like to front run deals before they happen.",
+      "what_it_shows": "Declines to preview growth details and defers to a later event."
+    },
+    {
+      "quote": "Normal start-up is what I would call that.",
+      "what_it_shows": "Plays down early plant hiccups."
+    },
+    {
+      "quote": "We are completely convicted we can do what we need to do to demonstrate our long-term growth rates",
+      "what_it_shows": "Strong conviction on long-term targets despite soft sales."
+    }
+  ],
+  "summary": "Management are upbeat and promotional about acquisitions and renewables growth, and calm about a troubled construction project. They admit weak sales and lower growth expectations but repeatedly defer specifics, such as long-term growth and megawatts, to an analyst day in October, giving friendly, partly evasive answers.",
+  "dropped": []
+}

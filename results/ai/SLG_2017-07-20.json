@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "we are likely to end the year at the upper end of our guidance ranges.",
+      "what_it_shows": "Optimism about hitting guidance, without formally raising it."
+    },
+    {
+      "quote": "I’m confident that we will meet the vast majority of our stated objectives for [DATE].",
+      "what_it_shows": "Clear confidence in annual goals."
+    },
+    {
+      "quote": "we usually don’t miss, we usually overachieve.",
+      "what_it_shows": "Self-assured stance on leasing targets."
+    }
+  ],
+  "summary": "Management sound confident and promotional, stressing strong markets, leasing pipeline and the value of buying back stock. They hold guidance and push back a little on analyst framing, and some answers are long and lean on reassurance, but they mostly engage directly.",
+  "dropped": []
+}

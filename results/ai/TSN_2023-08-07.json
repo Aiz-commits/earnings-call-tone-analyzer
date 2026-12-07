@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 5,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "We're not yet where we need to be, so we continue to focus on what we can control.",
+      "what_it_shows": "Admits weak results and leans on controllable factors rather than outcomes."
+    },
+    {
+      "quote": "We've been through market cycles before and I'm confident that we have the right strategy, seasoned leadership and team members in place to emerge stronger from this one.",
+      "what_it_shows": "Offers general reassurance and long-term confidence without specifics."
+    },
+    {
+      "quote": "We're evaluating everything.",
+      "what_it_shows": "Gives a broad non-answer when asked why plant closures apply to chicken but not beef or pork."
+    }
+  ],
+  "summary": "Management acknowledge a difficult market and stress sequential improvement, cost actions and long-term optimism. Tone is cautiously positive but heavy on repeated phrases like controlling the controllables. In Q&A, answers are often passed between speakers and stay general on pork, beef and future numbers, deferring to a later call.",
+  "dropped": []
+}

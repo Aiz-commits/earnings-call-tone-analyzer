@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 9,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We obviously did much better than expected in the quarter, pretty much across the board where it counts.",
+      "what_it_shows": "Strong, unhedged claim of outperformance."
+    },
+    {
+      "quote": "And we've guided up for the year.",
+      "what_it_shows": "Management raised its own outlook."
+    },
+    {
+      "quote": "The date of October 26 is set, and I'm confident that, that will be the release date and incredibly excited about it.",
+      "what_it_shows": "Firm commitment on a delayed title's timing despite a second delay."
+    }
+  ],
+  "summary": "Management sound very confident and enthusiastic, stressing record engagement, results beating expectations and a raised outlook. Prepared remarks are brief but upbeat. In Q&A they answer fluently and at length, sometimes deferring specifics to the game labels or declining to comment on rumours, but rarely evade.",
+  "dropped": []
+}

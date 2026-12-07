@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We are increasing our growth expectations for applications and commerce to be between 9% and 11% for Q3 and the full year.",
+      "what_it_shows": "Management lifts the outlook for its key segment, signaling confidence."
+    },
+    {
+      "quote": "On the growth bridge we spoke about last quarter, we remain confident in the path to accelerated revenue growth.",
+      "what_it_shows": "Firm conviction that growth will reaccelerate despite near-term headwinds."
+    },
+    {
+      "quote": "Not trying to pick a quarter on anything right now. We'll talk more about that later in the year.",
+      "what_it_shows": "Politely declines to commit to a specific timeline when pressed."
+    }
+  ],
+  "summary": "Management are upbeat and promotional, stressing momentum, new AI features, and a segment guidance raise while admitting aftermarket weakness and migration churn. Answers are long and enthusiastic, generally responsive, with a few polite deferrals to a later investor day on next-year timing.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "we are reaffirming our full-year [DATE] targets for revenue and non-GAAP operating margin and raising our non-GAAP EPS guidance",
+      "what_it_shows": "Outlook is held on revenue and margin and lifted on earnings."
+    },
+    {
+      "quote": "the customer feedback has been truly overwhelmingly positive",
+      "what_it_shows": "Strong conviction about a pending deal."
+    },
+    {
+      "quote": "I don't see it changing in the near term.",
+      "what_it_shows": "Direct, committed answer on customer concentration."
+    }
+  ],
+  "summary": "Management sound highly confident and enthusiastic, stressing momentum, a large market opportunity and customer support for a pending acquisition. Guidance on earnings is raised. Q&A answers are long but direct and open, with only mild pragmatism about China and enterprise software and no real dodging.",
+  "dropped": []
+}

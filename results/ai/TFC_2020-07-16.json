@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "withdrawn",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we withdrew our [DATE] annual guidance due to the uncertainty going forward.",
+      "what_it_shows": "Pulled the annual outlook because of uncertainty."
+    },
+    {
+      "quote": "We expect third quarter asset quality metrics to deteriorate in response to COVID stress across the loan portfolios.",
+      "what_it_shows": "Frank warning of near-term credit weakness."
+    },
+    {
+      "quote": "We feel very confident about medium-term targets of ROTCE in the low 20%s, adjusted efficiency in the low 50%s, common equity tier 1 ratio of 10%.",
+      "what_it_shows": "Stays confident about the longer term despite near-term stress."
+    }
+  ],
+  "summary": "Management sound upbeat about the franchise, costs and capital, while openly admitting a stressed environment, worsening credit ahead and a suspended annual outlook. Tone is warm and reassuring, with confidence on the medium term. Q&A answers are mostly direct and detailed, with few dodges.",
+  "dropped": []
+}

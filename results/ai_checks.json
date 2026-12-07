@@ -1,0 +1,116 @@
+{
+  "leak": {
+    "n": 20,
+    "company_named_correctly": 19,
+    "year_named_correctly": 18,
+    "rows": [
+      {
+        "call_id": "AME_2024-10-31",
+        "company_hit": true,
+        "year_hit": false
+      },
+      {
+        "call_id": "AON_2015-05-01",
+        "company_hit": true,
+        "year_hit": false
+      },
+      {
+        "call_id": "CAT_2018-07-30",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "CNC_2024-08-27",
+        "company_hit": false,
+        "year_hit": true
+      },
+      {
+        "call_id": "CTAS_2023-09-26",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "DTE_2017-02-09",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "EXR_2018-02-21",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "GS_2019-07-16",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "HUBB_2024-01-30",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "LEN_2016-12-19",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "LLY_2024-10-30",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "LRCX_2017-10-17",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "O_2024-02-21",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "PPG_2018-04-19",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "PPL_2022-08-03",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "PRGO_2018-11-08",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "ROL_2021-10-27",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "SYF_2021-10-19",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "TJX_2020-05-21",
+        "company_hit": true,
+        "year_hit": true
+      },
+      {
+        "call_id": "WDC_2016-04-29",
+        "company_hit": true,
+        "year_hit": true
+      }
+    ]
+  },
+  "consistency": {
+    "n": 0,
+    "confidence_qa": null,
+    "same_guidance_share": null,
+    "mean_abs_diff_confidence_qa": null
+  },
+  "ai_failed": {}
+}

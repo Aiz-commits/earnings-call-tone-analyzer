@@ -1,6 +1,6 @@
 {
   "main": {
-    "validated": 160,
+    "validated": 200,
     "failed": {},
     "messages": {
       "BBWI_2024-06-04": [
@@ -27,7 +27,18 @@
       ],
       "PWR_2019-10-31": [
         "dropped quote (empty or over 30 words): \"we believe this quarter demonstrates the profit potential of our pipeline and industrial segment and is evidenced that the margin improvement strategy we've implemented over the past several years is paying dividends.\""
+      ],
+      "VNO_2021-08-03": [
+        "dropped quote (empty or over 30 words): 'I would bet that we have already put in the bottom in New York that the worst of the best stuff is behind us and that New York will get better and better'"
+      ],
+      "VTRS_2017-05-10": [
+        "dropped quote (empty or over 30 words): \"It's too early for us. We have sought a meeting and we have been told that FDA is working on to grant us a meeting, or very soon we'll hear from them.\""
       ]
     }
+  },
+  "repeat": {
+    "validated": 0,
+    "failed": {},
+    "messages": {}
   }
 }

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We do believe that the Company has abundant opportunity as the COVID recedes",
+      "what_it_shows": "Strong forward conviction in prepared remarks."
+    },
+    {
+      "quote": "We don't see that being a problem right now",
+      "what_it_shows": "Dismisses a pricing and demand concern with confidence."
+    },
+    {
+      "quote": "I think you are missing thoughts about that.",
+      "what_it_shows": "Pushes back on an analyst's line of questioning."
+    }
+  ],
+  "summary": "Management sound very upbeat, repeatedly calling results encouraging and the franchise stronger than ever. Only minor capex and tax items are given as outlook. In Q&A they answer mostly directly but get combative when pressed on the gap between sell-through and originations and on pre-buying.",
+  "dropped": []
+}

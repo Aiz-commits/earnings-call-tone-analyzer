@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We’re raising our synergy estimates for fiscal [DATE] to more than $500 million and for fiscal [DATE] to more than $700 million.",
+      "what_it_shows": "Management lifts its own targets, signalling strong conviction."
+    },
+    {
+      "quote": "I don’t think there’s a food company that’s better positioned than we are.",
+      "what_it_shows": "Very strong, unhedged confidence in the company's position."
+    },
+    {
+      "quote": "I could not be more optimistic about our Prepared Foods business.",
+      "what_it_shows": "Upbeat even about a segment with admitted volume and pricing pressure."
+    }
+  ],
+  "summary": "Management sound very upbeat, stressing records, raised synergy targets, dividend increase and buybacks, with only mild cautionary notes on exports and chicken pricing. In Q&A they are generally forthcoming and detailed, declining only a couple of questions such as a possible beef divestiture.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We expect strong consumer demand through the holiday season to support continue strength in purchase volume.",
+      "what_it_shows": "Clear, positive near-term expectation."
+    },
+    {
+      "quote": "And again, we think we're probably at the trough on delinquencies now but we'll see how it develops.",
+      "what_it_shows": "Candid about credit risk while offering scenarios."
+    },
+    {
+      "quote": "So it's a really good growth on new accounts, which is really a good indicator I think for quarters to come.",
+      "what_it_shows": "Upbeat conviction about future volume."
+    }
+  ],
+  "summary": "Management sound confident and pleased, stressing broad strength, low losses and disciplined capital return. They flag normalising credit and payment rates but without alarm. Q&A answers are detailed and direct, giving conservative and optimistic scenarios, with little dodging.",
+  "dropped": []
+}

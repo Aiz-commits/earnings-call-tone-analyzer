@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "If December had been normal, the results would have been normal.",
+      "what_it_shows": "Attributes a soft quarter to one-off timing rather than any real weakness."
+    },
+    {
+      "quote": "we're pretty confident in our ability to deliver these numbers.",
+      "what_it_shows": "Firm commitment to new-year targets despite short-term volatility."
+    },
+    {
+      "quote": "We see no innovation or issues in achieving our pricing guidance.",
+      "what_it_shows": "Dismisses pricing concerns outright."
+    }
+  ],
+  "summary": "Management sound very confident and promotional, touting share gains, capacity and distribution growth and giving strong targets for the new year. In Q&A they answer at length and mostly directly, but lean on holidays, weather and politics to explain a soft stretch and wave away concerns, with some rambling.",
+  "dropped": []
+}

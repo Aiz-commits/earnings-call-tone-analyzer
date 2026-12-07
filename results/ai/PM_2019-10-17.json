@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We are maintaining our full year assumption of currency neutral net revenue growth of at least 6%.",
+      "what_it_shows": "Underlying outlook is held steady despite a one-off charge."
+    },
+    {
+      "quote": "Let me be crystal clear on RRP HTU inventory.",
+      "what_it_shows": "Management answers a pointed concern directly and firmly."
+    },
+    {
+      "quote": "The merger is off the table.",
+      "what_it_shows": "Blunt, unambiguous statement on a sensitive topic."
+    }
+  ],
+  "summary": "Management sound steady and fairly confident, stressing strong underlying performance while openly explaining weak spots such as volume declines, share losses and a tax charge. Answers are mostly direct and detailed, with a few deflections to a partner on specific questions.",
+  "dropped": []
+}

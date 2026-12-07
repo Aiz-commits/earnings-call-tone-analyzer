@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We continue to expect the Company West consolidated earnings for [DATE] will be in the range of $4.35 to $4.55 per share.",
+      "what_it_shows": "Earnings outlook is simply reaffirmed."
+    },
+    {
+      "quote": "In this case 50% renewables by [DATE] is relatively ridiculous and the costs are extreme",
+      "what_it_shows": "Strong, unhedged conviction when opposing a ballot proposal."
+    },
+    {
+      "quote": "We feel good about our pension funding, 95% funded on a GAAP basis.",
+      "what_it_shows": "Calm reassurance on a possible concern."
+    }
+  ],
+  "summary": "Management sound calm and steady, reaffirming guidance and long-term targets while explaining a weak quarter as timing and planned outage costs. They are forceful on the ballot initiative, and answers to analysts are generally short and direct, with little evasion.",
+  "dropped": []
+}

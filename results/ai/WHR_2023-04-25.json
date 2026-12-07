@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "In short, we did what we told you we would do.",
+      "what_it_shows": "Management claims clean execution against its own commitments."
+    },
+    {
+      "quote": "This first quarter further strengthens our confidence in our full-year guidance.",
+      "what_it_shows": "Management reaffirms the outlook with conviction."
+    },
+    {
+      "quote": "We feel pretty good about where right now the supply chain is, and where we balance from an inventory perspective.",
+      "what_it_shows": "Answers to analysts are direct and reassuring."
+    }
+  ],
+  "summary": "Management sound steady and confident. They acknowledge weak industry demand but stress on-track execution, cost savings, share gains and unchanged full-year targets. Analyst questions get direct, detailed answers with little evasion, and the tone toward the second half and longer term is optimistic.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 5,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Looking forward into the second half of the year, we are a bit more cautious.",
+      "what_it_shows": "Management openly tempers its outlook and leans on external factors."
+    },
+    {
+      "quote": "We revised our full year guidance in our June 29 business update press release and are reiterating that guidance today.",
+      "what_it_shows": "Outlook was cut earlier and is now simply held."
+    },
+    {
+      "quote": "Our core business couldn’t be stronger.",
+      "what_it_shows": "Still asserts conviction in the underlying business despite the miss."
+    }
+  ],
+  "summary": "Management repeatedly blame weather for a disappointing quarter and describe themselves as cautious and conservative, but insist the core business and initiatives are healthy. Analyst questions get mostly direct, detailed answers, with some reassurance-style framing of weather as the sole cause.",
+  "dropped": []
+}

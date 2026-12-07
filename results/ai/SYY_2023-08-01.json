@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We believe the Q4 environment, we just exited, is largely reflective of the operating environment for the coming year.",
+      "what_it_shows": "Grounds the outlook in recent results with a steady, assured tone."
+    },
+    {
+      "quote": "In total, given all these inter-working variables, we are modeling an adjusted EPS range of $4.20 to $4.40 for the full year.",
+      "what_it_shows": "Gives a specific, committed full-year target."
+    },
+    {
+      "quote": "with professional discretion, I'm going to choose not to comment on what it will be on this call, because we haven't even told our colleagues yet.",
+      "what_it_shows": "Declines one detail openly and explains why."
+    }
+  ],
+  "summary": "Management sound confident and proud, stressing record results, cost discipline and market share gains. They openly name headwinds such as deflation and slower market volume, but present them as manageable. Q&A answers are long, direct and detailed, with only one polite, explained refusal.",
+  "dropped": []
+}

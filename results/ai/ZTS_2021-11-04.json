@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We are confident in the updated guidance we have provided and see the fundamental growth drivers of our business continuing into [DATE] and beyond.",
+      "what_it_shows": "Strong conviction in the raised outlook and future growth."
+    },
+    {
+      "quote": "We are raising our guidance for the full-year [DATE] and we remain on track for a record-setting year for us.",
+      "what_it_shows": "Clear raise delivered without hedging."
+    },
+    {
+      "quote": "obviously things we're going to watch for next year, there could be headwinds for us.",
+      "what_it_shows": "Openly acknowledges risks such as competition and generics."
+    }
+  ],
+  "summary": "Management sound confident and upbeat, raising guidance and stressing durable growth drivers and a record year. They openly discuss livestock weakness, generic competition and China slowing without evasion. Q&A answers are direct and detailed, with only occasional lack of specifics where data was not at hand.",
+  "dropped": []
+}

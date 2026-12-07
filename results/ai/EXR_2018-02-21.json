@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "Everything that we see and feel and experience tells us that demand is very, very steady",
+      "what_it_shows": "Firm, reassuring conviction about underlying demand."
+    },
+    {
+      "quote": "Specifically what we do, I’m not really willing to tell you what our plan is.",
+      "what_it_shows": "Openly declines to share competitive detail when pressed."
+    },
+    {
+      "quote": "So that that’s really a difficult analysis to do with any specificity.",
+      "what_it_shows": "Avoids quantifying the impact of new supply when asked."
+    }
+  ],
+  "summary": "Management open with pride in beating guidance and a smooth soft landing, but acknowledge new supply and slower growth ahead. Answers are mostly direct and detailed, with some declines to quantify or share specifics. Overall tone is steady and measured, confident but not exuberant.",
+  "dropped": []
+}
