@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 5,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "Looking into [DATE], the current macroeconomic environment makes us cautious.",
+      "what_it_shows": "Management openly signals caution about the coming year."
+    },
+    {
+      "quote": "We are fully confident, we're going to get that $200 million back.",
+      "what_it_shows": "Firm commitment on recovering cash tied up in inventory."
+    },
+    {
+      "quote": "Relative to our longer-term objectives on cash flow, we're going to hold that to our Capital Markets Day.",
+      "what_it_shows": "Defers a direct answer on longer-term targets."
+    }
+  ],
+  "summary": "Management sound balanced and somewhat cautious. They stress resilience and productivity but admit slowing volumes, destocking, cash flow pressure and a trimmed sales outlook. Answers are detailed on near-term issues, while longer-term questions are repeatedly pushed to an upcoming investor event.",
+  "dropped": []
+}

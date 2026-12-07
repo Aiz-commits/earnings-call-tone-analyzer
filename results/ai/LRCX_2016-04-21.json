@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We retain our [DATE] WFE outlook of 33 billion plus or minus 2 billion.",
+      "what_it_shows": "Management holds its industry outlook steady rather than changing it."
+    },
+    {
+      "quote": "we are in very early stages of a multiyear growth opportunity.",
+      "what_it_shows": "Management voices strong long-term conviction about its growth drivers."
+    },
+    {
+      "quote": "I'm not going to quantify it numerically except just to tell you, it's going to be a little bit softer.",
+      "what_it_shows": "Management declines to give a number when pressed on margin detail."
+    }
+  ],
+  "summary": "Management sound confident and assured, citing beating guidance, strong backlog and a multiyear growth story. They flag modest caution on DRAM and PCs but frame it as healthy discipline. In Q&A they answer most questions at length, though they decline to quantify some details and keep a few topics vague.",
+  "dropped": []
+}

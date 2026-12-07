@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "we are raising our adjusted EBITDA guidance to $400 million to $425 million.",
+      "what_it_shows": "Management lifted its own full-year outlook."
+    },
+    {
+      "quote": "we will not be addressing detailed accounting questions related to the whistleblower investigation at this time.",
+      "what_it_shows": "Declines a whole topic of likely analyst interest."
+    },
+    {
+      "quote": "We're not celebrating victory. We have still an important quarter ahead of us.",
+      "what_it_shows": "Confident but measured tone about the turnaround."
+    }
+  ],
+  "summary": "Management sounds confident about the turnaround, stressing consecutive improvement and a raised outlook. The accounting restatement and CFO departure are handled in a controlled way, with questions on them deferred. Operating answers are mostly forthcoming, though some data requests are declined.",
+  "dropped": []
+}

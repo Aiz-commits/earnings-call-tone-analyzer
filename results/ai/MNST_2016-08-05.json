@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 5,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "we don't give guidance. So, I'm not going to comment on gross margins going forward.",
+      "what_it_shows": "Declines to discuss future margins."
+    },
+    {
+      "quote": "we just don't feel there's any significance to it.",
+      "what_it_shows": "Plays down a soft monthly sales figure."
+    },
+    {
+      "quote": "We continue to believe in the company and our growth strategy",
+      "what_it_shows": "General confidence in the long-term plan."
+    }
+  ],
+  "summary": "Management is positive in prepared remarks, highlighting market share gains, new products and cost savings, with heavy adjustments and caveats. In Q&A they downplay softer short-term trends, decline to give forward margins, and give long, meandering answers, though some questions get detail.",
+  "dropped": []
+}

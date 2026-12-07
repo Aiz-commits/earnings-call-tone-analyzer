@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "our outlook on all of our fundamentals for the upcoming year remain extremely solid.",
+      "what_it_shows": "Broad, emphatic reassurance about operating fundamentals."
+    },
+    {
+      "quote": "I can tell you that I'm certain that our traffic is not down significantly, if anything it's probably flat.",
+      "what_it_shows": "Pushes back firmly on a bearish investor view."
+    },
+    {
+      "quote": "I'm absolutely confident that when we announce the final line of merchants that's going to replace there",
+      "what_it_shows": "Strong conviction about a redevelopment plan despite earnings drag."
+    }
+  ],
+  "summary": "Management is combative and confident, rebutting bearish views on traffic, rent spreads and valuations at length. They openly admit earnings dilution and a slower growth outlook. Answers are mostly direct, though long and sometimes promotional, with a few items declined or deferred.",
+  "dropped": []
+}

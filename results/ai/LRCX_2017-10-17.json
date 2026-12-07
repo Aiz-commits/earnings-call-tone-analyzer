@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "Calendar [DATE] appears destined to be another terrific year of out performance for Lam",
+      "what_it_shows": "Management expresses strong, unhedged conviction about the year."
+    },
+    {
+      "quote": "I felt like I was super extravagant with my 85% memory disclosure, so apparently, you have a never-ending appetite for more.",
+      "what_it_shows": "Management lightly declines to give further detail when pushed."
+    },
+    {
+      "quote": "Too early for us to disclose at this point.",
+      "what_it_shows": "Management defers a question on next year's China contribution."
+    }
+  ],
+  "summary": "Management sound very upbeat, pointing to record results, rising shipments and sustained out-performance. Caveats are light. In Q&A they answer most questions directly and with detail, but politely decline specifics on next year's segment mix, China and linearity, sometimes with a joking tone.",
+  "dropped": []
+}

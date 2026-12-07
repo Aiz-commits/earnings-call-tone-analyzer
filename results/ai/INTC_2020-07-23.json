@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 5,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "We’ve root-caused the issue and believe there are no fundamental roadblocks, but we have also invested in contingency plans to hedge against further schedule uncertainty.",
+      "what_it_shows": "Confidence on the fix is paired with hedging through contingency plans."
+    },
+    {
+      "quote": "Let me just finish this. I think it’s a good question that maybe if you could give me a chance to answer it.",
+      "what_it_shows": "Some irritation and pushback when an analyst pressed on the guidance logic."
+    },
+    {
+      "quote": "I’m not pleased with our 7-nanometer process performance.",
+      "what_it_shows": "Management openly admits disappointment on a key problem."
+    }
+  ],
+  "summary": "Management open on strong results but candid about a major technology delay. They sound upbeat on near-term demand and execution while stressing contingency plans. Under repeated pressure on the same delay they get somewhat prickly and circle back to positives, giving a mixed, cautiously confident tone.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Demand continued to be insatiable, despite the significant capacity increases, we have implemented so far.",
+      "what_it_shows": "Management describes demand in very strong, unhedged terms."
+    },
+    {
+      "quote": "we have every confidence that the capacity that we need to support our growth, through a combination of internal and external actions, will be there",
+      "what_it_shows": "Firm conviction about meeting long-term growth targets."
+    },
+    {
+      "quote": "It's a good question, but it's a very difficult question to quantify the way that you're looking for.",
+      "what_it_shows": "A rare mild refusal to give a numeric breakdown."
+    }
+  ],
+  "summary": "Management sounds highly confident, stressing record results, insatiable demand and firm long-term targets. Supply limits are described as the only constraint. In Q&A answers are mostly direct and detailed, with only occasional politely declined requests for quantification.",
+  "dropped": []
+}

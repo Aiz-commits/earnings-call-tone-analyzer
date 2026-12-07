@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 6,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "So the fundamentals are strong. We believe these are temporary issues.",
+      "what_it_shows": "Management reassures that the shortfall is short-lived while admitting problems."
+    },
+    {
+      "quote": "So when you stir it all together, we're actually pretty optimistic for '23 where we sit today.",
+      "what_it_shows": "Management keeps a positive stance on next year despite named headwinds."
+    },
+    {
+      "quote": "The reason I'm not going to give you a percent is because it's not just the positions that we're filling",
+      "what_it_shows": "Management declines one quantification request but explains why."
+    }
+  ],
+  "summary": "Management cut revenue, earnings and cash targets and blame temporary timing issues, labor shortages and inflation, yet keep insisting fundamentals are strong. Answers are open, detailed and candid about problems, with only a few requests for specifics declined. Tone is cautiously reassuring rather than strongly confident.",
+  "dropped": []
+}

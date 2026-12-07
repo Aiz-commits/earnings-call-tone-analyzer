@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We therefore begin the second half of the year with strong momentum",
+      "what_it_shows": "Upbeat framing of results and the outlook."
+    },
+    {
+      "quote": "So we're very confident in our long-term guidance of $2.5 billion to $3 billion.",
+      "what_it_shows": "Strong conviction in the long-term outlook even when asked about a slower trial."
+    },
+    {
+      "quote": "we're very confident that Jakafi is the best-in-class drug and that patients should start on Jakafi before they move on to something else.",
+      "what_it_shows": "Firm, unhedged view when asked about a competing product."
+    }
+  ],
+  "summary": "Management sound confident and upbeat, citing strong growth, a successful launch and a deep pipeline. They nudged one revenue guidance figure higher and answered analyst questions in detail, openly noting a slow-enrolling trial. Little defensiveness; caveats are mostly about timing and unknown data.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We are confident in Lilly's bright future.",
+      "what_it_shows": "Management closes prepared remarks with a clear statement of conviction."
+    },
+    {
+      "quote": "This is the driver for lowering the top end of the range.",
+      "what_it_shows": "Management trims the top of its revenue outlook, a modest negative."
+    },
+    {
+      "quote": "So at a macro-level, is there a demand problem here? No, actually.",
+      "what_it_shows": "Management answers the demand worry directly and firmly."
+    }
+  ],
+  "summary": "Management sound upbeat and assured, stressing strong demand and a busy pipeline. They calmly explain a trimmed top end of revenue guidance as prudence tied to supply and channel timing. Answers to analysts are mostly direct, with little dodging, though a few questions are passed along or declined as speculation.",
+  "dropped": []
+}

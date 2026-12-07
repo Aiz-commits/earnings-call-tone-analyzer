@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we're completely confident about our growth, about our growth in China",
+      "what_it_shows": "Strong reassurance on a market analysts worried about."
+    },
+    {
+      "quote": "We do expect growth acceleration in the fourth quarter as we continue to launch important new products.",
+      "what_it_shows": "Confident forward view tied to the product pipeline."
+    },
+    {
+      "quote": "It's hard to predict and pin down fourth-quarter at this point.",
+      "what_it_shows": "Some hedging on near-term timing."
+    }
+  ],
+  "summary": "Management sounds upbeat and steady, raising full-year targets for three main groups and pointing to a strong product pipeline. Diabetes is acknowledged as weak, and some timing caveats appear. Answers to analysts are generally direct and detailed, with little evasion.",
+  "dropped": []
+}

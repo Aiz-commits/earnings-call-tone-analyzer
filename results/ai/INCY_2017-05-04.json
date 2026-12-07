@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we have decided to take a very conservative approach around milestone guidance for the remainder of [DATE]",
+      "what_it_shows": "Management pulls back one part of the outlook after a regulatory setback."
+    },
+    {
+      "quote": "we were both surprised and disappointed that this was the outcome of the FDA review.",
+      "what_it_shows": "Openly admits disappointment while still defending the drug."
+    },
+    {
+      "quote": "we just want to see some more data in the second quarter before we do anything with the Jakafi guidance.",
+      "what_it_shows": "Declines to raise guidance despite a strong quarter, showing prudence."
+    }
+  ],
+  "summary": "Management sound fairly confident about strong product growth and a broad pipeline, while openly admitting one clear setback and a program they are dropping. Answers are detailed and direct, with only a few topics declined for lack of information. Outlook changes are mixed and delivered conservatively.",
+  "dropped": []
+}

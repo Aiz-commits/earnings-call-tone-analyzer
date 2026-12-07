@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We are confident in delivering double-digit revenue growth and margin expansion this year, and we are reiterating our full-year guidance.",
+      "what_it_shows": "Clear commitment to the outlook with no hedging."
+    },
+    {
+      "quote": "It is not at all about the macro.",
+      "what_it_shows": "Direct, firm answer when asked whether a weak spot reflects market weakness."
+    },
+    {
+      "quote": "We remain confident in our long-term growth strategy, including double-digit revenue growth and operating income growing faster than revenue.",
+      "what_it_shows": "Strong long-term conviction."
+    }
+  ],
+  "summary": "Management sound very upbeat and sure of their strategy, reiterating their outlook with strong conviction. They flag one weak area openly and answer analysts directly, though answers are long and promotional. Little evasion; tone is consistently confident.",
+  "dropped": []
+}

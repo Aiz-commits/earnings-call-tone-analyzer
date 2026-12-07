@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "I’m pleased to report that Q3 was another quarter of strong financial performance.",
+      "what_it_shows": "Upbeat, assured opening on results."
+    },
+    {
+      "quote": "we’ve reaffirm revenue guidance for the year and we raised our profit guidance.",
+      "what_it_shows": "Management lifted profit targets despite currency headwinds."
+    },
+    {
+      "quote": "I would love to give you the number, but we’re not authorized to share that number.",
+      "what_it_shows": "A polite decline to give contract detail, the main sign of reticence."
+    }
+  ],
+  "summary": "Management sound confident and pleased, pointing to record bookings and raised profit targets. They acknowledge headwinds from currency and slower revenue conversion but frame them as temporary. Answers are mostly direct and detailed, with only a few declined or fuzzy details.",
+  "dropped": []
+}

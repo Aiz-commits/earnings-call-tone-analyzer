@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "I think that we don't want to give kneejerk guidance.",
+      "what_it_shows": "Management declines to give forward margin guidance while storm effects are unsettled."
+    },
+    {
+      "quote": "We never comment on M&A but we leave all options open.",
+      "what_it_shows": "Management sidesteps a direct question on acquisitions."
+    },
+    {
+      "quote": "we are very pleased to announce very healthy earnings for our third quarter, in spite of the active hurricane season",
+      "what_it_shows": "Management frames results positively despite storm disruption."
+    }
+  ],
+  "summary": "Management stay upbeat about demand, pricing and technology gains, but are measured about the storm-hit fourth quarter, with several near-term targets trimmed. Q&A is mostly forthcoming and detailed, though they decline to give next-year margin guidance or comment on acquisitions, citing uncertainty.",
+  "dropped": []
+}

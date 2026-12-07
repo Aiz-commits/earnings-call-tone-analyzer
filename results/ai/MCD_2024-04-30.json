@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 5,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 6,
+  "evidence": [
+    {
+      "quote": "we expect moderated top line growth this year.",
+      "what_it_shows": "Management signals lower growth expectations."
+    },
+    {
+      "quote": "we don't typically give comp guidance.",
+      "what_it_shows": "Sidesteps a direct question about its earlier comp outlook."
+    },
+    {
+      "quote": "I wouldn't say things are getting any worse there.",
+      "what_it_shows": "Cautious, hedged wording on weak international trends."
+    }
+  ],
+  "summary": "Management acknowledges a tougher environment with slowing traffic and pressured consumers, while leaning on brand and system strength. Answers are often general, restate talking points, or avoid specifics on comps, margins and value timing. The tone is steady but guarded rather than assertive.",
+  "dropped": []
+}

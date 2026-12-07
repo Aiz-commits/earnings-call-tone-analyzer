@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We increased our full year range for core FFO by $0.20 per share at the midpoint",
+      "what_it_shows": "Management raised its own full-year outlook."
+    },
+    {
+      "quote": "it's hard to see anything at the moment that suggests to us that any meaningful pullback on the demand trends that we're seeing is likely to take place.",
+      "what_it_shows": "Strong conviction that demand stays firm despite recession talk."
+    },
+    {
+      "quote": "we are not particularly nervous about supply levels next year",
+      "what_it_shows": "Dismisses a key worry from analysts with calm assurance."
+    }
+  ],
+  "summary": "Management is upbeat and assured, citing strong demand, pricing and balance sheet strength, and raising its outlook. They acknowledge recession risk and rising rates but stay calm. Analyst questions get detailed, direct answers with little evasion.",
+  "dropped": []
+}

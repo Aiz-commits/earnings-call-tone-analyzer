@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 5,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we have failed and I apologize for that",
+      "what_it_shows": "The CEO openly admits missing the mark on communication."
+    },
+    {
+      "quote": "we completely underestimated the financial impact that that would cause.",
+      "what_it_shows": "Management concedes a significant misjudgment on a renovation."
+    },
+    {
+      "quote": "I regret giving the guidance for the year last quarter, that was a mistake that I made, and as a CEO.",
+      "what_it_shows": "Candid acceptance of responsibility for earlier guidance."
+    }
+  ],
+  "summary": "Management is candid and apologetic after cutting expectations, taking blame for misjudging disruption and guidance. They stay confident about the current quarter, long-term cash flow plans and Las Vegas demand. Answers are open and detailed, though outlook beyond the near term is hedged.",
+  "dropped": []
+}

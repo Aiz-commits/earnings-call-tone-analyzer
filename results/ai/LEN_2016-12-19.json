@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "We feel very confident that our view of the market and the strategies that we've successfully implemented in our business have worked very well to position us",
+      "what_it_shows": "Management states strong conviction in its strategy and positioning."
+    },
+    {
+      "quote": "we're going to maintain that optionality and really not give additional color at this point",
+      "what_it_shows": "Management declines to answer a direct question on leverage."
+    },
+    {
+      "quote": "I think we're going to have to wait and see what the details are",
+      "what_it_shows": "Management hedges on the policy outlook rather than committing."
+    }
+  ],
+  "summary": "Prepared remarks are upbeat and proud of results and balance sheet, though outlook is steady rather than strong. In Q&A management are mostly polite and informative but repeatedly use 'wait and see' and keep options open, declining detail on capital use and the pending acquisition.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "Looking forward, we see olefins and polyolefins markets remaining tight during the near-term.",
+      "what_it_shows": "Management states a clear, upbeat near-term market view."
+    },
+    {
+      "quote": "The supply and inventories of natural gas and NGL feedstocks remain strong and we expect pricing to remain favorable for the foreseeable future.",
+      "what_it_shows": "Firm, unhedged confidence about input costs."
+    },
+    {
+      "quote": "I think, we're well positioned to capture value in that regard.",
+      "what_it_shows": "Answers in Q&A carry conviction about competitive position."
+    }
+  ],
+  "summary": "Management sounds confident and steady. Prepared remarks stress tight markets, strong cash generation and favorable feedstock costs. Answers to analysts are direct and detailed, with only mild vagueness on a few items. No formal outlook change is announced, but near-term expectations are upbeat.",
+  "dropped": []
+}

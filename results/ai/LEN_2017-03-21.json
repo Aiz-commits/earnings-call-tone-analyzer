@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "market conditions certainly feel like they are strong and strengthening.",
+      "what_it_shows": "Management opens with a clearly bullish view of demand."
+    },
+    {
+      "quote": "I don't want to get too far out over our skis. We're not injecting that optimism in our guidance right now",
+      "what_it_shows": "Management stays measured and keeps the formal outlook conservative despite upbeat talk."
+    },
+    {
+      "quote": "I'm not really sure where you get your 7%, but let's put that aside",
+      "what_it_shows": "Management briefly pushes back on an analyst's figure before answering."
+    }
+  ],
+  "summary": "Management sound upbeat and assured, stressing strengthening demand, pricing power ahead and a smooth acquisition. They raised some targets while keeping others. Answers are mostly direct and detailed, with a little pushback on one analyst figure and some caution about not over-promising.",
+  "dropped": []
+}

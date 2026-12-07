@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "I have confidence in our ability to deliver the aggressive but achievable financial objectives",
+      "what_it_shows": "Positive stance on the new year's targets."
+    },
+    {
+      "quote": "so we believe that the scanner sales understate our performance",
+      "what_it_shows": "Management explains away weak market-share data."
+    },
+    {
+      "quote": "I have been hesitant to fin a tale on a specific quarter for share gains, because it has been a long road",
+      "what_it_shows": "Reluctant to commit to a timeline for share improvement."
+    }
+  ],
+  "summary": "Management sounds upbeat about record results and a growth plan ahead of long-term goals. In Q&A they explain weak scanner share data as a measurement issue and avoid committing to when share gains will come. Answers are mostly responsive but somewhat cushioned.",
+  "dropped": []
+}

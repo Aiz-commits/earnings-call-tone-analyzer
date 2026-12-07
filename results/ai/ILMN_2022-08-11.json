@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 5,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "we believe, based on trends we've seen that it's actually a balanced forecast, right?",
+      "what_it_shows": "Pushes back on the idea that the cut guidance is overly cautious."
+    },
+    {
+      "quote": "Now both these played out this quarter in a way that are transitory and we had not expected.",
+      "what_it_shows": "Frames the shortfall as temporary and outside management's expectations."
+    },
+    {
+      "quote": "the backlog that we're exiting Q2 with a strong backlog of $1.1 billion.",
+      "what_it_shows": "Points to a positive indicator to counter weak results."
+    }
+  ],
+  "summary": "Management cut the full-year outlook but keep an upbeat framing, repeatedly calling the problems temporary and pointing to strong activity and demand. They answer most questions directly with explanations, though they lean on the same few causes and stay optimistic despite a clear miss.",
+  "dropped": []
+}
