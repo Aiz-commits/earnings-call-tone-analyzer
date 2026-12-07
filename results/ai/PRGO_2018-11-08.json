@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 4,
+  "confidence_qa": 5,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "We are not satisfied with our overall performance results, and corrective actions are under way.",
+      "what_it_shows": "Management openly admits poor performance after a large guidance cut."
+    },
+    {
+      "quote": "I'm not going to give you a full answer to that question, because I'm not ready to give you numbers yet.",
+      "what_it_shows": "The new leader openly declines to give next-year outlook details."
+    },
+    {
+      "quote": "my enthusiasm and optimism is even stronger. I am glad to be here and my confidence on this team's ability to deliver is high.",
+      "what_it_shows": "The new leader projects strong personal confidence despite weak results."
+    }
+  ],
+  "summary": "Management is candid about a sizeable guidance cut, an underperforming prescription unit and operating problems, which weighs on the prepared tone. The new leader offsets this with optimism and a turnaround message. In Q&A he is fairly open but defers specifics and reframes some questions.",
+  "dropped": []
+}

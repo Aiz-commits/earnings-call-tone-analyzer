@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we're as excited as we've ever been for the prospects of the Company.",
+      "what_it_shows": "The CFO expresses strong, unhedged enthusiasm about the outlook."
+    },
+    {
+      "quote": "I certainly expect that trend to continue in our next update.",
+      "what_it_shows": "Management commits to continued growth in the capital plan."
+    },
+    {
+      "quote": "Look, it does sound like you're trying to front run the year-end call. That's okay.",
+      "what_it_shows": "Mild deflection of the equity question, handed off with good humor and a promise of later detail."
+    }
+  ],
+  "summary": "Management sounds highly confident and upbeat, nudging the earnings range higher and describing strong growth opportunities. Answers are mostly direct and detailed. The only deflection is on financing and plan details, which are deferred to the year-end call, in a relaxed tone.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We did however experienced some challenges in achieving the expectations we set forth in our previous guidance, primarily related to our European operations.",
+      "what_it_shows": "Management openly admits missing prior expectations and blames one region."
+    },
+    {
+      "quote": "I am quietly confident that our businesses will continue to deliver.",
+      "what_it_shows": "Measured, not exuberant, confidence on cash flow."
+    },
+    {
+      "quote": "we're anticipating batteries were actually be down year-over-year in the first quarter.",
+      "what_it_shows": "Candidly flags near-term softness in a key product line."
+    }
+  ],
+  "summary": "Management sound measured and somewhat defensive in prepared remarks, admitting misses, impairments and soft European demand and moderating growth assumptions. They stress cash flow strength and cost control. In Q&A they answer fairly directly with detail, declining only to disclose compensation thresholds.",
+  "dropped": []
+}

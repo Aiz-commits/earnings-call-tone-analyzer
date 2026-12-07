@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We've been here before, and we're confident we have the business capabilities and momentum to deliver growth and profitability even under difficult economic circumstances.",
+      "what_it_shows": "Strong conviction while acknowledging currency headwinds."
+    },
+    {
+      "quote": "I personally could not be more excited about what the future holds.",
+      "what_it_shows": "Very upbeat, unhedged enthusiasm."
+    },
+    {
+      "quote": "Well, with regard to the NBA, there is really nothing further to share at this time.",
+      "what_it_shows": "Politely declines to discuss a specific sponsorship question."
+    }
+  ],
+  "summary": "Management sound highly confident and enthusiastic, framing currency and port problems as temporary and an opportunity. Outlook is mixed: underlying momentum is stressed while some reported figures are trimmed for currency. Q&A answers are mostly open and warm, with a few brief refusals and a playful dodge.",
+  "dropped": []
+}

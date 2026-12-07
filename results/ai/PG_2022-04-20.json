@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We're confident they remain the right strategic framework as we move forward.",
+      "what_it_shows": "Management expresses firm conviction in its strategy despite cost pressure."
+    },
+    {
+      "quote": "we do not assume the favorable price elasticities to hold.",
+      "what_it_shows": "Management builds in a cautious assumption rather than extrapolating good trends."
+    },
+    {
+      "quote": "We're not forecasting gross margin or gross margin guidance here, too many moving pieces.",
+      "what_it_shows": "Management declines to commit on margin recovery timing."
+    }
+  ],
+  "summary": "Management sound upbeat about sales momentum and strategy while openly acknowledging heavy cost and currency pressure. Earnings guidance is held but pushed to the low end. Answers to analysts are mostly direct and detailed, with a few refusals to give timelines on margins.",
+  "dropped": []
+}

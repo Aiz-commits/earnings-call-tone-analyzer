@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We are pleased to kick off today’s call by reporting that we’ve rounded the corner into positive growth.",
+      "what_it_shows": "Upbeat opening framing of a strong recovery."
+    },
+    {
+      "quote": "so I think I’m very bullish across the board about the things that we’re able to do.",
+      "what_it_shows": "Strong conviction in the outlook during Q&A."
+    },
+    {
+      "quote": "we don’t break out media because it’s integrated within all our businesses and all our disciplines, so we don’t intend to break out the specific numbers",
+      "what_it_shows": "A polite refusal to give requested detail."
+    }
+  ],
+  "summary": "Management sound very upbeat about the rebound, with clear conviction and few hedges beyond a brief note on pandemic uncertainty. Answers in Q&A are mostly open and direct, with one polite refusal to break out media detail.",
+  "dropped": []
+}

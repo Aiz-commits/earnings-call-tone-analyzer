@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "I'm disappointed it's taking this long, but the pace of which is coming is apparent and the teams are doing a much better job.",
+      "what_it_shows": "Admits slow price recovery while stressing improving traction."
+    },
+    {
+      "quote": "Well, disappointing. I wish I had a magic wand that could get rid of all the snow.",
+      "what_it_shows": "Blames weather and openly calls the season weak."
+    },
+    {
+      "quote": "I'm sorry, I can't provide any additional information at this time.",
+      "what_it_shows": "Declines to discuss the accounting investigation."
+    }
+  ],
+  "summary": "Management are measured: pleased with price traction and store growth but frank about raw material inflation, weak volumes, bad weather and lost customer business. They stress margin over volume and stay mildly optimistic. Several questions get no numbers, and the accounting probe question is declined.",
+  "dropped": []
+}

@@ -1,0 +1,20 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 9,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We had a stellar Q4 and fiscal [DATE] with records in all of our financial metrics; revenue, gross margin, operating margins and EPS.",
+      "what_it_shows": "Strongly upbeat framing of results."
+    },
+    {
+      "quote": "I'm not here to give guidance on Q2 because we just give guidance out one quarter",
+      "what_it_shows": "Mild, routine limit on forward guidance."
+    }
+  ],
+  "summary": "Management sound highly confident and enthusiastic, stressing record results, rapid growth in new markets and a strong competitive position. Q&A answers are long, direct and expansive, with little hedging. The only restraint is routine reluctance to guide beyond the next quarter and a downplayed focus on margins.",
+  "dropped": [
+    "With NVIDIAs powering the market's only self-driving cars …"
+  ]
+}

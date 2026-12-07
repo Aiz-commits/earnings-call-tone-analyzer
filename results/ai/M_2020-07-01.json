@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 4,
+  "confidence_qa": 4,
+  "guidance_direction": "withdrawn",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "we are not providing new guidance at this time.",
+      "what_it_shows": "Management keeps formal guidance withdrawn because of uncertainty."
+    },
+    {
+      "quote": "At the moment, there’s really too much uncertainty to commit to any definitive level of store closings.",
+      "what_it_shows": "Declines to commit to firm plans, citing uncertainty."
+    },
+    {
+      "quote": "But I do believe brick-and-mortar will come back.",
+      "what_it_shows": "Some stated optimism about a longer-term recovery despite weak current trends."
+    }
+  ],
+  "summary": "Management sound cautious and sober after a very hard quarter, stressing uncertainty, a conservative back-half plan and painful cuts. They offer some hopeful notes on digital and reopening sales. In Q&A they answer most questions but decline to give firm figures or timelines on margins, working capital and store closings.",
+  "dropped": []
+}

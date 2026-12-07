@@ -1,6 +1,6 @@
 {
   "main": {
-    "validated": 118,
+    "validated": 160,
     "failed": {},
     "messages": {
       "BBWI_2024-06-04": [
@@ -18,6 +18,15 @@
       ],
       "DELL_2020-05-28": [
         "dropped quote not found in text: \"So look, again, I'm not going to parse the guidance.\""
+      ],
+      "NVDA_2017-02-09": [
+        "dropped quote (empty or over 30 words): \"With NVIDIAs powering the market's only self-driving cars and partnerships with leading automakers, Tier 1 suppliers, and mapping companies, we feel very confident in our position as the transportation industry moves to autonomous vehicles.\""
+      ],
+      "PRGO_2015-08-05": [
+        "dropped quote not found in text: \"First, I'd like to start by noting that we are confirming our calendar year consolidated net sales and adjusted earnings per share guidance\""
+      ],
+      "PWR_2019-10-31": [
+        "dropped quote (empty or over 30 words): \"we believe this quarter demonstrates the profit potential of our pipeline and industrial segment and is evidenced that the margin improvement strategy we've implemented over the past several years is paying dividends.\""
       ]
     }
   }

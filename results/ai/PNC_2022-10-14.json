@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "we remain confident we will achieve our full year objectives.",
+      "what_it_shows": "Management states clear commitment to its cost-saving target."
+    },
+    {
+      "quote": "We make lots of money when rates go up or even if they stay just where they are here.",
+      "what_it_shows": "Management speaks with strong conviction about its earnings position."
+    },
+    {
+      "quote": "I'm not sure what you're referring to about construction.",
+      "what_it_shows": "Management pushes back lightly on a premise but then answers the credit question."
+    }
+  ],
+  "summary": "Management sound confident and plain-spoken, calling the quarter strong and the balance sheet well positioned, while giving measured, realistic views on deposits, fees and rates. Answers are direct and open, with occasional brevity or light humor, and little real evasion.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We remain relatively optimistic [DATE] will be another strong year of earnings for the Company despite entering a period of increased economic uncertainty.",
+      "what_it_shows": "Measured optimism with an explicit nod to uncertainty."
+    },
+    {
+      "quote": "I'm not going to guide you leaning one way or the other necessarily from [DATE] versus [DATE] or something like that.",
+      "what_it_shows": "Declines to give a more specific outlook."
+    },
+    {
+      "quote": "We are not going to chase tons or pull forward demand that isn't real.",
+      "what_it_shows": "Disciplined, margin-first stance rather than volume-chasing."
+    }
+  ],
+  "summary": "Management sound proud and upbeat about record results and growth projects, with a measured, qualified outlook given economic uncertainty. In Q&A they answer most questions directly but sidestep contract and competitor comparisons, and lean on promotional talking points.",
+  "dropped": []
+}

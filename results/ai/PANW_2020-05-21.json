@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we're very pleased to raise our full year fiscal [DATE] guidance, driven both by our performance this quarter and our anticipated strong performance in upcoming Q4",
+      "what_it_shows": "Management lifted near-term guidance with clear confidence."
+    },
+    {
+      "quote": "we feel it prudent to withdraw that outlook and revisit the subject when the longer-term impact of this crisis is more clear.",
+      "what_it_shows": "Management pulled the long-range target, showing caution about the macro."
+    },
+    {
+      "quote": "we have no reason to believe so far, as what we've seen in May, that our guidance is not achievable.",
+      "what_it_shows": "A guarded but reassuring answer on current trends."
+    }
+  ],
+  "summary": "Management sound upbeat on the quarter and the raised full-year numbers, but openly cautious about a bumpy macro path and withdrew the long-term target. Q&A answers are mostly direct and detailed, with one short, guarded reply about May trends.",
+  "dropped": []
+}

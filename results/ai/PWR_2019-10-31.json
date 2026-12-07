@@ -1,0 +1,20 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we are increasing our revenue, adjusted EBITDA, and adjusted diluted earnings per share expectations for [DATE].",
+      "what_it_shows": "Management clearly raises its outlook."
+    },
+    {
+      "quote": "The quarter was a little inefficient. I do think that will work out. We've taken a prudent approach to guidance",
+      "what_it_shows": "Acknowledges a weak spot but stays reassuring and somewhat cautious."
+    }
+  ],
+  "summary": "Management sounds upbeat and assured, citing record results and backlog and raising the outlook. They acknowledge California and Canada utilization issues and slower cash collection but frame them as temporary. Q&A answers are generally responsive, with a few general replies on specifics and next-year guidance.",
+  "dropped": [
+    "we believe this quarter demonstrates the profit potential …"
+  ]
+}

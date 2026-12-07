@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "It remains incredibly strong through 16 days, our billings are up just slightly over 10% and our bookings are well north of that.",
+      "what_it_shows": "Management reports very strong early-quarter demand with conviction."
+    },
+    {
+      "quote": "We’re not going to give the exact costs.",
+      "what_it_shows": "Management declines to quantify a sensitive cost item but still explains it."
+    },
+    {
+      "quote": "I do have to believe that there has been now a permanent demand destruction of some number",
+      "what_it_shows": "Management is candid and cautious about the weak paper business."
+    }
+  ],
+  "summary": "Management sound very confident about packaging demand, calling it strong and sustainable, while openly acknowledging weak paper demand, high costs and freight pressure. No formal earnings outlook is given. Analyst questions get mostly direct, detailed answers, with occasional polite refusals to quantify.",
+  "dropped": []
+}

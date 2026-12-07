@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We believe we can achieve this growth rate without the selling of additional public equity.",
+      "what_it_shows": "Management present their new outlook as self-funded and low risk."
+    },
+    {
+      "quote": "come up with a number which we all believe very, very confidently that we will be able to meet, if not exceed.",
+      "what_it_shows": "Strong stated conviction in the conservative plan."
+    },
+    {
+      "quote": "So I'm not going to start giving you cap rates on assets that we have closed in the first quarter.",
+      "what_it_shows": "A clear refusal to share requested detail."
+    }
+  ],
+  "summary": "Management sound confident and measured. They frame the new-year outlook as conservative and self-funded while openly admitting a stalled deal market. Q&A answers are long and mostly direct, with a few declined specifics and some repeated stress on patience and discipline.",
+  "dropped": []
+}

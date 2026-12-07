@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We achieved all-time record containerboard shipments and record third quarter box shipments.",
+      "what_it_shows": "Management leads with strong, concrete operating achievements."
+    },
+    {
+      "quote": "But I've got confidence in the group to execute.",
+      "what_it_shows": "Management expresses personal conviction about a major project ramp-up."
+    },
+    {
+      "quote": "And so that's something we're not going to discuss.",
+      "what_it_shows": "Management declines a question on future capacity location as proprietary."
+    }
+  ],
+  "summary": "Management sound steady and positive, citing record shipments, good execution and strong demand, while noting seasonal and outage-related softness next quarter. Answers are generally direct and detailed, with only a few polite refusals on capital plans, specifics and proprietary topics.",
+  "dropped": []
+}

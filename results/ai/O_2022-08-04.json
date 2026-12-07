@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "Given this momentum, we are increasing our [DATE] acquisitions guidance to over $6 billion.",
+      "what_it_shows": "Management lifted a key outlook item with confidence."
+    },
+    {
+      "quote": "our pipeline has never looked stronger and a lot of that makeup is from bigger portfolio transactions",
+      "what_it_shows": "Strong conviction about future deal flow."
+    },
+    {
+      "quote": "we affirm our previously announced [DATE] AFFO per share guidance of $3.84 to $3.97",
+      "what_it_shows": "Earnings outlook held steady with caution about capital markets."
+    }
+  ],
+  "summary": "Management sound confident and upbeat, raising several operating targets while keeping the earnings range unchanged and citing market volatility as the reason. In Q&A they answer openly and in detail, with some measured caution on rates and currency.",
+  "dropped": []
+}

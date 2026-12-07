@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We believe the business enters [DATE] with strong momentum.",
+      "what_it_shows": "Clear upbeat conviction about the strongest segment."
+    },
+    {
+      "quote": "we remain cautiously optimistic entering [DATE] given channel inventory levels are still slightly below historical levels.",
+      "what_it_shows": "Optimism is qualified rather than unreserved."
+    },
+    {
+      "quote": "I just don't think we're going to go all the way to the end point this year.",
+      "what_it_shows": "Management tempers expectations on the pump transition timing."
+    }
+  ],
+  "summary": "Management sound upbeat and proud, pointing to strong residential and pool momentum and cash generation, while keeping language cautious on commercial and industrial recovery. Answers in the Q&A are mostly direct, with a few short or loose replies and some long-winded explanations on margins.",
+  "dropped": []
+}

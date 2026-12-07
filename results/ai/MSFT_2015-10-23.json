@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "Overall, I'm proud of our results this quarter and I'm optimistic about our growth prospects.",
+      "what_it_shows": "Upbeat, confident close to the CEO's prepared remarks."
+    },
+    {
+      "quote": "we are clearly on track for our $20 billion goal in FY",
+      "what_it_shows": "Firm commitment to a stated cloud target."
+    },
+    {
+      "quote": "So it's early, but you're right, we did see some incremental improvement over what we expected.",
+      "what_it_shows": "Candid, measured answer that admits a positive surprise without overclaiming."
+    }
+  ],
+  "summary": "Management sound confident and enthusiastic about cloud and the new operating system, while openly acknowledging currency drag and phone declines. Q&A answers are open, detailed and direct, with only mild complexity on bookings. The outlook is mixed, with expense guidance trimmed and next-quarter ranges given.",
+  "dropped": []
+}

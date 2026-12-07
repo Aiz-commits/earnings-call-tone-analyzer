@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "we still remain incredibly confident in our ability to hit the [DATE] forecast.",
+      "what_it_shows": "Management expresses strong conviction in meeting the reaffirmed forecast despite headwinds."
+    },
+    {
+      "quote": "We remain confident in our ability to deliver our forecast by leveraging our proven operating model",
+      "what_it_shows": "The CFO reaffirms guidance with clear commitment and little hedging."
+    },
+    {
+      "quote": "we do not expect this matter to have a significant impact on our financial results.",
+      "what_it_shows": "Management plays down the billing issue with a firm statement."
+    }
+  ],
+  "summary": "Management sounds upbeat and assured, reaffirming guidance and stressing delivered results and a clear plan. They acknowledge customer billing concerns but downplay financial impact. Analyst questions get direct, detailed answers with little evasion.",
+  "dropped": []
+}

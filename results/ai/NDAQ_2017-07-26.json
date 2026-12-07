@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "we're highly confident that the solutions we're bringing to market are valuable to the customers",
+      "what_it_shows": "Strong conviction about new products despite slow adoption."
+    },
+    {
+      "quote": "we don't yet have targets that we're able to communicate to you.",
+      "what_it_shows": "Declines to give outlook on a new product line."
+    },
+    {
+      "quote": "We achieved this despite a lackluster backdrop in terms of the beta for the capital markets industry with respect to volatility and trading volumes.",
+      "what_it_shows": "Credits own execution while pointing to weak market conditions."
+    }
+  ],
+  "summary": "Management sound upbeat and proud of execution, stressing record results and long-term outlooks that stay in place. Answers are mostly direct, though they decline to give specifics on new product targets and near-term quarter growth, and explain softer trading volumes as market conditions.",
+  "dropped": []
+}

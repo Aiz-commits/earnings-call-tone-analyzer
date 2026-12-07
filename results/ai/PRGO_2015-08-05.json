@@ -1,0 +1,20 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we are confident that by executing on our Base Plus Plus Plus strategy we can deliver far superior growth to what is represented by the Mylan offer.",
+      "what_it_shows": "Strong conviction in the standalone plan and firm rejection of the takeover bid."
+    },
+    {
+      "quote": "I really don't want to go into any of the positives and negatives on this one. There will be a time and place for that",
+      "what_it_shows": "Declines to engage directly on a question about the bidder's management style."
+    }
+  ],
+  "summary": "Management sounds very upbeat and combative, stressing record results, new product approvals and a strong standalone strategy. Guidance is confirmed. Q&A answers are long and mostly responsive, with some sidestepping on takeover tactics and strategic options.",
+  "dropped": [
+    "First, I'd like to start by noting that …"
+  ]
+}

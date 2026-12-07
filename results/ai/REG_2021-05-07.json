@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "As I sit here today, I'm really pleased to report that we've turned the corner over the last three months.",
+      "what_it_shows": "Clear optimism about the recovery after a difficult period."
+    },
+    {
+      "quote": "we now feel comfortable and confident that we are firmly in a continued improvement environment.",
+      "what_it_shows": "Management justifies a raised outlook with strong conviction."
+    },
+    {
+      "quote": "I'd be a little bit careful with the ability to pay double rent, because a lot of that is being driven by a lot of the stimulus",
+      "what_it_shows": "Some measured caution, tempering an analyst's bullish read."
+    }
+  ],
+  "summary": "Management sound clearly upbeat, saying they have turned the corner and raising the earnings outlook with a more positive framing. Q&A answers are detailed and mostly direct, with a few admissions of missing data and mild caution about stimulus-driven payments and some lagging West Coast areas.",
+  "dropped": []
+}

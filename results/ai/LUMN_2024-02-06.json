@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "we have high confidence that we'll be the first sales channel to return to sustainable growth.",
+      "what_it_shows": "Confident, forward-looking claim about a turnaround segment."
+    },
+    {
+      "quote": "we're not guiding revenue at this point",
+      "what_it_shows": "Declines to commit to a revenue outlook because trends are uncertain."
+    },
+    {
+      "quote": "we're not looking to fire sale any assets.",
+      "what_it_shows": "Pushes back firmly on a question about divestitures."
+    }
+  ],
+  "summary": "Management sound upbeat and promotional about the turnaround, new products and the debt agreement, pointing to relative outperformance. They concede lower profit targets than earlier, withhold revenue guidance and admit choppy trends. Q&A answers are mostly responsive but sometimes broad, with some topics deflected to filings or left unspecified.",
+  "dropped": []
+}

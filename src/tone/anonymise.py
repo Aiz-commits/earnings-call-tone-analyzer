@@ -60,7 +60,8 @@ def anonymise(turns: list[dict], split: SplitCall, company_name: str, symbol: st
     for sp, role in roles.items():
         if role == "Operator":
             continue
-        person_map.setdefault(sp.strip(), role)
+        if len(sp.strip()) >= 3:  # an empty name would match between every character
+            person_map.setdefault(sp.strip(), role)
         for part in re.findall(r"[A-Za-z][A-Za-z'\-]+", sp):
             if len(part) >= 3 and part not in STOP_PERSON:
                 person_map.setdefault(part, role)

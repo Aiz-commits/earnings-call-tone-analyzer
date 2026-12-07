@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Second quarter results exceeded our expectations on the top and bottom line.",
+      "what_it_shows": "Management open with a clear, upbeat claim of outperformance."
+    },
+    {
+      "quote": "We remain committed to both our fiscal '24 outlook outlined back in May and our three-year targets, while recognizing that we are still operating in a highly volatile environment.",
+      "what_it_shows": "Outlook is held with firm commitment while acknowledging macro risk."
+    },
+    {
+      "quote": "So, while we recognize the environment continues to be choppy and will likely be for the foreseeable future, I think we're well positioned coming into holiday.",
+      "what_it_shows": "Confident stance despite caution about the backdrop."
+    }
+  ],
+  "summary": "Management sound confident and upbeat, citing results ahead of expectations and accelerating direct sales. They keep the full-year outlook, nudge margin guidance up, and flag macro choppiness and weak wholesale. Answers to analysts are long, detailed and direct, with little dodging.",
+  "dropped": []
+}

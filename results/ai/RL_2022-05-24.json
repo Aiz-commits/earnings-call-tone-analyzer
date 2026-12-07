@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "So, our game plan is working.",
+      "what_it_shows": "Plain, confident statement about strategy despite a tougher backdrop."
+    },
+    {
+      "quote": "We are comfortable with our fiscal '23 guidance at this point.",
+      "what_it_shows": "Management stands behind its outlook, with a qualifier for the moment."
+    },
+    {
+      "quote": "We remain keenly focused on what we can control while continuing to navigate in uncertain global environment.",
+      "what_it_shows": "Acknowledges macro uncertainty while stressing control and discipline."
+    }
+  ],
+  "summary": "Management sound confident and promotional, stressing brand strength, pricing power and growth engines. They acknowledge inflation, currency, COVID and war headwinds and say their outlook already allows for them. Analyst questions get direct, detailed answers with little evasion.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "Needless to say, we must see this play out for more than one quarter.",
+      "what_it_shows": "Pleased with the quarter but openly cautious about declaring a lasting turnaround."
+    },
+    {
+      "quote": "We're not going to give you a formal date on this.",
+      "what_it_shows": "Declines to commit to a timeline for the return target."
+    },
+    {
+      "quote": "But as I said, I'm not going to do a forecast on.",
+      "what_it_shows": "Avoids forecasting when pressed on whether a strong area will last."
+    }
+  ],
+  "summary": "Management sound steadily positive and proud of the strongest quarter in years, yet careful not to overclaim. Existing targets are kept rather than changed. Q&A answers are mostly thorough, but they decline to give timelines, forecasts or some figures, and they repeat that results may not be a straight line.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "As a result, we continue to maintain a cautious approach in forecasting our sales.",
+      "what_it_shows": "Management temper their upbeat results with deliberate caution on sales."
+    },
+    {
+      "quote": "This updated earnings guidance now reflects additional efficiencies we expect to achieve in the second half of [DATE].",
+      "what_it_shows": "Full-year earnings outlook is lifted, backed by cost savings rather than sales."
+    },
+    {
+      "quote": "So I don't think we could quite answer that today.",
+      "what_it_shows": "Declines to say how long the branded strategy will run."
+    }
+  ],
+  "summary": "Management sound steady and pleased with a better-than-expected quarter, and they lift the earnings outlook. They stay cautious on sales and on a stressed shopper, and expect margin pressure ahead. In Q&A they answer most points but repeatedly decline to give specifics or numbers.",
+  "dropped": []
+}

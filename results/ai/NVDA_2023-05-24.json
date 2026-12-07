@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 10,
+  "confidence_qa": 9,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "This demand has extended our data center visibility out a few quarters and we have procured substantially higher supply for the second half of the year.",
+      "what_it_shows": "Management commit to strong forward demand and back it with supply purchases."
+    },
+    {
+      "quote": "Generative AI drove significant upside in demand for our products, creating opportunities and broad-based global growth across our markets.",
+      "what_it_shows": "Very strong, unhedged framing of demand."
+    },
+    {
+      "quote": "We just have to be careful here. But we are not here to guide on the second half of that.",
+      "what_it_shows": "Only mild caution about quantifying the later outlook."
+    }
+  ],
+  "summary": "Management sound extremely confident, describing surging demand, a much higher next-quarter outlook and sharply increased supply commitments. Answers to analysts are open, detailed and expansive. The only restraint is a brief reluctance to quantify the second half, and some weakness in gaming and China auto is acknowledged calmly.",
+  "dropped": []
+}

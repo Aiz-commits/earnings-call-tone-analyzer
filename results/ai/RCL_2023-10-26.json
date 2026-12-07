@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "based on current fuel FX and interest rates, we anticipate earnings that will start with at least a $9 handle.",
+      "what_it_shows": "Management commits to a strong next-year earnings floor despite macro uncertainty."
+    },
+    {
+      "quote": "Our commercial apparatus is firing on all cylinders",
+      "what_it_shows": "Strong, unhedged conviction about demand and execution."
+    },
+    {
+      "quote": "it's impossible to predict what the environment will look like 6 months from now",
+      "what_it_shows": "Only mild caution, acknowledging uncertainty without backing away from the outlook."
+    }
+  ],
+  "summary": "Management sound very confident and enthusiastic, citing record demand, pricing and bookings and a raised full-year outlook. Q&A answers are direct and detailed. The only caution concerns geopolitical uncertainty, which they treat as unseen so far in demand.",
+  "dropped": []
+}

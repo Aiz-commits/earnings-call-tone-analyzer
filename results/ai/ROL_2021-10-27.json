@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We're very pleased with our third quarter results.",
+      "what_it_shows": "Upbeat, plain positive framing of the quarter."
+    },
+    {
+      "quote": "Given that the investigation is ongoing, we cannot answer any questions during our Q&A, but we remain focused on resolving this inquiry.",
+      "what_it_shows": "Management pre-emptively rules out a sensitive topic."
+    },
+    {
+      "quote": "But we are not planning at this point to go back and give historical numbers.",
+      "what_it_shows": "Declines an analyst's request for context on the new metric."
+    }
+  ],
+  "summary": "Management sound pleased and steady, stressing broad growth and a bigger dividend. No outlook is given. Tone dips when they close off the regulatory investigation and decline to supply historical organic figures, and some answers on fuel costs are loose, but most questions get direct replies.",
+  "dropped": []
+}

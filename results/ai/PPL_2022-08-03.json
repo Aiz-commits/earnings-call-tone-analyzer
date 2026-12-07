@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "Today, we also reaffirmed our projected compound annual earnings per share and dividend growth rates of 6% to 8% through at least [DATE].",
+      "what_it_shows": "Management hold their growth targets unchanged."
+    },
+    {
+      "quote": "We’re confident we will achieve our O&M reduction targets, as they are driven by a proven operating model",
+      "what_it_shows": "Firm conviction in the cost savings plan."
+    },
+    {
+      "quote": "we’re not anticipating the 15% AMT provision to have a significant impact on our business, so no real headwind there.",
+      "what_it_shows": "Direct, reassuring answer on a regulatory risk."
+    }
+  ],
+  "summary": "Management sound confident and organized, reaffirming earnings guidance and long-term growth targets and presenting a detailed cost savings plan. Q&A answers are direct and specific, with candid notes on uncertainty tied to pending rules and filings. Little hedging or evasion.",
+  "dropped": []
+}

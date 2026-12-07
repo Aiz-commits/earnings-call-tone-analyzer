@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "we remain cautiously optimistic on the domestic economy based on favorable economic indicators as well as general feedback from many of our customers.",
+      "what_it_shows": "Optimism that is explicitly qualified after softer volumes."
+    },
+    {
+      "quote": "but we don’t see anything that’s broad-based at this point that should cause too much panic.",
+      "what_it_shows": "Downplays pricing competition after earlier calling it broad-based."
+    },
+    {
+      "quote": "We’re not going to give any color on that.",
+      "what_it_shows": "Declines to quantify a downside cushion when pressed."
+    }
+  ],
+  "summary": "Management sound steady but cautious: pleased with margin gains and service, yet open that volumes and revenue growth are below expectations and pricing competition is rising. In Q&A they are mostly forthcoming but visibly reassure, contradict themselves on how widespread the pricing pressure is, and decline several detail requests.",
+  "dropped": []
+}

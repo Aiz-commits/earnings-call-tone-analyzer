@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 6,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "While we are never pleased with lower year-over-year results our sales and earnings exceeded our expectations.",
+      "what_it_shows": "Cautious framing: admits declines but stresses beating internal expectations."
+    },
+    {
+      "quote": "our Q4 guidance as you saw is no different from our earlier thinking that was implied on our August call.",
+      "what_it_shows": "Outlook is held steady and repeated rather than strengthened."
+    },
+    {
+      "quote": "I’m not going to go down into in terms of how the divisions performed compared to how we guide all in.",
+      "what_it_shows": "Declines to give division-level detail when asked."
+    }
+  ],
+  "summary": "Management sound measured and prepared rather than bullish, admitting lower sales while stressing a beat versus their own expectations. They hold the fourth-quarter outlook and keep saying it is already built in. In Q&A they repeat talking points and decline several requests for detail, such as synergy timing and division results.",
+  "dropped": []
+}

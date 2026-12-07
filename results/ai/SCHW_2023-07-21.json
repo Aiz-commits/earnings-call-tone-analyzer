@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "I'm quite confident that the fog temporarily shrouding our firm will lift and sunny days will return in the coming quarters.",
+      "what_it_shows": "Strong, metaphor-driven conviction that current weakness is temporary."
+    },
+    {
+      "quote": "We have plenty of liquidity to support the client cash allocation activity.",
+      "what_it_shows": "Reassuring, direct answer to a balance-sheet worry."
+    },
+    {
+      "quote": "I don't know if I want to parse it quite that finely.",
+      "what_it_shows": "Mild sidestep of a narrow question on deposit seasonality."
+    }
+  ],
+  "summary": "Management sound confident and promotional, framing weaker results as temporary and promising bigger cost savings and a recovery in margins. The updated outlook mixes lower revenue with stronger expense cuts. Q&A answers are mostly direct and detailed, with only a few light sidesteps on specifics.",
+  "dropped": []
+}

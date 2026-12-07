@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Despite the global bull market and the signaling of lower rates by the Fed, our clients remained cautious, which has led to tighter budgets and longer sales cycles.",
+      "what_it_shows": "Management openly names client caution as a headwind while still stressing strong results."
+    },
+    {
+      "quote": "the more measured purchasing decisions and some of the cyclical pressures probably to persist for at least next couple of quarters here",
+      "what_it_shows": "Management admits the softer demand will last a while."
+    },
+    {
+      "quote": "I could say things anecdotally about competition",
+      "what_it_shows": "A mild sidestep of the question on competitors gaining share."
+    }
+  ],
+  "summary": "Management sound confident and proud of record results, while openly admitting cautious clients, longer sales cycles and slower growth in some areas. Q&A answers are detailed and mostly direct, with only light sidestepping on competition and politics. Outlook is described as measured rather than boldly raised.",
+  "dropped": []
+}

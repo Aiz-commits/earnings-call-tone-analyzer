@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "These efforts did bear fruit, but our service quality was significantly below where we needed it to be.",
+      "what_it_shows": "Openly admits a real operating problem."
+    },
+    {
+      "quote": "Let me be clear, our top priority is to drive the service improvements our customers expect and need and we will get there.",
+      "what_it_shows": "Firm commitment to fixing service despite near-term difficulty."
+    },
+    {
+      "quote": "We stay very close to our markets and to our customers in those markets.",
+      "what_it_shows": "General, non-specific reply to a pointed question on freight selection."
+    }
+  ],
+  "summary": "Management proudly cite record results and sound optimistic about demand and a new operating plan, while openly admitting poor service and a flat first half. Several answers on pricing, volume cadence and capacity stay general and repeat themes rather than give specifics.",
+  "dropped": []
+}

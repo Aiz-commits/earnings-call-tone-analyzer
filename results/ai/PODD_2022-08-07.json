@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Omnipod 5 is proving to be the game changer we thought it would be.",
+      "what_it_shows": "Strong, unhedged conviction about the flagship product."
+    },
+    {
+      "quote": "It’s a little too early to tell what expectations will be beyond [DATE], we have to monitor closely the macro environment here.",
+      "what_it_shows": "Management declines to commit on margins beyond the current year."
+    },
+    {
+      "quote": "I don’t think you should think of me as somebody who’s going to you know, cost be damned.",
+      "what_it_shows": "Direct, composed answer to a pointed question on spending."
+    }
+  ],
+  "summary": "Management sound very enthusiastic about the product launch and revenue momentum, and raised the overall revenue outlook. They are candid about margin pressure from costs and macro conditions, offering explanations and refusing to commit beyond the near term. Q&A answers are generally open and detailed.",
+  "dropped": []
+}

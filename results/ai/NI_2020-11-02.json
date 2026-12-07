@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We are also today reaffirming non-GAAP net operating earnings per share guidance for [DATE] in the range of $1.28 to $1.36",
+      "what_it_shows": "Clear commitment to the existing earnings outlook."
+    },
+    {
+      "quote": "So our messaging hasn't changed at all from Analyst Day.",
+      "what_it_shows": "Steady, consistent stance on portfolio questions."
+    },
+    {
+      "quote": "We're not going to speculate about particular scenarios or anything like that",
+      "what_it_shows": "Declines to elaborate on possible asset sales."
+    }
+  ],
+  "summary": "Management sound steady and measured. They reaffirm all targets, point to progress on projects, and treat the pandemic as a contained, already-budgeted risk. Most answers are direct and informative, with polite refusals to speculate on possible asset sales or equity timing.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We're not anticipating any change to our guidance as we work through this process.",
+      "what_it_shows": "Reassures on the outlook despite a serious setback."
+    },
+    {
+      "quote": "we're on course to meet our commitments in [DATE]",
+      "what_it_shows": "Steady, committed language about delivering the year."
+    },
+    {
+      "quote": "Again, we don't give guidance on free cash flow, so it's kind of hard to give you a view as to exactly how that will unwind.",
+      "what_it_shows": "Mild reluctance to commit on one cash flow detail."
+    }
+  ],
+  "summary": "Management are sombre about a fatal accident but steady and businesslike about operations. They keep the overall outlook unchanged, explain small site-level adjustments plainly, and answer most questions directly with detail. Only cash flow timing gets a polite refusal to be specific.",
+  "dropped": []
+}

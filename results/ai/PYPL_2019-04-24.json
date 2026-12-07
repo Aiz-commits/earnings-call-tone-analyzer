@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We had a strong start to [DATE] and we remain confident in the annual targets we outlined during our last earnings call.",
+      "what_it_shows": "Management expresses clear confidence in annual targets."
+    },
+    {
+      "quote": "For the full-year [DATE], we are raising our earnings outlook and affirming the revenue guidance we previously provided in January.",
+      "what_it_shows": "Earnings outlook is raised while revenue guidance is held."
+    },
+    {
+      "quote": "there is nothing we see in eBay’s intermediated payments that gives us any cause for concern, right now. I might even say the opposite of that.",
+      "what_it_shows": "Management confidently plays down the main risk raised by analysts."
+    }
+  ],
+  "summary": "Management sound upbeat and assured, stressing record user growth, strong momentum and a raised earnings outlook. In Q&A they answer most questions directly and at length, frame the declining major partner as manageable, and decline only to preview new products.",
+  "dropped": []
+}

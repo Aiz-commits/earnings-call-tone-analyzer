@@ -73,6 +73,14 @@ def test_websites_masked():
     assert out.count("[WEBSITE]") == 2
 
 
+def test_empty_speaker_name_does_not_corrupt_text():
+    turns = [T("CEO Person", "Strong quarter."), T("Operator", "First question."),
+             T("", "Can you comment on margins?"), T("CEO Person", "Margins rose.")]
+    out = anonymise(turns, split_call(turns), "Acme Corp.", "ACME")
+    assert "Can you comment on margins?" in out
+    assert len(out) < 300
+
+
 def test_qa_marker_present():
     lines = run(BASE).splitlines()
     assert lines.index("--- Q&A ---") == 2

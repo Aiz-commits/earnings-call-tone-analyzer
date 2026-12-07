@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "we still believe the 19% to 20% pre-tax margin target we laid out is appropriate given the significant benefits of higher short term interest rates",
+      "what_it_shows": "Management holds its margin target despite tougher markets, with a condition attached."
+    },
+    {
+      "quote": "While our pipelines are strong, there's a lot of uncertainty given the heightened market volatility.",
+      "what_it_shows": "Optimism is balanced by open acknowledgement of market uncertainty."
+    },
+    {
+      "quote": "we're not going to be in a rush to buy it back",
+      "what_it_shows": "Measured, patient posture on capital return rather than bold commitments."
+    }
+  ],
+  "summary": "Management sound steadily positive but measured, pleased with results while openly flagging market volatility and a hit to next-quarter fees. They stand by their margin target. Q&A answers are mostly open and detailed, with a little deflection on deposit swaps and accretion timing.",
+  "dropped": []
+}

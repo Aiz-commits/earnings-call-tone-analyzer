@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "we’ve never felt better about the Company and our position in this very competitive dynamic landscape.",
+      "what_it_shows": "Strong long-term conviction despite near-term headwinds."
+    },
+    {
+      "quote": "we are in for a couple of years of sub-target returns.",
+      "what_it_shows": "Openly concedes returns will miss the medium-term target."
+    },
+    {
+      "quote": "I’m personally not a big fan of these types of like anecdotal individual like tech stories.",
+      "what_it_shows": "Brushes aside an analyst's request for specifics on tech returns."
+    }
+  ],
+  "summary": "Management sound self-assured about the franchise and long-term plan, while plainly admitting near-term returns will fall short of target and costs will rise. Answers on mechanics are detailed, but on investment payback and market-share targets they decline to give specifics and push back on analysts.",
+  "dropped": []
+}

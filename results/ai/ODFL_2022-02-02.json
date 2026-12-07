@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We are encouraged by the momentum in our business and believe that we are uniquely positioned to win additional market share in [DATE].",
+      "what_it_shows": "Strong conviction about momentum and share gains."
+    },
+    {
+      "quote": "Our long term strategic plan is straightforward, difficult for others to successfully replicate and builds on itself year-after-year.",
+      "what_it_shows": "Confident view of a durable competitive advantage."
+    },
+    {
+      "quote": "we're not going to give a specific goal for what we think we can do in [DATE]",
+      "what_it_shows": "Declines to commit to a specific near-term target."
+    }
+  ],
+  "summary": "Management sound very confident and upbeat, citing record results, strong demand, share gains and a more ambitious long-term margin goal. Q&A answers are open, detailed and direct, with only light reluctance to give exact targets or door-level details. Tone is assured with little hedging beyond routine caveats about supply and labor constraints.",
+  "dropped": []
+}

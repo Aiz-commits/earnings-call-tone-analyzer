@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "Our strategy is working and our future is bright. I was very confident a year ago, and I'm even more confident today",
+      "what_it_shows": "Strong, unhedged conviction in the opening remarks."
+    },
+    {
+      "quote": "The underlying strength of our business enables us to rate and narrow our full year revenue guidance.",
+      "what_it_shows": "Management lifted its revenue outlook."
+    },
+    {
+      "quote": "I don't want to speculate on specific future transactions or the specific combination of cash or equity we would use",
+      "what_it_shows": "A polite decline to answer on deal structure."
+    }
+  ],
+  "summary": "Management sound very upbeat and sure of themselves, repeatedly calling results exceptional and raising revenue guidance. In Q&A they answer most questions directly and in detail, with some caution on drug pricing rules and trial setbacks, and a clear refusal to discuss deal structure.",
+  "dropped": []
+}

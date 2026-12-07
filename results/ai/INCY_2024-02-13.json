@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "We remain very optimistic about the long-term potential of Opzelura as we continue to see strong uptake.",
+      "what_it_shows": "Strong conviction about a key growth product."
+    },
+    {
+      "quote": "Second half of the year is looking to be catalyst-rich period",
+      "what_it_shows": "Upbeat view of upcoming pipeline events."
+    },
+    {
+      "quote": "We think this is a one-time exceptional thing that happened because of the changes coming from Medicare Part D.",
+      "what_it_shows": "Explains a Q4 weakness as temporary, with some outside-factor framing."
+    }
+  ],
+  "summary": "Management sound upbeat and assured, stressing strong product momentum and a rich pipeline. They acknowledge a fourth-quarter free-drug issue and a weaker first quarter but frame both as temporary. Answers to analysts are mostly direct and detailed, with only mild hedging on competitive and trial outcomes.",
+  "dropped": []
+}
