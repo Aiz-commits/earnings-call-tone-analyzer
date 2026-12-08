@@ -4,26 +4,27 @@
 
 **FR**
 
-J'ai caché le nom de l'entreprise, les dirigeants, les dates et les sites web dans 20 transcriptions de conférences de résultats. Une IA a quand même retrouvé la bonne entreprise 19 fois sur 20.
+Quand un PDG a l'air hésitant, est-ce que l'action baisse ? C'est la question de mon deuxième projet de portfolio.
 
-C'est l'un des résultats de mon deuxième projet de portfolio : une étude sur le ton des dirigeants pendant les conférences de résultats du S&P 500 (2010–2024), et son lien avec la réaction de l'action.
+Petit contexte : chaque trimestre, les grandes entreprises organisent une « conférence de résultats ». Le PDG et le directeur financier présentent les chiffres, puis répondent aux questions des analystes. Les investisseurs écoutent attentivement : est-ce que la direction a l'air sûre d'elle… ou pas ?
 
 Ce que j'ai fait :
-• 25 847 conférences nettoyées ; Python compte les mots d'hésitation (« incertain », « vents contraires », « trop tôt pour… ») dans les réponses des dirigeants.
-• Règles de test écrites et enregistrées dans Git avant de calculer le moindre rendement.
-• Une IA a lu 200 conférences anonymisées ; chaque citation a été vérifiée mot pour mot par Python.
+• J'ai pris 25 847 conférences d'entreprises du S&P 500 (2010–2024).
+• J'ai écrit un code Python qui compte les « mots d'hésitation » des dirigeants : « incertain », « vents contraires », « trop tôt pour le dire »…
+• Avant de regarder le moindre cours de bourse, j'ai écrit mes règles de test et je les ai enregistrées dans Git (un historique daté). Impossible de les changer après avoir vu les résultats.
+• J'ai comparé chaque conférence avec l'évolution de l'action par rapport au S&P 500.
 
-Ce que montrent les données (22 974 conférences avec prix) :
-1. Plus d'hésitation → réaction un peu plus faible le jour même : −0,55 point de % entre le quintile le plus hésitant et le moins hésitant. Réel, mais petit.
-2. Sur les 20 jours suivants, pas d'effet fiable : le lien ne passe pas le seuil fixé à l'avance (p = 0,027 > 0,0167).
-3. Le score de « confiance » de l'IA suit la réaction du jour (ρ = 0,18) — mais comme l'IA reconnaît les entreprises malgré l'anonymisation, ce résultat peut venir de sa mémoire. Je le présente donc avec prudence.
+Ce que j'ai trouvé :
+1. Le jour même, plus d'hésitation = une réaction un peu moins bonne. Les conférences les plus « hésitantes » font environ 0,55 point de % de moins que les plus confiantes. C'est réel, mais petit.
+2. Sur les 20 jours suivants : pas d'effet fiable. Le lien était trop faible pour passer la barre que j'avais fixée à l'avance.
+3. La surprise : j'ai aussi fait lire 200 conférences à une IA, en cachant le nom de l'entreprise, les dirigeants, les dates et les sites web. Elle a quand même deviné la bonne entreprise 19 fois sur 20, juste avec ce que fait l'entreprise. Donc quand son « score de confiance » suit l'action, c'est peut-être en partie parce qu'elle se souvient de ce qui s'est passé.
 
-Ce que je retiens : une analyse « à l'aveugle » par IA ne l'est pas forcément. Il faut le tester avant de croire un résultat.
+Ma leçon : cacher les noms ne rend pas une IA « aveugle ». Si on utilise l'IA pour analyser des entreprises, il faut d'abord vérifier si elle ne connaît pas déjà la réponse.
 
-Code, méthode et limites : https://github.com/Aiz-commits/earnings-call-tone-analyzer
-Application interactive : https://earnings-call-tone.streamlit.app
+Le code : https://github.com/Aiz-commits/earnings-call-tone-analyzer
+L'application pour explorer les résultats : https://earnings-call-tone.streamlit.app
 
-Recherche et apprentissage uniquement — pas un conseil en investissement.
+Projet d'apprentissage, pas un conseil en investissement. Vos retours sont les bienvenus, surtout ceux des personnes en finance et en data.
 
 #FinTech #DataAnalytics #IA #Finance #Python
 
@@ -31,25 +32,26 @@ Recherche et apprentissage uniquement — pas un conseil en investissement.
 
 **EN**
 
-I hid the company name, executives, dates and websites in 20 earnings-call transcripts. An AI still named the right company 19 times out of 20.
+When a CEO sounds unsure, does the stock go down? That's the question behind my second portfolio project.
 
-That's one finding from my second portfolio project: a study of management tone on S&P 500 earnings calls (2010–2024) and how the stock reacted.
+Quick context: every quarter, big companies hold an "earnings call". The CEO and CFO present the results, then answer analysts' questions. Investors listen closely: does management sound confident… or not?
 
 What I did:
-• Cleaned 25,847 calls; Python counts hedge words ("uncertain", "headwinds", "too early to…") in management's answers.
-• Wrote the test rules and committed them to Git before computing a single return.
-• Had an AI read 200 anonymised calls; Python checked every quote word for word.
+• Took 25,847 calls from S&P 500 companies (2010–2024).
+• Wrote Python code that counts the "hedge words" managers use when they're unsure: "uncertain", "headwinds", "too early to tell"…
+• Before looking at a single stock price, I wrote down my test rules and saved them in Git (a timestamped record). So I couldn't change them after seeing the results.
+• Compared each call with how the stock moved against the S&P 500.
 
-What the data shows (22,974 calls with prices):
-1. More hedging → a slightly weaker reaction on the day: −0.55 percentage points between the most- and least-hedging fifths. Real, but small.
-2. Over the next 20 trading days, no reliable effect: the link misses the threshold I fixed in advance (p = 0.027 > 0.0167).
-3. The AI's "confidence" score tracks the reaction day (ρ = 0.18) — but because the AI recognises companies despite anonymisation, that result may come from its memory. So I report it with a warning.
+What I found:
+1. On the day of the call, more hedging = a slightly worse reaction. The most "unsure" calls did about 0.55 percentage points worse than the most confident ones. Real, but small.
+2. Over the next 20 days: no reliable effect. The link was too weak to pass the bar I had set in advance.
+3. The surprise: I also had an AI read 200 calls with the company name, people, dates and websites hidden. It still guessed the right company 19 times out of 20, just from what the business does. So when its "confidence score" lines up with the stock move, it may partly be remembering what happened.
 
-My takeaway: "blind" AI analysis isn't automatically blind. Test it before trusting the result.
+My lesson: hiding names doesn't make an AI "blind". If you use AI to analyse companies, first check whether it already knows the answer.
 
-Code, method and limits: https://github.com/Aiz-commits/earnings-call-tone-analyzer
-Interactive app: https://earnings-call-tone.streamlit.app
+The code: https://github.com/Aiz-commits/earnings-call-tone-analyzer
+The app to explore the results: https://earnings-call-tone.streamlit.app
 
-Research and learning only — not investment advice.
+A learning project, not investment advice. Feedback is welcome, especially from people in finance and data.
 
 #FinTech #DataAnalytics #AI #Finance #Python
