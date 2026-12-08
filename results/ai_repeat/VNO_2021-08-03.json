@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "I would bet that we have already put in the bottom in New York",
+      "what_it_shows": "Strong conviction that conditions have turned."
+    },
+    {
+      "quote": "we are so convicted and we are so enthusiastic",
+      "what_it_shows": "Very bullish language about the flagship redevelopment."
+    },
+    {
+      "quote": "I believe in the office as the principal driver of commerce.",
+      "what_it_shows": "Firm stance against the work-from-home concern, with little hedging."
+    }
+  ],
+  "summary": "Management sound highly upbeat and promotional, stressing recovery, rising rents and strong demand. They decline some specifics, such as timing, rent figures and policy questions, but answers are generally open and expansive. The tone is confident, bordering on salesmanship, with few caveats.",
+  "dropped": []
+}

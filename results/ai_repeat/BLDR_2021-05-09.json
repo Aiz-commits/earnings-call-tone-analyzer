@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 9,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 1,
+  "evidence": [
+    {
+      "quote": "we are increasing our full year [DATE] outlook.",
+      "what_it_shows": "Management explicitly raises its own outlook."
+    },
+    {
+      "quote": "I couldn't be more pleased or proud of how our team has responded.",
+      "what_it_shows": "Strong, unhedged enthusiasm about performance."
+    },
+    {
+      "quote": "No question about it. They're full steam ahead.",
+      "what_it_shows": "Flat, confident answer on customer demand."
+    }
+  ],
+  "summary": "Management sound highly confident and enthusiastic, raising their outlook and describing demand as the strongest in years. Caveats on commodity prices and supply are acknowledged but treated as manageable. Analyst questions get open, detailed, direct answers with no visible evasion.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "Our investments are in the early stages of paying off.",
+      "what_it_shows": "Strong forward-looking conviction in the strategy."
+    },
+    {
+      "quote": "We continue to see [DATE] as a growth year in both WFE, and more importantly, Lam's top line.",
+      "what_it_shows": "Reaffirms a positive outlook without changing it."
+    },
+    {
+      "quote": "I'm not going to give you enough specificity that you want right now.",
+      "what_it_shows": "Repeatedly declines to give numbers on next year's margins and demand."
+    }
+  ],
+  "summary": "Management sound confident and upbeat on technology trends and next year's growth, with a view on the market largely unchanged. They answer questions at length but repeatedly decline to give numbers for next year, and play down the China decline by stressing it is shrinking only as a share of revenue.",
+  "dropped": []
+}

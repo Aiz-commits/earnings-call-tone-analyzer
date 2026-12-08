@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 5,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "I will close with a few comments on our guidance and why I'm uncomfortable with it.",
+      "what_it_shows": "The CEO openly signals the new outlook is below his own aspirations."
+    },
+    {
+      "quote": "I am more confident in the overall marketplace and that we have seen an inflection point in most of the markets that we participate in.",
+      "what_it_shows": "Optimism about end markets despite internal problems."
+    },
+    {
+      "quote": "And I keep getting surprised by things even this quarter. That shouldn't happen.",
+      "what_it_shows": "Candid admission of ongoing execution problems."
+    }
+  ],
+  "summary": "Management mix cautious optimism about markets with frank admissions of execution problems, a past-due backlog and guidance they are uncomfortable with. They answer most questions in detail but decline to size the backlog or incentive pay effects. Tone is candid, balanced, and transformation-focused.",
+  "dropped": []
+}

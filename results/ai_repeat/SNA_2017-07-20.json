@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "Opportunities still outweighing the challenges and the sales growth confirms it",
+      "what_it_shows": "Upbeat framing despite a weak Tools Group quarter."
+    },
+    {
+      "quote": "But now, it’s kind run out of mojo.",
+      "what_it_shows": "Candid admission that the tool storage product line has weakened."
+    },
+    {
+      "quote": "I can’t make any predictions on a quarter-to-quarter basis.",
+      "what_it_shows": "Declines to commit on when the Tools Group will recover."
+    }
+  ],
+  "summary": "Management stay positive about the overall business, leaning on strong results in two segments while openly admitting tool storage weakness. Q&A answers are long and fairly forthcoming, though they attribute softness partly to destocking, avoid quantifying some points, and refuse to predict a bottom.",
+  "dropped": []
+}

@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 4,
+  "guidance_direction": "lowered",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "Not quite as good as we modeled, but definitely getting better.",
+      "what_it_shows": "Admits pricing is worse than planned while stressing improvement."
+    },
+    {
+      "quote": "As you know, this is a hard one to answer.",
+      "what_it_shows": "Hedges on forecasting how the market will behave."
+    },
+    {
+      "quote": "we are confident in the value that our best-in-class distribution business provides today and into the future.",
+      "what_it_shows": "Reassures on a core business under pressure."
+    }
+  ],
+  "summary": "Management sound measured and defensive about a pressured core business, trimming revenue and profit expectations and attributing weakness to generic pricing and other outside factors. They voice optimism about the acquisition and growth areas, but give cautious, somewhat general answers and decline some specifics.",
+  "dropped": []
+}

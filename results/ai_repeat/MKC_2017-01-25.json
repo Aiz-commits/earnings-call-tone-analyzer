@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "Our progress in [DATE] gives us greater confidence in delivering another strong year of growth and performance at the Company in [DATE].",
+      "what_it_shows": "Management expresses clear conviction about the coming year."
+    },
+    {
+      "quote": "I’m reluctant to be pinned down on a specific quarter, but this is a goal that we are working towards and that we expect to get to in [DATE].",
+      "what_it_shows": "Avoids committing on a timeline for regaining market share."
+    },
+    {
+      "quote": "We are definitely seeing a lift, I don’t think we are ready to quantify those specifically just yet",
+      "what_it_shows": "Positive claim offered without supporting numbers."
+    }
+  ],
+  "summary": "Prepared remarks are upbeat and assured, stressing records and momentum. In Q&A management stay polite and mostly direct, but lean on explanations about unmeasured channels and data issues when pressed on share loss, and avoid firm timing.",
+  "dropped": []
+}

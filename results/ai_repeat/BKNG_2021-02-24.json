@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 6,
+  "guidance_direction": "none_given",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "There continues to be considerable uncertainty about the shape and timing of the recovery for travel, which means we are unable to provide detailed guidance at this time.",
+      "what_it_shows": "Management declines to commit to a formal outlook."
+    },
+    {
+      "quote": "I am more confident than ever in our long-term future and we will at some point see a strong recovery in travel demand.",
+      "what_it_shows": "Strong long-term conviction despite near-term caution."
+    },
+    {
+      "quote": "So right now, there is nothing I can say in terms of impact or not.",
+      "what_it_shows": "Declines to quantify an issue when asked."
+    }
+  ],
+  "summary": "Management balance heavy near-term caution about the pandemic with firm long-term optimism. They avoid formal guidance and blame uncertainty outside their control, but sound steady and focused on strategy. In Q&A they answer fairly openly, with some deflection on specifics, market share and M&A.",
+  "dropped": []
+}

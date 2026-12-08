@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "raised",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "I am pleased to report on an outstanding third quarter at the Company.",
+      "what_it_shows": "Strongly upbeat opening framing."
+    },
+    {
+      "quote": "we are increasing our overall organic net revenue growth target by 5 percentage points at the midpoint to 14% to 16%, up from our prior guidance of 9% to 11%",
+      "what_it_shows": "Management raised its own growth outlook materially."
+    },
+    {
+      "quote": "So the short answer is, I do think it's sustainable.",
+      "what_it_shows": "Direct, confident answer to an analyst's sustainability question."
+    }
+  ],
+  "summary": "Management sound very confident and upbeat, citing record results and a clearly raised growth target. Answers to analysts are direct and open, with only mild hedging on next year's expenses, which they said they will detail later.",
+  "dropped": []
+}

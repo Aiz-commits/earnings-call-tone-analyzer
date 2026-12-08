@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We are happy to report strong financial results for the second quarter.",
+      "what_it_shows": "Opening tone is positive and unhedged about operations."
+    },
+    {
+      "quote": "it just reinforces our view that you have a higher margin for our capital and higher mid-cycle going forward.",
+      "what_it_shows": "Management holds firm long-term conviction despite weaker current margins."
+    },
+    {
+      "quote": "So it's really almost a call option on West Coast spreads.",
+      "what_it_shows": "Candidly acknowledges a weak, high-cost asset rather than dodging."
+    }
+  ],
+  "summary": "Management sound steady and mildly confident, pleased with operations and shareholder returns while openly acknowledging weaker margins and softer demand. Answers are detailed and direct, with only a few polite refusals to give specifics. Long-term conviction is firm without being exuberant.",
+  "dropped": []
+}

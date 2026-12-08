@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 5,
+  "guidance_direction": "withdrawn",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "our visibility to our [DATE] goals for both signing onsites and signing vending are murky at best.",
+      "what_it_shows": "Management openly admit poor visibility and pull their signing targets."
+    },
+    {
+      "quote": "We have incredibly strong balance sheet.",
+      "what_it_shows": "Confidence is anchored in financial strength rather than demand."
+    },
+    {
+      "quote": "I can't be in the margin or gross margin prediction game right now.",
+      "what_it_shows": "Declines to give margin guidance, citing uncertainty."
+    }
+  ],
+  "summary": "Management sound measured and candid in a crisis: they stress balance sheet strength, dividend and supply chain resilience, but admit very low visibility, remove their signing ranges and decline to forecast margins. Answers are mostly open, with some honest non-answers.",
+  "dropped": []
+}

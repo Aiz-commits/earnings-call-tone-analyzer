@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We are on offense. We have 50 billion of dry powder across the platform.",
+      "what_it_shows": "Strong, assertive stance despite a difficult market."
+    },
+    {
+      "quote": "We expect FRE and SRE in [DATE] to be up more than 20% over [DATE]",
+      "what_it_shows": "Clear, quantified growth commitment."
+    },
+    {
+      "quote": "there's just nothing going on in the portfolio.",
+      "what_it_shows": "Dismisses credit concerns with firm conviction."
+    }
+  ],
+  "summary": "Management sound very confident and promotional, stressing momentum, strong growth targets and a favorable environment. Answers to analysts are direct and detailed, with offers to follow up on specifics. Hedging is limited to markets being uncertain, which they frame as an opportunity.",
+  "dropped": []
+}

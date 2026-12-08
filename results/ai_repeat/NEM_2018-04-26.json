@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 6,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "We've not changed our global guidance, but Executive 4 will talk about a few regional and site changes during his remarks.",
+      "what_it_shows": "Overall outlook held steady despite some site-level trims."
+    },
+    {
+      "quote": "We're not anticipating any change to our guidance as we work through this process.",
+      "what_it_shows": "Management stays composed about the impact of the accident."
+    },
+    {
+      "quote": "Again, we don't give guidance on free cash flow, so it's kind of hard to give you a view as to exactly how that will unwind.",
+      "what_it_shows": "One of few places where a specific is withheld."
+    }
+  ],
+  "summary": "Tone is steady and sober, overshadowed by the fatal accident, with solid operating results and reaffirmed outlook. Management explain the setbacks plainly and attribute them to timing. In Q&A answers are direct and detailed, with only minor refusal to give free cash flow guidance.",
+  "dropped": []
+}

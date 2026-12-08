@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 9,
+  "confidence_qa": 8,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "Fiscal [DATE] was a record year for our business, as we achieved the highest sales and net earnings in company history.",
+      "what_it_shows": "Strongly positive framing of results from the first sentence."
+    },
+    {
+      "quote": "So no matter how we look at it, we're very confident with the sales forecast that we've given.",
+      "what_it_shows": "Firm conviction when an analyst questions the forecast model."
+    },
+    {
+      "quote": "We are beating our plan. It's early in the quarter, of course, but we're feeling very good about our business.",
+      "what_it_shows": "Upbeat current-quarter read with only light caveats."
+    }
+  ],
+  "summary": "Management sound highly confident, pointing to record results, broad-based growth and healthy housing trends. They give detailed, direct answers to nearly every question, with only mild caveats on forecasting. The outlook is presented as an initial full-year plan rather than a change to prior guidance.",
+  "dropped": []
+}

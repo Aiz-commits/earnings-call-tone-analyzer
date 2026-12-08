@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We are very pleased that our offerings continue to resonate with our clients and our business continues to perform well for our shareholders.",
+      "what_it_shows": "Upbeat, assured framing of the business."
+    },
+    {
+      "quote": "I can't give you any sort of specific things, but I could say that we continue to have very high demand across the suite of what we offer.",
+      "what_it_shows": "Declines specifics and substitutes a general positive claim."
+    },
+    {
+      "quote": "but we're pretty – we're still very encouraged and optimistic about the business.",
+      "what_it_shows": "Stays optimistic while explaining slowing volumes."
+    }
+  ],
+  "summary": "Management sound confident and proud, stressing records, margin gains and progress on priorities. In Q&A they answer at length and politely, but decline to give targets or near-term specifics on several topics and explain weak areas away as temporary.",
+  "dropped": []
+}

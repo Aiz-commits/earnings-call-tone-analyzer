@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 5,
+  "evidence": [
+    {
+      "quote": "we remain confident in our ability to meet our full-year adjusted EPS guidance range of $5.15 to $5.55, which is not dependent on any one product.",
+      "what_it_shows": "Management reaffirms its outlook with a firm commitment."
+    },
+    {
+      "quote": "I don't want to comment anything beyond that.",
+      "what_it_shows": "Declines to discuss the regulatory setback on a key product."
+    },
+    {
+      "quote": "we couldn't be more pleased and I think we will continue to bear fruit",
+      "what_it_shows": "Strong positive conviction about the acquisitions."
+    }
+  ],
+  "summary": "Management sound confident and upbeat, reaffirming guidance and praising acquisitions and the diversified platform. They are guarded on the generic inhaler regulatory setback, repeatedly declining to speculate or give timing, and sometimes sidestep granular questions. Overall tone is assured but selectively tight-lipped.",
+  "dropped": []
+}

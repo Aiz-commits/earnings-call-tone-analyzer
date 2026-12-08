@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 7,
+  "guidance_direction": "unclear",
+  "qa_defensiveness": 3,
+  "evidence": [
+    {
+      "quote": "The exit velocity of fiscal '23 gives us confidence in delivering strong results in [DATE].",
+      "what_it_shows": "Management ties its forward confidence to recent momentum."
+    },
+    {
+      "quote": "There are bright days ahead for the food away from home industry and, more specifically, the Company.",
+      "what_it_shows": "Closing remarks are upbeat and committed."
+    },
+    {
+      "quote": "we're confident that we, the Company, can grow faster than the market and we are committed to doing so profitably.",
+      "what_it_shows": "Clear commitment even while admitting a muted market."
+    }
+  ],
+  "summary": "Management sound confident and proud of recent results, while openly acknowledging a softer market and deflation. Answers are detailed and mostly direct, with a few deferrals on customer pricing and compensation details. Overall tone is upbeat but measured.",
+  "dropped": []
+}

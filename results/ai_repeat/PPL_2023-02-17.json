@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 8,
+  "confidence_qa": 8,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 2,
+  "evidence": [
+    {
+      "quote": "Today, we are reaffirming our [DATE] earnings forecast range of $1.50 to $1.65 per share and the midpoint of $1.58 per share.",
+      "what_it_shows": "Outlook is explicitly held, with a firm commitment to the midpoint."
+    },
+    {
+      "quote": "we still remain incredibly confident in our ability to hit the [DATE] forecast.",
+      "what_it_shows": "Strong conviction when pressed on weather, rates and inflation risks."
+    },
+    {
+      "quote": "I want to be clear that we do not expect this matter to have a significant impact on our financial results.",
+      "what_it_shows": "Directly addresses a customer billing problem and downplays its financial effect."
+    }
+  ],
+  "summary": "Management sound consistently confident and composed, reaffirming guidance and stressing delivery against targets. They openly address the billing controversy and Rhode Island earnings drag, and answer analyst questions directly and in detail, with little evasion.",
+  "dropped": []
+}

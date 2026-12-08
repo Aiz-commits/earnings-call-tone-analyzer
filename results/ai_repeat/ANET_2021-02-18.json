@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 7,
+  "confidence_qa": 6,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "We reiterate our multi-year growth part based on three major product line evolutions.",
+      "what_it_shows": "Management restates its long-term framework with conviction."
+    },
+    {
+      "quote": "we are confident of our position with Cloud Titans. But as you know, our near-term visibility is always better than our long-term.",
+      "what_it_shows": "Confidence is paired with a hedge on visibility."
+    },
+    {
+      "quote": "We're doing the best we can, but we haven't recovered.",
+      "what_it_shows": "Candid admission that supply constraints persist."
+    }
+  ],
+  "summary": "Management sound upbeat and proud of a strong quarter and reiterate their long-term framework, while openly acknowledging supply constraints and volatile large-customer demand. Answers are mostly direct, with some pivoting to colleagues and a cautious stance on near-term visibility.",
+  "dropped": []
+}

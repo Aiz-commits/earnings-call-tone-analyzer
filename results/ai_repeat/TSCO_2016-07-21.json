@@ -1,0 +1,22 @@
+{
+  "confidence_prepared": 5,
+  "confidence_qa": 5,
+  "guidance_direction": "maintained",
+  "qa_defensiveness": 4,
+  "evidence": [
+    {
+      "quote": "The bottom line is our business was heavily influenced by weather in Q2.",
+      "what_it_shows": "Management attributes the weak quarter largely to outside factors."
+    },
+    {
+      "quote": "Looking forward into the second half of the year, we are a bit more cautious.",
+      "what_it_shows": "The outlook is deliberately conservative."
+    },
+    {
+      "quote": "Our core business couldn’t be stronger.",
+      "what_it_shows": "Management still projects strong conviction about underlying demand."
+    }
+  ],
+  "summary": "Management sound disappointed and cautious, repeatedly pointing to weather and tough comparisons for the miss, while insisting core demand is strong. Guidance is reiterated rather than changed. Answers are generally direct, though some responses lean on the weather explanation and deny any missed opportunity.",
+  "dropped": []
+}

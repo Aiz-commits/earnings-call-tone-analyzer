@@ -107,10 +107,16 @@
     ]
   },
   "consistency": {
-    "n": 0,
-    "confidence_qa": null,
-    "same_guidance_share": null,
-    "mean_abs_diff_confidence_qa": null
+    "n": 20,
+    "confidence_qa": {
+      "rho": 0.9158520537036682,
+      "p": 1.47574587815155e-08,
+      "ci_low": 0.7741690382658635,
+      "ci_high": 0.9833147351993776,
+      "n": 20
+    },
+    "same_guidance_share": 0.9,
+    "mean_abs_diff_confidence_qa": 0.3
   },
   "ai_failed": {}
 }
