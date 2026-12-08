@@ -1,4 +1,4 @@
-# LinkedIn post — draft (FR first, then EN). Post only after approval, on the profile "Ilyass Aizzi".
+# LinkedIn post — draft (FR, then EN)
 
 ---
 
@@ -15,7 +15,7 @@ Ce que j'ai fait :
 
 Ce que montrent les données (22 974 conférences avec prix) :
 1. Plus d'hésitation → réaction un peu plus faible le jour même : −0,55 point de % entre le quintile le plus hésitant et le moins hésitant. Réel, mais petit.
-2. Après ce jour-là, plus rien : le marché intègre le ton tout de suite.
+2. Sur les 20 jours suivants, pas d'effet fiable : le lien ne passe pas le seuil fixé à l'avance (p = 0,027 > 0,0167).
 3. Le score de « confiance » de l'IA suit la réaction du jour (ρ = 0,18) — mais comme l'IA reconnaît les entreprises malgré l'anonymisation, ce résultat peut venir de sa mémoire. Je le présente donc avec prudence.
 
 Ce que je retiens : une analyse « à l'aveugle » par IA ne l'est pas forcément. Il faut le tester avant de croire un résultat.
@@ -42,7 +42,7 @@ What I did:
 
 What the data shows (22,974 calls with prices):
 1. More hedging → a slightly weaker reaction on the day: −0.55 percentage points between the most- and least-hedging fifths. Real, but small.
-2. After that day, nothing: the market prices the tone immediately.
+2. Over the next 20 trading days, no reliable effect: the link misses the threshold I fixed in advance (p = 0.027 > 0.0167).
 3. The AI's "confidence" score tracks the reaction day (ρ = 0.18) — but because the AI recognises companies despite anonymisation, that result may come from its memory. So I report it with a warning.
 
 My takeaway: "blind" AI analysis isn't automatically blind. Test it before trusting the result.

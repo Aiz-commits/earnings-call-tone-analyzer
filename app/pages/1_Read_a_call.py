@@ -22,11 +22,13 @@ c1.metric("Confidence, prepared", f"{ai['confidence_prepared']}/10")
 c2.metric("Confidence, Q&A", f"{ai['confidence_qa']}/10")
 c3.metric("Q&A defensiveness", f"{ai['qa_defensiveness']}/10" if ai.get("qa_defensiveness") else "–")
 c4.metric("Guidance", ai["guidance_direction"].replace("_", " "))
-st.markdown(f"**AI summary:** {ai['summary']}")
+st.markdown("**AI summary:**")
+st.text(ai["summary"])  # AI-written text shown as plain text, never as markdown
 
 st.subheader("Evidence (verified quotes)")
 for e in ai["evidence"]:
-    st.markdown(f"> {e['quote']}\n\n{e['what_it_shows']}")
+    st.text(f"“{e['quote']}”")
+    st.caption(e["what_it_shows"])
 
 if row is not None:
     st.subheader("What Python measured")

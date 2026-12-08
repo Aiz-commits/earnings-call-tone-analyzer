@@ -6,3 +6,6 @@ __pycache__/
 .pytest_cache/
 .env
 .superpowers/
+results/ai_raw/
+results/ai_repeat_raw/
+requirements-runtime.tmp

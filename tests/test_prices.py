@@ -81,6 +81,52 @@ def test_get_prices_reads_cache_without_network(tmp_path):
     assert s.index[0] == pd.Timestamp("2020-07-27")
 
 
+BCAL = pd.bdate_range("2020-06-01", "2020-12-31")
+
+
+def test_windows_session_after_close():
+    from tone.prices import return_windows
+    a, b, c, d, known = return_windows("2020-07-28 16:30:00", BCAL, "session")
+    assert known
+    assert (a, b) == (pd.Timestamp("2020-07-28"), pd.Timestamp("2020-07-29"))   # r0: close d-1 -> close d0
+    assert c == pd.Timestamp("2020-07-30") and d == BCAL[BCAL.get_loc(b) + 20]   # drift: d0+1 -> d0+20
+
+
+def test_windows_unknown_time_uses_two_day_window():
+    from tone.prices import return_windows
+    a, b, c, d, known = return_windows("2020-07-29 00:00:00", BCAL, "session")
+    assert not known
+    assert (a, b, c) == (pd.Timestamp("2020-07-28"), pd.Timestamp("2020-07-30"), pd.Timestamp("2020-07-31"))
+    assert d == BCAL[BCAL.get_loc(pd.Timestamp("2020-07-29")) + 20]
+
+
+def test_windows_two_day_mode_ignores_known_time():
+    from tone.prices import return_windows
+    a, b, c, d, known = return_windows("2020-07-28 16:30:00", BCAL, "two_day")
+    assert (a, b) == (pd.Timestamp("2020-07-27"), pd.Timestamp("2020-07-29"))
+
+
+def test_beta_recovers_two_and_needs_120_days():
+    import numpy as np
+    from tone.prices import beta
+    rng = np.random.default_rng(0)
+    long_cal = pd.bdate_range("2019-01-01", "2020-12-31")
+    m2 = pd.Series(100 * np.cumprod(1 + rng.normal(0, 0.01, len(long_cal))), index=long_cal)
+    s2 = pd.Series(100 * np.cumprod(1 + 2 * m2.pct_change().fillna(0).values), index=long_cal)
+    assert abs(beta(s2, m2, long_cal[-1], long_cal) - 2.0) < 1e-6
+    assert beta(s2.iloc[-100:], m2, long_cal[-1], long_cal) is None
+
+
+def test_download_error_is_not_cached(tmp_path, monkeypatch):
+    import yfinance
+
+    def boom(*a, **k):
+        raise ConnectionError("network blip")
+    monkeypatch.setattr(yfinance, "download", boom)
+    assert get_prices("BLIP", tmp_path).empty
+    assert not (tmp_path / "BLIP.csv").exists()
+
+
 def test_get_prices_empty_cache_means_unavailable(tmp_path):
     (tmp_path / "GONE.csv").write_text("Date,Close\n", encoding="utf-8")
     assert get_prices("GONE", tmp_path).empty

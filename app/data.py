@@ -16,7 +16,7 @@ def _json(name: str) -> dict:
 
 @st.cache_data
 def load_measures() -> pd.DataFrame:
-    return pd.read_parquet(RES / "call_measures.parquet")
+    return pd.read_parquet(RES / "call_measures_returns.parquet")
 
 
 @st.cache_data
@@ -41,6 +41,8 @@ def list_ai_calls() -> list[str]:
 
 @st.cache_data
 def load_ai(call_id: str) -> dict:
+    if call_id not in list_ai_calls():  # only files we published; no arbitrary paths
+        raise ValueError("unknown call")
     return json.loads((RES / "ai" / f"{call_id}.json").read_text(encoding="utf-8"))
 
 

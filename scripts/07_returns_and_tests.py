@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from tone.prices import day0, get_prices, shift
+from tone.prices import beta, get_prices, return_windows
 from tone.stats import h2_ols, quintile_spread, spearman_ci, zscore_within_year
 
 WINDOW_MODE = "session"  # copied from config/preregistration.md (Task 6)
@@ -33,28 +33,6 @@ def ret(px: pd.Series, a, b) -> float | None:
     return float(px.loc[b] / px.loc[a] - 1)
 
 
-def windows(call_dt: str, cal: pd.DatetimeIndex) -> tuple:
-    """(r0 start, r0 end, drift start, drift end, time_known) per the pre-registered rule."""
-    d0, known = day0(call_dt, cal)
-    if d0 is None:
-        return None, None, None, None, known
-    if WINDOW_MODE == "session" and known:
-        return shift(d0, -1, cal), d0, shift(d0, 1, cal), shift(d0, 20, cal), known
-    c, _ = day0(call_dt[:10], cal)  # call date (or next trading day)
-    return shift(c, -1, cal), shift(c, 1, cal), shift(c, 2, cal), shift(c, 20, cal), known
-
-
-def beta(px: pd.Series, spy: pd.Series, d0, cal) -> float | None:
-    a, b = shift(d0, -250, cal), shift(d0, -11, cal)
-    if a is None or b is None:
-        return None
-    s, m = px.loc[a:b].pct_change(), spy.loc[a:b].pct_change()
-    d = pd.concat([s, m], axis=1, join="inner").dropna()
-    if len(d) < 120:
-        return None
-    return float(np.cov(d.iloc[:, 0], d.iloc[:, 1])[0, 1] / d.iloc[:, 1].var())
-
-
 def main() -> None:
     check_preregistration()
     m = pd.read_parquet(RES / "call_measures.parquet")
@@ -62,20 +40,21 @@ def main() -> None:
     m = m[~m["call_id"].isin(set(cov["unpriced_call_ids"]))].copy()
     spy = get_prices("SPY", CACHE)
     cal = spy.index
-    r0s, drifts, knowns, r0_beta = [], [], [], []
+    rows: dict = {}  # keyed by row index -> no reliance on groupby order
     for sym, grp in m.groupby("symbol", sort=False):
         px = get_prices(sym, CACHE)
-        for dt in grp["call_dt"]:
-            a, b, c, d, known = windows(dt, cal)
+        for idx, dt in zip(grp.index, grp["call_dt"]):
+            a, b, c, d, known = return_windows(dt, cal, WINDOW_MODE)
             s0, m0 = ret(px, a, b), ret(spy, a, b)
             s1, m1 = ret(px, c, d), ret(spy, c, d)
-            r0s.append(s0 - m0 if s0 is not None and m0 is not None else np.nan)
-            drifts.append(s1 - m1 if s1 is not None and m1 is not None else np.nan)
-            knowns.append(known)
             bt = beta(px, spy, b, cal) if b is not None else None
-            r0_beta.append(s0 - bt * m0 if None not in (s0, m0, bt) else np.nan)
-    m = m.loc[[i for _, g in m.groupby("symbol", sort=False) for i in g.index]]
-    m["r0"], m["r_drift"], m["time_known"], m["r0_beta"] = r0s, drifts, knowns, r0_beta
+            rows[idx] = {
+                "r0": s0 - m0 if s0 is not None and m0 is not None else np.nan,
+                "r_drift": s1 - m1 if s1 is not None and m1 is not None else np.nan,
+                "time_known": known,
+                "r0_beta": s0 - bt * m0 if None not in (s0, m0, bt) else np.nan,
+            }
+    m = m.join(pd.DataFrame.from_dict(rows, orient="index"))
     m["hedge_qa_z"] = zscore_within_year(m, "hedge_qa")
     m["hedge_qa_no_first_z"] = zscore_within_year(m, "hedge_qa_no_first")
 
@@ -90,7 +69,7 @@ def main() -> None:
     tests["H1"] = {**h1, "pass": h1["p"] < ALPHA}
     h2 = h2_ols(m)
     tests["H2"] = {**h2, "pass": h2["p"] < ALPHA}
-    if len(a) >= MIN_AI:
+    if len(a) and a["r0"].notna().sum() >= MIN_AI:
         h3 = spearman_ci(a["confidence_qa"], a["r0"])
         tests["H3"] = {**h3, "pass": h3["p"] < ALPHA}
         tests["H4"] = spearman_ci(a["confidence_qa"], a["hedge_qa_z"])
@@ -105,7 +84,7 @@ def main() -> None:
         "guidance_mean_r0": ({k: {"mean_r0": float(g["r0"].mean()), "n": int(len(g))}
                               for k, g in a.groupby("guidance")} if len(a) else {}),
     }
-    m.to_parquet(RES / "call_measures.parquet", index=False)
+    m.to_parquet(RES / "call_measures_returns.parquet", index=False)  # never overwrite step 01's file
     (RES / "tests.json").write_text(json.dumps(tests, indent=2), encoding="utf-8")
     for k in ("H1", "H2", "H3", "H4"):
         if k in tests:

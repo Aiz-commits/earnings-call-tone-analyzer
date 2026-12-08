@@ -51,9 +51,11 @@ if not leak.get("n") and not cons.get("n"):
     st.markdown("- Leak and consistency checks run with the AI readings (in progress).")
 
 st.subheader("5 · Limits — read before quoting")
+h2_line = ("it passes the threshold." if t["H2"]["pass"] else
+           f"no reliable link at the pre-registered threshold (p = {t['H2']['p']:.3f}).")
 st.markdown(
     "- **The obvious confound:** good quarters make managers confident *and* lift the stock. So the reaction-day "
-    "link mostly says 'tone reflects the news'. The real question is the drift (H2) — and there the answer is no.\n"
+    f"link mostly says 'tone reflects the news'. The real question is the drift (H2): {h2_line}\n"
     "- No earnings-surprise data (not free), so the reaction day stands in for 'the news'.\n"
     "- Mostly large US companies that are still listed; 81 delisted tickers could not be priced.\n"
     "- With 200 calls, the AI test can only see fairly strong links (|ρ| above about 0.2).\n"

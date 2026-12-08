@@ -12,9 +12,11 @@ A pre-registered study of S&P 500 earnings calls, 2010–2024. Research and educ
 | H3 | Does an AI's "confidence" score line up with the reaction day? | ρ = +0.181 (95% CI 0.026 to 0.323), p = 0.010, n = 200 | yes — **but see the leak check** |
 | H4 | Sanity: does the AI score agree with the word count? | ρ = −0.067, p = 0.34, n = 200 | (reported only) |
 
-- **Hedging is priced on the day, then nothing.** Calls in the most-hedging fifth did 0.55 percentage points worse
-  than the least-hedging fifth on the reaction day (bootstrap 95% range −0.76 to −0.33). A typical earnings-day
-  move is about ±5%, so this is real but small. Over the following 20 trading days there is no reliable effect.
+- **A small link on the day, no reliable link after.** Calls in the most-hedging fifth did 0.55 percentage points
+  worse than the least-hedging fifth on the reaction day (bootstrap 95% range −0.76 to −0.33). A typical
+  earnings-day move is about ±5%, so this is real but small. Over the following 20 trading days the estimate is
+  +0.10 pp per standard deviation of hedging (p = 0.027) — it does not pass the pre-registered threshold (0.0167),
+  so we report no reliable drift effect. This is an association, not a trading signal.
 - **"Blind" AI reading is not blind.** With company names, tickers, people, dates and websites removed, an AI still
   named the right company in **19 of 20** test calls and the right year in **18 of 20**, from business context alone.
   So the H3 result may partly reflect what the model *remembers* about these stocks. H1 and H2 use only Python word
@@ -47,7 +49,7 @@ A pre-registered study of S&P 500 earnings calls, 2010–2024. Research and educ
    sentences are removed first, and the month "May" is not counted. The list was frozen before any return existed.
 3. **AI reading (200 random calls, seed 2026):** an AI (Claude Sonnet, via Claude Code) read each anonymised call and
    scored confidence, guidance direction and Q&A defensiveness. It never counted or calculated. Python dropped any
-   quote not found word-for-word in the text (10 quotes dropped across all 200 calls).
+   quote not found word-for-word in the text (12 quotes in 11 calls dropped; quotes must be 4–30 words). Rejected quotes are stored only as an 8-word preview.
 4. **Reaction day:** call before 16:00 ET → that day; after the close → next trading day. Unclear call times (2.1%)
    use a 2-day window. Checked on 10 well-known calls (10/10 correct).
 5. **Pre-registration:** `config/preregistration.md` was committed before any return was computed — check the git
@@ -60,7 +62,13 @@ A pre-registered study of S&P 500 earnings calls, 2010–2024. Research and educ
   (Spearman ρ = 0.92, average gap 0.3 points on a 1–10 scale), same guidance label 18 of 20 times.
 - **The obvious confound:** good quarters make managers confident *and* lift the stock, so H1/H3 mostly say "tone
   reflects the news". No free earnings-surprise data exists, so the reaction day stands in for "the news"; the real
-  question is H2 — and there the answer is no.
+  question is H2 — and there the link does not pass the pre-registered threshold.
+- **Boilerplate filter:** sentences mentioning "forward-looking", "safe harbor", "risk factors", "Securities Act",
+  "Form 10-K", "10-Q" or "non-GAAP" are removed before counting — this also removes some factual sentences.
+- **Within-year standardisation** uses all calls of the same year, which is fine for an association study but would be
+  look-ahead if read as a trading signal.
+- **Timeline in git:** prices were downloaded and cached (commit `3b05148`) before the pre-registration commit
+  (`45fe0ba`), but no return was computed until after it (`dc2e6ad`).
 - **Survivorship:** mostly large US companies still listed today.
 - **Role labels:** a CEO who speaks only in the Q&A is treated as an analyst (e.g. one JPMorgan call).
 - **A bug we found and fixed:** speaker labels like `''`, `A` or `.` garbled 8 of the 200 AI inputs; fixed with a
@@ -72,7 +80,7 @@ A pre-registered study of S&P 500 earnings calls, 2010–2024. Research and educ
 ## Run it yourself
 
 ```bash
-py -3 -m venv .venv && .venv/Scripts/python -m pip install -r requirements.txt
+py -3 -m venv .venv && .venv/Scripts/python -m pip install -r requirements-dev.txt
 .venv/Scripts/python scripts/00_download.py          # 1.8 GB parquet
 set PYTHONPATH=src
 .venv/Scripts/python scripts/01_build_measures.py    # ~20 min

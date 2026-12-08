@@ -4,35 +4,38 @@
     "failed": {},
     "messages": {
       "BBWI_2024-06-04": [
-        "dropped quote (empty or over 30 words): 'Through strong execution, we continued our progress against our strategic priorities, managing our profitability and at the same time, building toward our anticipated return to sales growth in the second half.'"
+        "dropped quote (under 4 or over 30 words): 'Through strong execution, we continued our progress against …'"
       ],
       "BF.B_2019-06-05": [
-        "dropped quote (empty or over 30 words): \"So, generally call it a good year in maintaining consumer momentum, not a great year given all the headwinds that we're facing to the bottom-line, but still a good year for us.\""
+        "dropped quote (under 4 or over 30 words): 'So, generally call it a good year in …'"
       ],
       "BSX_2023-10-26": [
-        "dropped quote not found in text: \"we're raising our full-year adjusted EPS range to $1.99 to $2.02.\""
+        "dropped quote not found in text: \"we're raising our full-year adjusted EPS range to …\""
       ],
       "CTAS_2023-09-26": [
-        "dropped quote (empty or over 30 words): 'We are increasing our financial guidance. We are raising our annual revenue expectations from a range of $9.35 billion to $9.5 billion to a range of $9.4 billion to $9.52 billion'",
-        "dropped quote (empty or over 30 words): \"So we like where we're positioned. We like the momentum in our business, and we like how we're growing it as well, and we think it's -- it bodes well for the future.\""
+        "dropped quote (under 4 or over 30 words): 'We are increasing our financial guidance. We are …'",
+        "dropped quote (under 4 or over 30 words): \"So we like where we're positioned. We like …\""
       ],
       "DELL_2020-05-28": [
-        "dropped quote not found in text: \"So look, again, I'm not going to parse the guidance.\""
+        "dropped quote not found in text: \"So look, again, I'm not going to parse …\""
       ],
       "NVDA_2017-02-09": [
-        "dropped quote (empty or over 30 words): \"With NVIDIAs powering the market's only self-driving cars and partnerships with leading automakers, Tier 1 suppliers, and mapping companies, we feel very confident in our position as the transportation industry moves to autonomous vehicles.\""
+        "dropped quote (under 4 or over 30 words): \"With NVIDIAs powering the market's only self-driving cars …\""
       ],
       "PRGO_2015-08-05": [
-        "dropped quote not found in text: \"First, I'd like to start by noting that we are confirming our calendar year consolidated net sales and adjusted earnings per share guidance\""
+        "dropped quote not found in text: \"First, I'd like to start by noting that …\""
       ],
       "PWR_2019-10-31": [
-        "dropped quote (empty or over 30 words): \"we believe this quarter demonstrates the profit potential of our pipeline and industrial segment and is evidenced that the margin improvement strategy we've implemented over the past several years is paying dividends.\""
+        "dropped quote (under 4 or over 30 words): 'we believe this quarter demonstrates the profit potential …'"
+      ],
+      "TSN_2023-08-07": [
+        "dropped quote (under 4 or over 30 words): \"We're evaluating everything.\""
       ],
       "VNO_2021-08-03": [
-        "dropped quote (empty or over 30 words): 'I would bet that we have already put in the bottom in New York that the worst of the best stuff is behind us and that New York will get better and better'"
+        "dropped quote (under 4 or over 30 words): 'I would bet that we have already put …'"
       ],
       "VTRS_2017-05-10": [
-        "dropped quote (empty or over 30 words): \"It's too early for us. We have sought a meeting and we have been told that FDA is working on to grant us a meeting, or very soon we'll hear from them.\""
+        "dropped quote (under 4 or over 30 words): \"It's too early for us. We have sought …\""
       ]
     }
   },

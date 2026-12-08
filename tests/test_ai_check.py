@@ -37,11 +37,11 @@ def test_quote_over_30_words_dropped():
     long_text = "Executive 1: " + " ".join(f"w{i}" for i in range(40))
     q = " ".join(f"w{i}" for i in range(31))
     clean, _ = validate_tone(raw(evidence=[{"quote": q, "what_it_shows": "x"}]), long_text)
-    assert clean["evidence"] == [] and clean["dropped"] == [q]
+    assert clean["evidence"] == [] and clean["dropped"] == ["w0 w1 w2 w3 w4 w5 w6 w7 …"]
 
 
 def test_max_three_evidence():
-    ev = [{"quote": "demand is soft", "what_it_shows": str(i)} for i in range(5)]
+    ev = [{"quote": "the second half - demand is soft", "what_it_shows": str(i)} for i in range(5)]
     clean, _ = validate_tone(raw(evidence=ev), TEXT)
     assert len(clean["evidence"]) == 3
 
@@ -61,6 +61,33 @@ def test_missing_confidence_raises():
     del bad["confidence_qa"]
     with pytest.raises(ValueError):
         validate_tone(bad, TEXT)
+
+
+def test_non_dict_evidence_item_dropped_not_crash():
+    ev = ["just a string", {"quote": "the second half - demand is soft", "what_it_shows": "x"}]
+    clean, _ = validate_tone(raw(evidence=ev), TEXT)
+    assert len(clean["evidence"]) == 1
+
+
+def test_evidence_not_a_list_is_ignored():
+    clean, _ = validate_tone(raw(evidence="demand is soft"), TEXT)
+    assert clean["evidence"] == []
+
+
+def test_infinite_score_raises_value_error():
+    with pytest.raises(ValueError):
+        validate_tone(raw(confidence_qa=float("inf")), TEXT)
+
+
+def test_quote_under_four_words_dropped():
+    clean, _ = validate_tone(raw(evidence=[{"quote": "soft", "what_it_shows": "x"}]), TEXT)
+    assert clean["evidence"] == []
+
+
+def test_dropped_keeps_only_short_preview():
+    long_q = " ".join(f"w{i}" for i in range(40))
+    clean, _ = validate_tone(raw(evidence=[{"quote": long_q, "what_it_shows": "x"}]), TEXT)
+    assert len(clean["dropped"]) == 1 and len(clean["dropped"][0].split()) <= 9
 
 
 def test_summary_truncated_to_60_words():

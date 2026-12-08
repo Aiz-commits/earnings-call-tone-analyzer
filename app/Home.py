@@ -10,13 +10,14 @@ st.set_page_config(page_title="Earnings Call Tone", page_icon="🎙️", layout=
 t, funnel = load_tests(), load_funnel()
 h1, h2, q = t["H1"], t["H2"], t["quintiles"]
 
-st.title("Does management's tone on earnings calls move the stock?")
+st.title("Does management's tone on earnings calls line up with the stock's move?")
 st.caption("A pre-registered study of S&P 500 earnings calls, 2010–2024. Research only — not investment advice.")
 
 # The headline sentence is chosen by Python from the pre-registered pass/fail flags, never hand-written.
 if h1["pass"] and not h2["pass"]:
-    answer = ("**Yes on the day, then nothing.** When managers hedge more in the Q&A, the stock does slightly "
-              "worse on the reaction day — but hedging tells you nothing about the next 20 trading days.")
+    answer = ("**A small link on the day, no reliable link after.** When managers hedge more in the Q&A, the stock "
+              "does slightly worse on the reaction day. Over the next 20 trading days the link does not pass the "
+              f"pre-registered threshold (p = {h2['p']:.3f}, needed < 0.0167).")
 elif h1["pass"] and h2["pass"]:
     answer = ("**Yes, and it lasts.** More hedging goes with a worse reaction day and with the drift "
               "over the next 20 trading days.")
