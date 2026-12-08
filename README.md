@@ -3,6 +3,8 @@
 **Does the way managers talk on earnings calls line up with how the stock moves afterwards?**
 A pre-registered study of S&P 500 earnings calls, 2010–2024. Research and education only — not investment advice.
 
+**Live app:** https://earnings-call-tone.streamlit.app
+
 ## The answer in one minute
 
 | # | Question (rules fixed before any return was computed) | Result | Passes (p < 0.0167)? |

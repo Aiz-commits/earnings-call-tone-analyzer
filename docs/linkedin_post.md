@@ -20,8 +20,8 @@ Ce que montrent les données (22 974 conférences avec prix) :
 
 Ce que je retiens : une analyse « à l'aveugle » par IA ne l'est pas forcément. Il faut le tester avant de croire un résultat.
 
-Code, méthode et limites : [lien GitHub]
-Application interactive : [lien Streamlit]
+Code, méthode et limites : https://github.com/Aiz-commits/earnings-call-tone-analyzer
+Application interactive : https://earnings-call-tone.streamlit.app
 
 Recherche et apprentissage uniquement — pas un conseil en investissement.
 
@@ -47,8 +47,8 @@ What the data shows (22,974 calls with prices):
 
 My takeaway: "blind" AI analysis isn't automatically blind. Test it before trusting the result.
 
-Code, method and limits: [GitHub link]
-Interactive app: [Streamlit link]
+Code, method and limits: https://github.com/Aiz-commits/earnings-call-tone-analyzer
+Interactive app: https://earnings-call-tone.streamlit.app
 
 Research and learning only — not investment advice.
 
