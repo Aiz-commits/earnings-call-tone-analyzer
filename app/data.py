@@ -34,6 +34,16 @@ def load_ai_checks() -> dict:
     return _json("ai_checks.json")
 
 
+def results_ready(tests: dict) -> bool:
+    """True when tests.json holds the parts the Home and Method pages read."""
+    return all(k in tests for k in ("H1", "H2", "quintiles"))
+
+
+@st.cache_data
+def unpriced_symbol_count() -> int:
+    return len(_json("price_coverage.json").get("unpriced_symbols", []))
+
+
 @st.cache_data
 def list_ai_calls() -> list[str]:
     return sorted(p.stem for p in (RES / "ai").glob("*.json"))

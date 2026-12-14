@@ -2,12 +2,15 @@
 import plotly.graph_objects as go
 import streamlit as st
 
-from data import load_ai_checks, load_funnel, load_tests
+from data import load_ai_checks, load_funnel, load_tests, results_ready
 
 BLUE, INK, MUTED, GRID, BG = "#2a78d6", "#1f2937", "#6b7280", "#e5e7eb", "#fcfcfb"
 
 st.set_page_config(page_title="Earnings Call Tone", page_icon="🎙️", layout="centered")
 t, funnel = load_tests(), load_funnel()
+if not results_ready(t):
+    st.info("Results are not built yet. Run the scripts in order (00 to 07), then reload.")
+    st.stop()
 h1, h2, q = t["H1"], t["H2"], t["quintiles"]
 
 st.title("Does management's tone on earnings calls line up with the stock's move?")
@@ -44,7 +47,7 @@ fig.update_layout(
     title=dict(text="Reaction-day return vs S&P 500, by how much managers hedge in Q&A", font=dict(size=14, color=INK)),
     xaxis=dict(title="Hedging group (fifths of all calls)", color=MUTED, type="category"),
     yaxis=dict(title="Mean excess return (%)", gridcolor=GRID, zeroline=False, color=MUTED, ticksuffix="%"))
-st.plotly_chart(fig, use_container_width=True)
+st.plotly_chart(fig, width="stretch")
 st.caption(f"Top − bottom group: {q['diff'] * 100:+.2f} percentage points "
            f"(95% bootstrap range {q['ci_low'] * 100:+.2f} to {q['ci_high'] * 100:+.2f}). "
            "A typical earnings-day move is about ±5%, so this is real but small.")

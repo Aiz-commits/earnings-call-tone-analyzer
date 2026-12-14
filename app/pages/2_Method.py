@@ -1,11 +1,14 @@
 """Method: data funnel, word list, rules, checks, limitations."""
 import streamlit as st
 
-from data import load_ai_checks, load_funnel, load_hedge_words, load_tests
+from data import load_ai_checks, load_funnel, load_hedge_words, load_tests, results_ready, unpriced_symbol_count
 
 st.set_page_config(page_title="Method", page_icon="🎙️", layout="centered")
 st.title("Method")
 t, f, checks = load_tests(), load_funnel(), load_ai_checks()
+if not results_ready(t):
+    st.info("Results are not built yet. Run the scripts in order (00 to 07), then reload.")
+    st.stop()
 
 st.subheader("1 · Data")
 st.markdown(
@@ -57,7 +60,7 @@ st.markdown(
     "- **The obvious confound:** good quarters make managers confident *and* lift the stock. So the reaction-day "
     f"link mostly says 'tone reflects the news'. The real question is the drift (H2): {h2_line}\n"
     "- No earnings-surprise data (not free), so the reaction day stands in for 'the news'.\n"
-    "- Mostly large US companies that are still listed; 81 delisted tickers could not be priced.\n"
+    f"- Mostly large US companies that are still listed; {unpriced_symbol_count()} delisted tickers could not be priced.\n"
     "- With 200 calls, the AI test can only see fairly strong links (|ρ| above about 0.2).\n"
     "- Product names were not hidden from the AI.\n"
     "- Research and education only. Not investment advice.")

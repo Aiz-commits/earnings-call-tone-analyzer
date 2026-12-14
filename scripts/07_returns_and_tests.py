@@ -1,12 +1,12 @@
 """Step 07: compute returns and run the pre-registered tests H1-H4 (+ labelled exploratory extras).
 Refuses to run unless config/preregistration.md is committed and matches WINDOW_MODE."""
 import json
-import subprocess
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
+from tone.prereg import check_preregistration
 from tone.prices import beta, get_prices, return_windows
 from tone.stats import h2_ols, quintile_spread, spearman_ci, zscore_within_year
 
@@ -18,15 +18,6 @@ RES = ROOT / "results"
 CACHE = ROOT / "data" / "cache" / "prices"
 
 
-def check_preregistration() -> None:
-    pre = ROOT / "config" / "preregistration.md"
-    log = subprocess.run(["git", "log", "--oneline", "--", str(pre)], cwd=ROOT, capture_output=True, text=True)
-    if not log.stdout.strip():
-        raise SystemExit("preregistration.md is not committed - refusing to compute returns")
-    if f'WINDOW_MODE = "{WINDOW_MODE}"' not in pre.read_text(encoding="utf-8"):
-        raise SystemExit("WINDOW_MODE does not match preregistration.md")
-
-
 def ret(px: pd.Series, a, b) -> float | None:
     if a is None or b is None or a not in px.index or b not in px.index:
         return None
@@ -34,7 +25,7 @@ def ret(px: pd.Series, a, b) -> float | None:
 
 
 def main() -> None:
-    check_preregistration()
+    check_preregistration(ROOT, WINDOW_MODE)
     m = pd.read_parquet(RES / "call_measures.parquet")
     cov = json.loads((RES / "price_coverage.json").read_text(encoding="utf-8"))
     m = m[~m["call_id"].isin(set(cov["unpriced_call_ids"]))].copy()

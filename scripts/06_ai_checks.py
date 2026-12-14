@@ -4,18 +4,11 @@ from pathlib import Path
 
 import pandas as pd
 
-from tone.anonymise import name_variants
+from tone.leak import company_hit
 from tone.stats import spearman_ci
 
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "results"
-
-
-def company_hit(guess: str, company: str) -> bool:
-    g = (guess or "").strip().lower()
-    if not g or g == "unknown":
-        return False
-    return any(v.lower() in g or g in v.lower() for v in name_variants(company) if len(v) >= 3)
 
 
 def main() -> None:

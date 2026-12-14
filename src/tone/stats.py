@@ -20,8 +20,13 @@ def _pairs(x, y) -> tuple[np.ndarray, np.ndarray]:
     return x[ok], y[ok]
 
 
+MIN_N = 10  # below this a correlation or a 5-group split means nothing; report "too_few" instead of crashing
+
+
 def spearman_ci(x, y, n_boot: int = 2000, seed: int = 2026) -> dict:
     x, y = _pairs(x, y)
+    if len(x) < MIN_N:
+        return {"status": "too_few", "rho": None, "p": None, "ci_low": None, "ci_high": None, "n": int(len(x))}
     rho, p = spearmanr(x, y)
     rng = np.random.default_rng(seed)
     boots = []
@@ -41,6 +46,9 @@ def _quintile_means(x: np.ndarray, y: np.ndarray) -> list[float]:
 
 def quintile_spread(x, y, n_boot: int = 2000, seed: int = 2026) -> dict:
     x, y = _pairs(x, y)
+    if len(x) < MIN_N:
+        return {"status": "too_few", "means": None, "diff": None, "ci_low": None, "ci_high": None,
+                "n": int(len(x))}
     means = _quintile_means(x, y)
     rng = np.random.default_rng(seed)
     diffs = []

@@ -52,3 +52,19 @@ def test_h2_recovers_coef():
     r = h2_ols(df)
     assert abs(r["coef"] + 0.002) < 0.001
     assert r["n"] == n and r["n_firms"] == 50 and r["p"] < 0.05
+
+
+@pytest.mark.parametrize("n", [0, 1, 4, 9])
+def test_spearman_too_few_returns_status_not_error(n):
+    x = np.arange(n, dtype=float)
+    r = spearman_ci(x, x, n_boot=50)
+    assert r["status"] == "too_few" and r["n"] == n
+    assert r["rho"] is None and r["p"] is None
+
+
+@pytest.mark.parametrize("n", [0, 3, 9])
+def test_quintile_spread_too_few_returns_status_not_error(n):
+    x = np.arange(n, dtype=float)
+    r = quintile_spread(x, x, n_boot=50)
+    assert r["status"] == "too_few" and r["n"] == n
+    assert r["diff"] is None

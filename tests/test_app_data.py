@@ -21,3 +21,20 @@ def test_app_loaders_read_results():
     assert calls and set(data.load_ai(calls[0])) >= {"confidence_qa", "evidence", "summary"}
     assert isinstance(data.load_ai_checks(), dict)
     assert len(data.load_hedge_words()) >= 40
+
+
+def test_results_ready():
+    import data
+    assert data.results_ready({"H1": {}, "H2": {}, "quintiles": {}})
+    assert not data.results_ready({})
+    assert not data.results_ready({"H1": {}})
+
+
+def test_unpriced_symbol_count_from_results():
+    import data
+    assert data.unpriced_symbol_count() == 81  # the number the Method page used to hard-code
+
+
+def test_app_uses_width_not_deprecated_flag():
+    for f in (ROOT / "app").rglob("*.py"):
+        assert "use_container_width" not in f.read_text(encoding="utf-8"), f.name
