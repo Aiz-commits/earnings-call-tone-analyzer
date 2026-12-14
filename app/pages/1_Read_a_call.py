@@ -2,11 +2,15 @@
 import streamlit as st
 
 from data import list_ai_calls, load_ai, load_measures
+from style import apply_style, footer, html, page_header
 
-st.set_page_config(page_title="Read a call", page_icon="🎙️", layout="centered")
-st.title("Read a call")
-st.caption("The AI read each call blind: company, people, dates and websites were hidden. "
-           "Every quote below was checked word-for-word by Python against the text the AI read.")
+LINKS = [("Code on GitHub", "https://github.com/Aiz-commits/earnings-call-tone-analyzer"),
+         ("LinkedIn", "https://www.linkedin.com/in/ilyass-aizzi")]
+
+st.set_page_config(page_title="Read a call", page_icon="🎙️", layout="wide")
+apply_style("Earnings Call Tone", "A student research project · 2026")
+page_header("Read a call", "The AI read each call blind: company, people, dates and websites were hidden. "
+            "Every quote below was checked word-for-word by Python against the text the AI read.")
 
 calls = list_ai_calls()
 if not calls:
@@ -37,3 +41,5 @@ if row is not None:
     d2.metric("Reaction day vs S&P 500", f"{row['r0'] * 100:+.2f}%" if row["r0"] == row["r0"] else "–")
     d3.metric("Next 20 days vs S&P 500", f"{row['r_drift'] * 100:+.2f}%" if row["r_drift"] == row["r_drift"] else "–")
 st.caption("One call proves nothing — see Home for the result across all calls. Research only, not investment advice.")
+
+html(footer(LINKS, "A student learning project by Ilyass Aizzi — not investment advice."))

@@ -2,9 +2,14 @@
 import streamlit as st
 
 from data import load_ai_checks, load_funnel, load_hedge_words, load_tests, results_ready, unpriced_symbol_count
+from style import apply_style, footer, html, page_header
 
-st.set_page_config(page_title="Method", page_icon="🎙️", layout="centered")
-st.title("Method")
+LINKS = [("Code on GitHub", "https://github.com/Aiz-commits/earnings-call-tone-analyzer"),
+         ("LinkedIn", "https://www.linkedin.com/in/ilyass-aizzi")]
+
+st.set_page_config(page_title="Method", page_icon="🎙️", layout="wide")
+apply_style("Earnings Call Tone", "A student research project · 2026")
+page_header("Method", "Where the data comes from, how tone is measured, and the rules fixed in advance.")
 t, f, checks = load_tests(), load_funnel(), load_ai_checks()
 if not results_ready(t):
     st.info("Results are not built yet. Run the scripts in order (00 to 07), then reload.")
@@ -64,3 +69,5 @@ st.markdown(
     "- With 200 calls, the AI test can only see fairly strong links (|ρ| above about 0.2).\n"
     "- Product names were not hidden from the AI.\n"
     "- Research and education only. Not investment advice.")
+
+html(footer(LINKS, "A student learning project by Ilyass Aizzi — not investment advice."))

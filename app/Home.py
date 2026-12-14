@@ -3,18 +3,25 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from data import load_ai_checks, load_funnel, load_tests, results_ready
+from style import BG, BLUE, GRID, INK, MUTED, apply_style, card, footer, hero, html, stat
 
-BLUE, INK, MUTED, GRID, BG = "#2a78d6", "#1f2937", "#6b7280", "#e5e7eb", "#fcfcfb"
+LINKS = [("Code on GitHub", "https://github.com/Aiz-commits/earnings-call-tone-analyzer"),
+         ("My other project: Fraud Red-Flag Detector", "https://ai-forensic-red-flags.streamlit.app"),
+         ("LinkedIn", "https://www.linkedin.com/in/ilyass-aizzi")]
 
-st.set_page_config(page_title="Earnings Call Tone", page_icon="🎙️", layout="centered")
+st.set_page_config(page_title="Earnings Call Tone", page_icon="🎙️", layout="wide")
+apply_style("Earnings Call Tone", "A student research project · 2026")
 t, funnel = load_tests(), load_funnel()
 if not results_ready(t):
     st.info("Results are not built yet. Run the scripts in order (00 to 07), then reload.")
     st.stop()
 h1, h2, q = t["H1"], t["H2"], t["quintiles"]
+leak = load_ai_checks().get("leak", {})
 
-st.title("Does management's tone on earnings calls line up with the stock's move?")
-st.caption("A pre-registered study of S&P 500 earnings calls, 2010–2024. Research only — not investment advice.")
+html(hero("Pre-registered study · S&P 500 · 2010–2024",
+          "When bosses sound unsure, does the ", "stock", " go down?",
+          "I counted the hedge words (may, possibly, uncertain…) managers use when analysts question them on "
+          "earnings calls, then checked how each stock moved. Research only — not investment advice."))
 
 # The headline sentence is chosen by Python from the pre-registered pass/fail flags, never hand-written.
 if h1["pass"] and not h2["pass"]:
@@ -28,13 +35,27 @@ elif not h1["pass"] and h2["pass"]:
     answer = "**Not on the day, but later.** Hedging does not line up with the reaction day, but it does with the drift."
 else:
     answer = "**No.** Hedging in the Q&A does not line up with the stock's reaction or its drift."
-st.markdown(f"### {answer}")
+with st.container(border=True):
+    st.markdown(f"**The answer:** {answer}")
 
-c1, c2, c3 = st.columns(3)
-c1.metric("Calls tested", f"{h1['n']:,}")
-c2.metric("Most vs least hedging, reaction day", f"{q['diff'] * 100:+.2f} pp",
-          help="Mean reaction-day excess return of the top 20% hedging calls minus the bottom 20%.")
-c3.metric("Companies", f"{h2['n_firms']:,}")
+stats = [(f"{h1['n']:,}", "earnings calls tested"),
+         (f"{q['diff'] * 100:+.2f} pp", "most vs least hedging, reaction day (vs S&P 500)"),
+         (f"{h2['n_firms']:,}", "companies")]
+if leak.get("n"):
+    stats.append((f"{leak['company_named_correctly']} of {leak['n']}", "hidden companies an AI still guessed"))
+for col, (value, label) in zip(st.columns(len(stats)), stats):
+    with col:
+        html(stat(value, label))
+
+st.subheader("How it works")
+steps = [("📄", "1 · Data", f"{funnel.get('kept', 0):,} usable S&P 500 earnings-call transcripts (free dataset) and free daily stock prices."),
+         ("🔤", "2 · Measure", "Python counts hedge words per 1,000 words managers speak in the Q&A. "
+                              "An AI also reads 200 calls with names hidden."),
+         ("🧪", "3 · Test", "The rules and pass mark were saved in git before any stock return was computed, "
+                           "so the result could not be bent afterwards.")]
+for col, (icon, title, body) in zip(st.columns(3), steps):
+    with col:
+        html(card(title, body, icon))
 
 labels = ["1 · least", "2", "3", "4", "5 · most"]
 vals = [m * 100 for m in q["means"]]
@@ -67,7 +88,6 @@ for k, question in [("H3", "AI-judged confidence ↔ reaction day?"), ("H4", "AI
 st.table({"#": [r[0] for r in rows], "Question": [r[1] for r in rows], "Result": [r[2] for r in rows],
           "p-value": [r[3] for r in rows],
           "Passes (p < 0.0167)": ["yes" if r[4] else ("–" if r[4] is None else "no") for r in rows]})
-leak = load_ai_checks().get("leak", {})
 if leak.get("n") and leak["company_named_correctly"] / leak["n"] > 0.5:
     st.warning(f"**Read H3 with care.** Even with names, people and dates hidden, an AI named the right company in "
                f"{leak['company_named_correctly']} of {leak['n']} test calls (and the year in "
@@ -76,3 +96,5 @@ if leak.get("n") and leak["company_named_correctly"] / leak["n"] > 0.5:
 st.caption(f"Rules were written and committed before any return was computed. Bonferroni threshold p < 0.0167. "
            f"Calls: {funnel.get('total', 0):,} in the dataset → {funnel.get('kept', 0):,} usable → {h1['n']:,} with prices. "
            "See the Method page.")
+html(footer(LINKS, "Built by Ilyass Aizzi, business student at Al Akhawayn University. "
+                   "A student learning project — not investment advice."))
