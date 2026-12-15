@@ -18,10 +18,20 @@ if not results_ready(t):
 h1, h2, q = t["H1"], t["H2"], t["quintiles"]
 leak = load_ai_checks().get("leak", {})
 
-html(hero("Pre-registered study · S&P 500 · 2010–2024",
-          "When bosses sound unsure, does the ", "stock", " go down?",
-          "I counted the hedge words (may, possibly, uncertain…) managers use when analysts question them on "
-          "earnings calls, then checked how each stock moved. Research only — not investment advice."))
+html(hero("The problem: reading between the lines",
+          "When a CEO sounds unsure, does the ", "stock", " go down?",
+          "Every few months, company bosses answer hard questions on a public call. They rarely say \"we have a problem\". "
+          "They say \"possibly\" or \"uncertain\", and people with money in the company must guess what it means."))
+problem = [("👥", "Who has the problem", "Anyone with savings in shares: they hear careful words, not a clear answer."),
+           ("⚠️", "What goes wrong", "Some people panic and sell. Others miss a real warning. Both are guessing."),
+           ("💰", "Why it matters", "A wrong guess can cost real money. So I tested it with data instead.")]
+for col, (icon, title, body) in zip(st.columns(3), problem):
+    with col:
+        html(card(title, body, icon))
+
+st.subheader("What I built: a test of 15 years of calls")
+st.markdown("I counted the unsure words (hedge words like *possibly* or *uncertain*) managers use when analysts question "
+            "them, then checked how each stock moved. Research only, not investment advice.")
 
 # The headline sentence is chosen by Python from the pre-registered pass/fail flags, never hand-written.
 if h1["pass"] and not h2["pass"]:
